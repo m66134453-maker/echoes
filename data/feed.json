@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 16:14",
+  "updated_at": "2026-12-02 16:19",
   "items": [
     {
       "id": "nbim-in-good-company-1796184000",
@@ -519,6 +519,29 @@
         "宏观经济预测"
       ],
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/ruchir-sharma-why-the-world-is-betting-on-america-and-predic"
+    },
+    {
+      "id": "capital-group-1795698000",
+      "source_id": "capital-group",
+      "source_name": "Capital Group · 资本集团",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-26",
+      "title_en": "What the U.S. midterm election outcome means for investors",
+      "title_zh": "美国中期选举结果对投资者的影响与市场展望",
+      "guest_name": "资本集团研究团队",
+      "guest_background": "成立于1931年的全球知名投资管理机构，致力于通过深入研究帮助投资者实现财务目标。",
+      "summary_points": [
+        "美国中期选举结果改变了华盛顿的权力平衡，引发市场对政策走向的广泛关注。",
+        "深入探讨选举结果对医疗、科技、税收及监管等关键行业与宏观市场的影响。",
+        "前瞻性分析未来政治格局变化，为投资者布局通往2028年的投资策略提供专业指引。"
+      ],
+      "tags": [
+        "美国中期选举",
+        "宏观投资",
+        "政策分析"
+      ],
+      "link": "https://www.capitalgroup.com/global-disclosures.html"
     },
     {
       "id": "richer-wiser-happier-1795654800",
