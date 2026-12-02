@@ -366,11 +366,11 @@
     "id": "capital-group",
     "name": "Capital Group · 资本集团",
     "category": "investing",
-    "type": "archive",
-    "rss": "",
+    "type": "podcast",
+    "rss": "https://capitalideas.libsyn.com/rss",
     "site_url": "https://www.capitalgroup.com/asia/institutions/",
-    "description": "官网入口 · 全球股票与债券研究（点 ↗ 直达）。",
-    "mode": "archive",
+    "description": "Capital Ideas 官方播客与全球投研视角，探讨市场、宏观与长期投资。",
+    "mode": "active",
     "exclude_keywords": []
   },
   {
