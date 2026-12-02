@@ -100,6 +100,16 @@
     "description": "Colossus 官方栏目，拆解顶级投资人与商业领袖的思维框架。"
   },
   {
+    "id": "joys-of-compounding",
+    "name": "Joys of Compounding",
+    "category": "investing",
+    "status": "error",
+    "message": "已配置 · 本次连接失败",
+    "indexed_count": 0,
+    "site_url": "https://www.joincolossus.com/",
+    "description": "原称 The Art of Investing，探讨复利与长期成长。"
+  },
+  {
     "id": "acquired",
     "name": "Acquired",
     "category": "investing",
@@ -200,6 +210,16 @@
     "description": "霍华德·马克斯备忘录与橡树资本官方研究。"
   },
   {
+    "id": "ms-hard-lessons",
+    "name": "Morgan Stanley · Hard Lessons",
+    "category": "investing",
+    "status": "ok",
+    "message": "已接入 · 暂无范围内新内容",
+    "indexed_count": 0,
+    "site_url": "https://www.morganstanley.com/",
+    "description": "摩根士丹利官方 Hard Lessons 系列，含 Stan Druckenmiller 等访谈。"
+  },
+  {
     "id": "knowledge-project",
     "name": "The Knowledge Project",
     "category": "voices",
@@ -230,6 +250,16 @@
     "description": "历史归档 · 校方报道与演讲摘录。"
   },
   {
+    "id": "yale-2020-salovey",
+    "name": "Peter Salovey · Yale 2020",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.yale.edu/",
+    "description": "历史归档 · Caring for Our Neighbors（2020-05-18）。"
+  },
+  {
     "id": "buffett-1977",
     "name": "Warren Buffett · 1977 Fortune",
     "category": "voices",
@@ -238,5 +268,195 @@
     "indexed_count": 0,
     "site_url": "https://fortune.com/",
     "description": "How Inflation Swindles the Equity Investor（1977年5月）。"
+  },
+  {
+    "id": "buffett-great-lives",
+    "name": "Warren Buffett · Great Lives",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.umw.edu/",
+    "description": "历史归档 · 大学公开讲座。"
+  },
+  {
+    "id": "blackstone",
+    "name": "Blackstone · 黑石",
+    "category": "investing",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.blackstone.com/insights/",
+    "description": "官网入口 · 私募市场、房地产与资本配置（无公开播客 RSS，点 ↗ 直达）。"
+  },
+  {
+    "id": "wellington",
+    "name": "Wellington · 惠灵顿",
+    "category": "investing",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.wellington.com/en/insights",
+    "description": "官网入口 · 全球宏观与多资产研究（无公开播客 RSS，点 ↗ 直达）。"
+  },
+  {
+    "id": "ark-invest",
+    "name": "ARK Invest · 创新研究",
+    "category": "tech",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://ark-invest.com/research/",
+    "description": "官网入口 · 颠覆式创新与科技研究（无公开播客 RSS，点 ↗ 直达）。"
+  },
+  {
+    "id": "capital-group",
+    "name": "Capital Group · 资本集团",
+    "category": "investing",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.capitalgroup.com/asia/institutions/",
+    "description": "官网入口 · 全球股票与债券研究（无公开播客 RSS，点 ↗ 直达）。"
+  },
+  {
+    "id": "baillie-gifford",
+    "name": "Baillie Gifford · 柏基",
+    "category": "investing",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.bailliegifford.com/en/uk/individual-investors/insights/",
+    "description": "官网入口 · 长期增长与机构研究（点 ↗ 直达）。"
+  },
+  {
+    "id": "franklin-templeton",
+    "name": "Franklin Templeton · 富兰克林邓普顿",
+    "category": "investing",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.franklintempleton.com/",
+    "description": "官网入口 · 股票与多资产研究（点 ↗ 直达）。"
+  },
+  {
+    "id": "pimco",
+    "name": "PIMCO · 太平洋投资管理",
+    "category": "investing",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.pimco.com/sg/en/insights",
+    "description": "官网入口 · 宏观展望与债券配置（点 ↗ 直达）。"
+  },
+  {
+    "id": "berkshire-letters",
+    "name": "Berkshire Hathaway · 股东信",
+    "category": "investing",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.berkshirehathaway.com/letters/letters.html",
+    "description": "官网入口 · 历年股东信 PDF（点 ↗ 直达）。"
+  },
+  {
+    "id": "amazon-letters",
+    "name": "Amazon · 年报与股东信",
+    "category": "investing",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.aboutamazon.com/news/company-news/amazon-annual-reports-and-letters-to-shareholders",
+    "description": "官网入口 · 年度报告与股东信（点 ↗ 直达）。"
+  },
+  {
+    "id": "ft-lunch",
+    "name": "Financial Times · Lunch with the FT",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.ft.com/lunch-with-the-ft",
+    "description": "媒体文字访谈（通常需要订阅，点 ↗ 直达）。"
+  },
+  {
+    "id": "harvard-speeches",
+    "name": "Harvard · 哈佛大学演讲",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.harvard.edu/commencement/",
+    "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
+  },
+  {
+    "id": "yale-speeches",
+    "name": "Yale · 耶鲁大学演讲",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://commencement.yale.edu/",
+    "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
+  },
+  {
+    "id": "princeton-speeches",
+    "name": "Princeton · 普林斯顿大学演讲",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.princeton.edu/commencement/",
+    "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
+  },
+  {
+    "id": "columbia-speeches",
+    "name": "Columbia · 哥伦比亚大学演讲",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://commencement.columbia.edu/",
+    "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
+  },
+  {
+    "id": "penn-speeches",
+    "name": "Penn · 宾夕法尼亚大学演讲",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://commencement.upenn.edu/",
+    "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
+  },
+  {
+    "id": "brown-speeches",
+    "name": "Brown · 布朗大学演讲",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://www.brown.edu/commencement/",
+    "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
+  },
+  {
+    "id": "dartmouth-speeches",
+    "name": "Dartmouth · 达特茅斯学院演讲",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://commencement.dartmouth.edu/",
+    "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
+  },
+  {
+    "id": "cornell-speeches",
+    "name": "Cornell · 康奈尔大学演讲",
+    "category": "voices",
+    "status": "archive",
+    "message": "历史归档 · 不轮询",
+    "indexed_count": 0,
+    "site_url": "https://commencement.cornell.edu/",
+    "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
   }
 ]
