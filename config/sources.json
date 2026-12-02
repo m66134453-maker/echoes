@@ -330,28 +330,6 @@
     "exclude_keywords": []
   },
   {
-    "id": "yale-2020-salovey",
-    "name": "Peter Salovey · Yale 2020",
-    "category": "voices",
-    "type": "archive",
-    "rss": "",
-    "site_url": "https://www.yale.edu/",
-    "description": "历史归档 · Caring for Our Neighbors（2020-05-18）。",
-    "mode": "archive",
-    "exclude_keywords": []
-  },
-  {
-    "id": "buffett-1977",
-    "name": "Warren Buffett · 1977 Fortune",
-    "category": "voices",
-    "type": "archive",
-    "rss": "",
-    "site_url": "https://fortune.com/",
-    "description": "How Inflation Swindles the Equity Investor（1977年5月）。",
-    "mode": "archive",
-    "exclude_keywords": []
-  },
-  {
     "id": "buffett-great-lives",
     "name": "Warren Buffett · Great Lives",
     "category": "voices",
