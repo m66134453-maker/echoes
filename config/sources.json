@@ -242,6 +242,61 @@
     "exclude_keywords": []
   },
   {
+    "id": "baillie-gifford",
+    "name": "Baillie Gifford · 柏基",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.blubrry.com/feeds/short_briefings.xml",
+    "site_url": "https://www.bailliegifford.com/en/uk/individual-investors/short-briefings-on-long-term-thinking/",
+    "description": "Baillie Gifford 官方播客 Short Briefings on Long Term Thinking，探讨长期成长与投资。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "blackstone",
+    "name": "Blackstone · 黑石",
+    "category": "investing",
+    "type": "research",
+    "rss": "",
+    "site_url": "https://www.blackstone.com/insights/",
+    "description": "机构研究入口 · 私募市场、房地产与资本配置（点 ↗ 直达官网）。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "wellington",
+    "name": "Wellington · 惠灵顿",
+    "category": "investing",
+    "type": "research",
+    "rss": "",
+    "site_url": "https://www.wellington.com/en/insights",
+    "description": "机构研究入口 · 全球宏观与多资产研究（点 ↗ 直达官网）。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "ark-invest",
+    "name": "ARK Invest · 创新研究",
+    "category": "tech",
+    "type": "research",
+    "rss": "",
+    "site_url": "https://ark-invest.com/research/",
+    "description": "机构研究入口 · 颠覆式创新与科技研究（点 ↗ 直达官网）。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "pimco",
+    "name": "PIMCO · 太平洋投资管理",
+    "category": "investing",
+    "type": "research",
+    "rss": "",
+    "site_url": "https://www.pimco.com/sg/en/insights",
+    "description": "机构研究入口 · 宏观展望与债券配置（点 ↗ 直达官网）。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
     "id": "knowledge-project",
     "name": "The Knowledge Project",
     "category": "voices",
@@ -308,57 +363,13 @@
     "exclude_keywords": []
   },
   {
-    "id": "blackstone",
-    "name": "Blackstone · 黑石",
-    "category": "investing",
-    "type": "archive",
-    "rss": "",
-    "site_url": "https://www.blackstone.com/insights/",
-    "description": "官网入口 · 私募市场、房地产与资本配置（无公开播客 RSS，点 ↗ 直达）。",
-    "mode": "archive",
-    "exclude_keywords": []
-  },
-  {
-    "id": "wellington",
-    "name": "Wellington · 惠灵顿",
-    "category": "investing",
-    "type": "archive",
-    "rss": "",
-    "site_url": "https://www.wellington.com/en/insights",
-    "description": "官网入口 · 全球宏观与多资产研究（无公开播客 RSS，点 ↗ 直达）。",
-    "mode": "archive",
-    "exclude_keywords": []
-  },
-  {
-    "id": "ark-invest",
-    "name": "ARK Invest · 创新研究",
-    "category": "tech",
-    "type": "archive",
-    "rss": "",
-    "site_url": "https://ark-invest.com/research/",
-    "description": "官网入口 · 颠覆式创新与科技研究（无公开播客 RSS，点 ↗ 直达）。",
-    "mode": "archive",
-    "exclude_keywords": []
-  },
-  {
     "id": "capital-group",
     "name": "Capital Group · 资本集团",
     "category": "investing",
     "type": "archive",
     "rss": "",
     "site_url": "https://www.capitalgroup.com/asia/institutions/",
-    "description": "官网入口 · 全球股票与债券研究（无公开播客 RSS，点 ↗ 直达）。",
-    "mode": "archive",
-    "exclude_keywords": []
-  },
-  {
-    "id": "baillie-gifford",
-    "name": "Baillie Gifford · 柏基",
-    "category": "investing",
-    "type": "archive",
-    "rss": "",
-    "site_url": "https://www.bailliegifford.com/en/uk/individual-investors/insights/",
-    "description": "官网入口 · 长期增长与机构研究（点 ↗ 直达）。",
+    "description": "官网入口 · 全球股票与债券研究（点 ↗ 直达）。",
     "mode": "archive",
     "exclude_keywords": []
   },
@@ -370,17 +381,6 @@
     "rss": "",
     "site_url": "https://www.franklintempleton.com/",
     "description": "官网入口 · 股票与多资产研究（点 ↗ 直达）。",
-    "mode": "archive",
-    "exclude_keywords": []
-  },
-  {
-    "id": "pimco",
-    "name": "PIMCO · 太平洋投资管理",
-    "category": "investing",
-    "type": "archive",
-    "rss": "",
-    "site_url": "https://www.pimco.com/sg/en/insights",
-    "description": "官网入口 · 宏观展望与债券配置（点 ↗ 直达）。",
     "mode": "archive",
     "exclude_keywords": []
   },
