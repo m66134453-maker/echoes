@@ -1,4 +1,383 @@
 {
-  "updated_at": "2026-12-02 13:39",
-  "items": []
+  "updated_at": "2026-12-02 13:53",
+  "items": [
+    {
+      "id": "nbim-in-good-company-1796184000",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "Scott Galloway: Why Young Men Struggle, AI Loneliness, and the Happiness Formula",
+      "title_zh": "斯科特·加勒威：年轻男性的困境、AI孤独感与幸福公式",
+      "guest_name": "Scott Galloway",
+      "guest_background": "纽约大学斯特恩商学院教授、连续创业者兼知名播客 Prof G Pod 主持人。",
+      "summary_points": [
+        "深入探讨了当今年轻男性面临的现实挑战，指出深度的社会人际关系对于获取真正的幸福远比金钱更为重要。",
+        "分析了人工智能技术在未来可能进一步加剧人类孤独感的趋势，并探讨了科技对心理健康的潜在影响。",
+        "分享了核心的财富积累法则，强调专注、尽早储蓄以及资产配置多样化的重要性。",
+        "阐述了讲故事作为一项持久核心技能的价值，并回顾了无数次拒绝如何塑造了他通往成功的道路。"
+      ],
+      "tags": [
+        "幸福公式",
+        "人工智能与孤独",
+        "财富与人生"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/scott-galloway-why-young-men-struggle-ai-loneliness-and-the"
+    },
+    {
+      "id": "pragmatic-engineer-1796141831",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "Inside Ramp's AI Transformation",
+      "title_zh": "深入剖析金融科技巨头 Ramp 的全面 AI 转型之路",
+      "guest_name": "The Pragmatic Engineer 主持人与 Ramp 工程团队",
+      "guest_background": "知名科技与投资研究频道 The Pragmatic Engineer，实地走访了金融科技独角兽 Ramp 的纽约总部，深度对话其 CTO 及应用 AI 团队。",
+      "summary_points": [
+        "Ramp 采取自研策略构建 AI 基础设施，不仅推出内部 AI 编程代理 Inspect（开发人员采用率高达99%），还开始将这些基础设施作为独立产品商业化。",
+        "在全面转向 AI 代理之前，Ramp 依靠成熟的质量门禁系统（包含静态分析与海量端到端测试）来保障高度监管的金融业务安全性。",
+        "通过自动化修复 CI 问题和生产错误，并将所有 AI 编程会话默认设为多人协作模式，显著提升了工程团队的开发效率和代码产出。"
+      ],
+      "tags": [
+        "AI转型",
+        "软件工程",
+        "金融科技"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
+    },
+    {
+      "id": "a16z-show-1796122800",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "What Happens When Making the Game Becomes the Game? | Spawn",
+      "title_zh": "当制作游戏本身成为游戏：AI如何重塑游戏开发与游玩体验",
+      "guest_name": "Jacob Sansbury",
+      "guest_background": "Spawn创始人，致力于通过AI技术打破传统游戏制作与游玩之间的界限。",
+      "summary_points": [
+        "Spawn通过AI代理让玩家能够通过简单对话实时改变游戏世界、规则与机制，消除了游戏创作与游玩之间的鸿沟。",
+        "创作者可以在游玩过程中共同实验，即时调整并创造出最具趣味性的互动体验。",
+        "Spawn高度依赖AI代理处理工程、支持和运营等工作，展现了AI原生初创公司的组织形态。",
+        "尽管AI能够高效处理大量执行工作，但人类在决定哪些问题值得解决以及突破AI能力边界方面仍然至关重要。"
+      ],
+      "tags": [
+        "人工智能",
+        "游戏开发",
+        "创新创业"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H"
+    },
+    {
+      "id": "a16z-show-1796036400",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
+      "title_zh": "初创公司如何真正建立竞争壁垒？经济学家眼中的网络效应与防御性",
+      "guest_name": "Andrey Fradkin",
+      "guest_background": "知名经济学家，与a16z合伙人Martin Casado共同探讨初创企业的竞争优势与商业壁垒。",
+      "summary_points": [
+        "创始人常谈论网络效应和数据护城河，但并非所有商业闭环和反馈循环都能真正转化为长期的竞争优势。",
+        "市场和平台模式在特定条件下能够创造持久的护城河，经济学视角有助于识别真实的竞争壁垒。",
+        "在快速增长或全新的市场中，过早担忧防御性可能会导致投资人错过伟大的创新企业。"
+      ],
+      "tags": [
+        "初创企业",
+        "网络效应",
+        "商业壁垒"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA"
+    },
+    {
+      "id": "20vc-1796022420",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "20VC: Why It's BS to Think You Can Pick Seed Managers | Why an AI Crash Could Be the Best Thing for VC | Why All Performance Metrics Under Five Years Are BS | Why the Mega Platforms Have Won with David Clark @ VenCap",
+      "title_zh": "解密风险投资的底层逻辑：从挑选VC的神话、AI泡沫到五年以下业绩皆为浮云",
+      "guest_name": "David Clark",
+      "guest_background": "VenCap首席投资官。VenCap是全球领先的风险投资母基金（FoF），自1987年成立以来已向约500家风险投资基金承诺投资超30亿美元。",
+      "summary_points": [
+        "传统观点认为可以通过业绩挑选种子期基金经理，但大卫·克拉克指出这种做法存在盲区，五年以下的短期业绩指标并不能真实反映投资能力。",
+        "超级大平台和巨型基金虽然在资金规模和融资速度上占优，但过度分散投资会扼杀成长型基金的优秀回报率。",
+        "一个风险投资机构如果长期没有人员离职，这往往是内部缺乏活力和流动性的巨大危险信号。",
+        "潜在的AI泡沫破裂或市场崩盘对风险投资行业而言可能并非坏事，反而是一次清除泡沫、促进行业健康发展的绝佳契机。"
+      ],
+      "tags": [
+        "风险投资",
+        "母基金FoF",
+        "人工智能泡沫"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap"
+    },
+    {
+      "id": "a16z-show-1795950000",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-29",
+      "title_en": "Why the Road to Rosie Starts With a Vacuum | Matic",
+      "title_zh": "从一台吸尘器开始：Matic的家庭机器人演进之路",
+      "guest_name": "Mehul Nariyawala",
+      "guest_background": "Matic联合创始人，致力于研发可靠的家庭服务机器人，通过解决单一日常家务逐步推进通用机器人愿景。",
+      "summary_points": [
+        "家庭机器人研发不应盲目追求全能人形机器人，Matic选择从解决单一、高频的地面清洁痛点切入，赢得用户真实信任。",
+        "阐述了从感知、操控到全机自动化三步走的演进路径，强调视觉优先、端侧AI以及真实世界部署的重要性远胜于炫技演示。",
+        "指出家庭环境导航的复杂性远超想象，模拟训练数据存在局限性，扎实的制造与质量控制才是产品落地的关键。"
+      ],
+      "tags": [
+        "机器人",
+        "人工智能",
+        "硬件创业"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW"
+    },
+    {
+      "id": "a16z-show-1795885403",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-28",
+      "title_en": "If AI Can Do the Math, What Do the Mathematicians Do?",
+      "title_zh": "当AI能够解答数学难题：数学家的未来在何方？",
+      "guest_name": "Ittai Abraham、Dan Boneh、Scott Duke Kominers 与 Justin Thaler",
+      "guest_background": "汇集了来自顶尖研究机构的计算机科学与密码学专家，共同探讨人工智能对数学研究的深远影响。",
+      "summary_points": [
+        "AI展现出强大的数学解题能力，仅用约一小时便在研究人员耗时数年陷入停滞的问题上取得了实质性进展。",
+        "当AI生成长达十亿页、人类难以完全理解的超长证明时，人类对科学定理的“理解”和“认知”将面临全新的定义与挑战。",
+        "专家们深入探讨了AI在输出正确证明的同时可能跳过关键步骤的现象，以及人类如何在新时代挑选真正值得探索的研究课题。"
+      ],
+      "tags": [
+        "人工智能",
+        "数学研究",
+        "前沿科技"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi"
+    },
+    {
+      "id": "20vc-1795849620",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-28",
+      "title_en": "20VC: Why ARR Per Employee is a BS Metric | Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products | The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox",
+      "title_zh": "为什么人均ARR是虚荣指标：Juicebox创始人David Paffenholz谈AI初创公司的爆发与增长迷思",
+      "guest_name": "David Paffenholz",
+      "guest_background": "硅谷高速增长的AI初创公司Juicebox联合创始人兼CEO，公司已累计融资1.16亿美元，估值达8.5亿美元。",
+      "summary_points": [
+        "人均ARR（ARR Per Employee）往往是一个误导性的虚荣指标，创始人不应盲目迷信这一效率衡量标准。",
+        "相比传统的产品市场匹配（PMF），创始人更应关注信息市场匹配（Message-Market Fit），并敢于在早期推出尚不完美的产品。",
+        "在扩展销售团队时，创始人常犯盲目扩张等错误，必须掌握正确的团队建设与国际化扩张策略。",
+        "融资时不应过度追求最高估值，而应综合考量投资机构的支持与长期战略价值。"
+      ],
+      "tags": [
+        "AI初创企业",
+        "初创公司融资",
+        "商业增长"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox"
+    },
+    {
+      "id": "a16z-show-1795777200",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "Replay: From Swipe to Scale: How Tinder Became #1 (2024)",
+      "title_zh": "从滑动到规模化：Tinder是如何成为全球第一约会应用的",
+      "guest_name": "Sean Rad",
+      "guest_background": "Tinder创始人，与a16z普通合伙人Andrew Chen共同探讨网络产品的冷启动与增长策略。",
+      "summary_points": [
+        "攻克网络效应难题：早期放弃大规模营销，专注在大学校园内建立用户密度，实现从数百名用户到头号交友软件的突破。",
+        "极致的移动端体验：标志性的“滑动”交互设计是专门针对移动端设备特性量身打造的核心体验。",
+        "产品与市场契合先于营销：强调必须先实现产品与市场的契合，再考虑推广，并通过吸取失败功能的教训不断迭代产品。",
+        "回归用户本身：倾听真实用户的声音比关注竞争对手或媒体评论更为重要，这是产品持续演进的关键。"
+      ],
+      "tags": [
+        "创业故事",
+        "产品增长",
+        "网络效应"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J"
+    },
+    {
+      "id": "nbim-in-good-company-1795752600",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "Friday Wrap-Up: Cyber Worries and Capital Flowing into the US",
+      "title_zh": "周五小结：美国企业领导者的网络安全焦虑与资本流向",
+      "guest_name": "Nicolai Tangen 与 Marthe Skaar",
+      "guest_background": "Nicolai Tangen 为挪威央行投资管理公司（NBIM）CEO，Marthe Skaar 为NBIM首席传讯与外部关系官。",
+      "summary_points": [
+        "尼古拉·唐根分享了过去四周在纽约拜访美国企业领袖的核心收获，人工智能和网络安全成为当前美国商界最关切的核心议题。",
+        "节目探讨了美国商业领袖对欧洲公司的看法，详细剖析了他们眼中欧洲市场的优势与劣势。",
+        "回顾了本周播客亮点，包括对全球金融基础设施Euroclear首席执行官瓦莱丽·厄班的访谈，以及对鲁奇尔·夏尔马去年预测的回顾与检验。"
+      ],
+      "tags": [
+        "网络安全",
+        "人工智能",
+        "资本流向"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/friday-wrap-up-cyber-worries-and-capital-flowing-into-the-us"
+    },
+    {
+      "id": "nbim-in-good-company-1795752000",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "Ruchir Sharma: Why the World Is Betting on America and Predictions for 2027",
+      "title_zh": "Ruchir Sharma：全球资金为何持续涌入美国以及2027年市场预测",
+      "guest_name": "Ruchir Sharma",
+      "guest_background": "知名投资者、《金融时报》专栏作家兼洛克菲勒国际公司主席。",
+      "summary_points": [
+        "全球投资者持续将大量资金投入美股，而中国等市场在吸引外国资本方面则面临诸多挑战。",
+        "美国不断增长的财政赤字对未来金融市场走向产生了深远影响，成为宏观经济的重要风向标。",
+        "在投资领域，过度的宏观分析往往被高估，而投资者的情绪控制与性格特质则常常被低估。",
+        "展望未来数年，全球宏观经济环境依然复杂多变，美国市场的表现将继续引领全球资本流向。"
+      ],
+      "tags": [
+        "美股投资",
+        "全球资本流动",
+        "宏观经济预测"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/ruchir-sharma-why-the-world-is-betting-on-america-and-predic"
+    },
+    {
+      "id": "a16z-show-1795690800",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-26",
+      "title_en": "Replay: On Food as Medicine (2020)",
+      "title_zh": "以食为药：营养如何重塑医疗健康与慢性病管理",
+      "guest_name": "Julie Yoo",
+      "guest_background": "a16z合伙人，专注于医疗健康领域的投资与前沿趋势探讨。",
+      "summary_points": [
+        "探讨将食物作为医疗干预手段的潜力，分析营养在预防和管理慢性疾病以及降低整体医疗成本方面的重要作用。",
+        "深入讨论食品安全、医学定制餐食以及医疗报销机制，指出获取渠道和便利性与了解健康知识同样关键。",
+        "分析在线杂货购物和配送服务如何重塑人们的饮食环境，推动营养健康食品真正融入现代医疗体系。"
+      ],
+      "tags": [
+        "医疗健康",
+        "营养学",
+        "慢性病管理"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X"
+    },
+    {
+      "id": "20vc-1795676820",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-26",
+      "title_en": "20VC: Jensen Huang's $1TRN Return: What Happens Now | Anthropic Goes Public: Largest IPO Of All Time & How It Changes Venture | Applied Compute, Bill.com and Mailchimp Acquisitions Broken Down",
+      "title_zh": "20VC深度解析：英伟达万亿回报、Anthropic创纪录IPO与科技投资新风向",
+      "guest_name": "20VC",
+      "guest_background": "知名科技与风险投资播客，专注于深度探讨硅谷前沿技术趋势、大额融资与并购交易。",
+      "summary_points": [
+        "英伟达迎来万亿级别的强势回归，巩固了其在AI硬件领域的绝对霸主地位，Applied Compute等底层算力需求持续爆发。",
+        "Anthropic筹备有史以来规模最大的IPO，引发风险投资界对AI巨头上市路径和财富效应的广泛讨论。",
+        "AI驱动的网络安全威胁加剧，Palo Alto与CrowdStrike等巨头的大额并购正在重塑整个网络安全产业格局。",
+        "传统科技资产估值泡沫破裂，如Mailchimp收购价从120亿美元大幅缩水，凸显市场向基本面回归的理性趋势。"
+      ],
+      "tags": [
+        "人工智能",
+        "风险投资",
+        "科技并购"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huangs-1trn-return-what-happens-now-anthropic-goes-public-largest-ipo-of-all-time-how-it-changes-venture-applied-compute-billcom-and-mailchimp-acquisitions-broken-down"
+    },
+    {
+      "id": "rational-reminder-1795689000",
+      "source_id": "rational-reminder",
+      "source_name": "Rational Reminder",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-26",
+      "title_en": "Is CAPE Overstating US Stock Valuations? (Ben Marshall) | #437",
+      "title_zh": "美股CAPE估值指标失真了吗？对话金融学教授Ben Marshall",
+      "guest_name": "Ben Marshall",
+      "guest_background": "梅西大学商学院金融学教授兼MSA慈善信托金融讲席教授，长期从事资产配置与预期股票市场回报研究。",
+      "summary_points": [
+        "传统CAPE比率存在权重不匹配的问题，即用非市值加权的盈利去预测市值加权的指数，且包含已退市公司的历史数据。",
+        "通过构建按市值加权的成分CAPE比率（Component CAPE），可以显著提升预测准确率约20%至25%。",
+        "修正后的成分CAPE显示当前美国股市确实处于高估状态，但其激进程度较传统计算方法更为温和。",
+        "节目还探讨了基于收益、增长和估值的三要素预测模型，以及哈里·布朗的永久投资组合在近年来的表现。"
+      ],
+      "tags": [
+        "美股估值",
+        "CAPE比率",
+        "资产配置"
+      ],
+      "link": "https://rationalreminder.libsyn.com/is-cape-overstating-us-stock-valuations-ben-marshall-437"
+    },
+    {
+      "id": "pragmatic-engineer-1795627892",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-25",
+      "title_en": "How Anthropic builds software in 2026 with Katelyn Lesse",
+      "title_zh": "Anthropic 如何在 2026 年构建软件：专访平台工程负责人 Katelyn Lesse",
+      "guest_name": "Katelyn Lesse",
+      "guest_background": "Anthropic 平台工程负责人，曾任 Stripe 工程团队负责人，目前带领团队负责 Claude API 以及 Claude Code 等产品的底层基础设施。",
+      "summary_points": [
+        "Anthropic 仅用五个月时间由几位非 Rust 专家工程师将处理所有 Claude Token 的 API 从 Python 单体架构重写为 Rust。",
+        "借助 Claude 辅助编程与影子流量测试机制，团队无需逐行审查所有生成的 Rust 代码即可确保重写结果的正确性。",
+        "Anthropic 内部广泛应用 AI 代理处理日常工作，包括全天候代码审查分类、自动处理低风险合并，以及在人类之前值守 API 报警。",
+        "前沿实验室正演变为“软件工厂”，产品经理能够直接将功能发布至生产环境，传统的编程面试也正逐步被基于 AI 代理的实操考核所取代。"
+      ],
+      "tags": [
+        "Anthropic",
+        "软件工程",
+        "Rust 迁移"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"
+    },
+    {
+      "id": "a16z-show-1795604400",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-25",
+      "title_en": "Replay: Principles and Algorithms for Work and Life | Ray Dalio (2019)",
+      "title_zh": "雷·达里奥谈工作与生活的原则和算法",
+      "guest_name": "Ray Dalio",
+      "guest_background": "知名对冲基金桥水（Bridgewater Associates）创始人，著有《原则》一书。",
+      "summary_points": [
+        "将决策背后的原则写下来并接受历史检验，最终将其转化为算法，能够帮助我们在面对不确定性时做出更好的决策。",
+        "强调理解事物背后的因果关系远比盲目信任黑盒模型更为重要，应当培养彻底的开放心态并从错误中学习。",
+        "在评估人员表现时应更关注决策过程而非单一结果，同时要围绕互补优势来构建团队，认知到自身的局限性。",
+        "明白自己不知道什么往往比自以为知道什么更有价值，系统化的思考方式是实现个人和组织进化的高效途径。"
+      ],
+      "tags": [
+        "雷·达里奥",
+        "决策原则",
+        "认知与算法"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-principles-and-algorithms-for-work-and-life-ray-dalio-2019-c5Xl8LYw"
+    }
+  ]
 }
