@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:10",
+  "updated_at": "2026-12-02 15:41",
   "items": [
     {
       "id": "nbim-in-good-company-1796184000",
@@ -95,6 +95,30 @@
         "创新创业"
       ],
       "link": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H"
+    },
+    {
+      "id": "baillie-gifford-1796038200",
+      "source_id": "baillie-gifford",
+      "source_name": "Baillie Gifford · 柏基",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "Three flavours of growth: what’s right for you?",
+      "title_zh": "三种成长投资风格：哪一种最适合你？",
+      "guest_name": "Alistair Way, Tia Chen, Joseph Levin",
+      "guest_background": "柏基（Baillie Gifford）投资经理，分别代表持久成长、国际阿尔法及美国股票成长团队。",
+      "summary_points": [
+        "柏基的长期投资策略细分为持久成长、核心成长和高成长三种风格，不同团队对同一家公司往往会得出完全相反的投资结论。",
+        "高成长风格偏好具有巨大机会但伴随重大不确定性的标的，例如自动驾驶卡车先驱Aurora Innovation。",
+        "持久成长风格聚焦于能够稳健增长、具备强大现金流与护城河的成熟企业，如苹果公司。",
+        "虽然投资风格各有侧重，但优质资产如Alphabet和台积电等公司能够同时满足这三种不同的成长投资框架。"
+      ],
+      "tags": [
+        "成长投资",
+        "柏基",
+        "资产配置"
+      ],
+      "link": "https://podcast.show/short_briefings/episode/156147241/"
     },
     {
       "id": "latent-space-1796064696",
