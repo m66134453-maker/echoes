@@ -8,9 +8,7 @@
     "site_url": "https://www.dwarkeshpatel.com/",
     "description": "走进研究者的思考过程，理解技术路线背后的分歧。",
     "mode": "active",
-    "exclude_keywords": [
-      "Trailer"
-    ]
+    "exclude_keywords": ["Trailer"]
   },
   {
     "id": "latent-space",
@@ -50,7 +48,7 @@
     "name": "BG2Pod",
     "category": "tech",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/bg2pod",
+    "rss": "https://anchor.fm/s/f06c2370/podcast/rss",
     "site_url": "https://www.bg2pod.com/",
     "description": "Brad Gerstner 与 Bill Gurley 深度对谈科技、市场与资本。",
     "mode": "active",
@@ -61,7 +59,7 @@
     "name": "All-In Podcast",
     "category": "tech",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/all-in-with-chamath-jason-sacks-friedberg",
+    "rss": "https://allinchamathjason.libsyn.com/rss",
     "site_url": "https://www.allinpodcast.co/",
     "description": "科技、经济、政策与创业圈每周热点圆桌讨论。",
     "mode": "active",
@@ -83,7 +81,7 @@
     "name": "In Depth · First Round",
     "category": "tech",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/indepth",
+    "rss": "https://feeds.simplecast.com/m90261_7",
     "site_url": "https://review.firstround.com/podcast/",
     "description": "聚焦初创公司组织建设、产品增长与管理实战。",
     "mode": "active",
@@ -94,7 +92,7 @@
     "name": "Capital Allocators",
     "category": "investing",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/capitalallocators",
+    "rss": "https://capitalallocators.libsyn.com/rss",
     "site_url": "https://www.capitalallocators.com/",
     "description": "Ted Seides 主持，对话全球顶级机构投资者与资产配置者。",
     "mode": "active",
@@ -127,7 +125,7 @@
     "name": "Business Breakdowns",
     "category": "investing",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/businessbreakdowns",
+    "rss": "https://feeds.megaphone.fm/business-breakdowns",
     "site_url": "https://www.colossus.com/series/business-breakdowns/",
     "description": "拆开一家公司的收入、成本、行业结构和竞争优势。",
     "mode": "active",
@@ -138,7 +136,7 @@
     "name": "Odd Lots",
     "category": "investing",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/BLM2009837477",
+    "rss": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss",
     "site_url": "https://www.bloomberg.com/oddlots",
     "description": "Bloomberg 财经播客，探讨金融市场、供应链与宏观微观结构。",
     "mode": "active",
@@ -149,7 +147,7 @@
     "name": "Macro Voices",
     "category": "investing",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/macrovoices",
+    "rss": "https://macrovoices.podbean.com/feed.xml",
     "site_url": "https://www.macrovoices.com/",
     "description": "聚焦全球宏观经济、大宗商品与跨资产周期。",
     "mode": "active",
@@ -164,10 +162,7 @@
     "site_url": "https://www.nbim.no/en/in-good-company/",
     "description": "Nicolai Tangen 主持，完整版与 Highlights 自动去重。",
     "mode": "active",
-    "exclude_keywords": [
-      "Highlights",
-      "Trailer"
-    ]
+    "exclude_keywords": ["Highlights", "Trailer"]
   },
   {
     "id": "rational-reminder",
@@ -196,7 +191,7 @@
     "name": "Richer, Wiser, Happier",
     "category": "investing",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/richerwiserhappier",
+    "rss": "https://feeds.megaphone.fm/richer-wiser-happier",
     "site_url": "https://www.theinvestorspodcast.com/richer-wiser-happier/",
     "description": "William Green 主持，对话传奇投资人，探索财富与人生智慧。",
     "mode": "active",
@@ -207,21 +202,18 @@
     "name": "WEALTHTRACK",
     "category": "investing",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/wealthtrack",
+    "rss": "https://feeds.feedburner.com/wealthtrack",
     "site_url": "https://wealthtrack.com/",
     "description": "电视财经访谈，自动过滤 Classic 与 Encore 重播。",
     "mode": "active",
-    "exclude_keywords": [
-      "Classic",
-      "Encore"
-    ]
+    "exclude_keywords": ["Classic", "Encore"]
   },
   {
     "id": "oaktree-memos",
     "name": "Howard Marks · Oaktree Memos",
     "category": "investing",
     "type": "research",
-    "rss": "https://www.oaktreecapital.com/insights/rss",
+    "rss": "https://oaktreecapital.libsyn.com/rss",
     "site_url": "https://www.oaktreecapital.com/insights/memos",
     "description": "霍华德·马克斯备忘录与橡树资本官方研究。",
     "mode": "active",
@@ -232,7 +224,7 @@
     "name": "The Knowledge Project",
     "category": "voices",
     "type": "podcast",
-    "rss": "https://feeds.megaphone.fm/theknowledgeproject",
+    "rss": "https://feeds.megaphone.fm/FSI1483080183",
     "site_url": "https://fs.blog/knowledge-project-podcast/",
     "description": "Shane Parrish 主持，探讨心智模型、决策与长期成长。",
     "mode": "active",
