@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Echoes · 播客与研究每日追踪</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background-color: #fafaf9;
+      color: #1c1917;
+    }
+    .theme-card { transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease; }
+    .theme-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -10px rgba(0,0,0,0.08); }
+    .theme-card.active-ring { box-shadow: 0 0 0 2px #1c1917; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-30 bg-white/85 backdrop-blur border-b border-stone-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-stone-900 text-white flex items-center justify-center font-semibold text-sm tracking-tight">E</div>
+        <div>
+          <div class="font-semibold text-stone-900 leading-tight tracking-tight">Echoes</div>
+          <div class="text-xs text-stone-500">播客与研究每日追踪</div>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-1 bg-stone-100 p-1 rounded-xl text-sm">
+        <button onclick="switchTab('feed')" id="tab-feed" class="px-3.5 py-1.5 rounded-lg font-medium bg-white text-stone-900 shadow-sm transition">最新动态</button>
+        <button onclick="switchTab('sources')" id="tab-sources" class="px-3.5 py-1.5 rounded-lg font-medium text-stone-600 hover:text-stone-900 transition">信源监测</button>
+        <button onclick="switchTab('bookmarks')" id="tab-bookmarks" class="px-3.5 py-1.5 rounded-lg font-medium text-stone-600 hover:text-stone-900 transition">我的收藏 <span id="bookmark-count" class="ml-1 text-xs bg-stone-200 text-stone-700 px-1.5 py-0.5 rounded-full">0</span></button>
+      </nav>
+
+      <div class="flex items-center gap-2 text-xs text-stone-500">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
+        <span id="updated-at">加载中...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 flex-1">
+    <!-- Three-Color Theme Cards -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+      <div onclick="toggleCategory('tech')" id="card-tech" class="theme-card cursor-pointer rounded-2xl p-6 bg-[#f3f6ff] border border-[#e3e9ff] flex flex-col justify-between min-h-[144px]">
+        <div class="flex items-start justify-between">
+          <div>
+            <div class="text-xs font-mono tracking-widest text-blue-600/80 mb-1.5">01 / TECHNOLOGY</div>
+            <h2 class="text-2xl font-bold text-blue-700 tracking-tight">科技与创新</h2>
+          </div>
+          <div class="w-9 h-9 rounded-full bg-white text-stone-800 flex items-center justify-center shadow-sm text-sm">↗</div>
+        </div>
+        <p class="text-sm text-stone-600 mt-4">理解技术如何改变工作、企业与社会。</p>
+      </div>
+
+      <div onclick="toggleCategory('investing')" id="card-investing" class="theme-card cursor-pointer rounded-2xl p-6 bg-[#fdf8e6] border border-[#f5eac4] flex flex-col justify-between min-h-[144px]">
+        <div class="flex items-start justify-between">
+          <div>
+            <div class="text-xs font-mono tracking-widest text-amber-700/80 mb-1.5">02 / INVESTING</div>
+            <h2 class="text-2xl font-bold text-stone-900 tracking-tight">投资与商业</h2>
+          </div>
+          <div class="w-9 h-9 rounded-full bg-white text-stone-800 flex items-center justify-center shadow-sm text-sm">↗</div>
+        </div>
+        <p class="text-sm text-stone-600 mt-4">看见资本、企业与长期选择背后的逻辑。</p>
+      </div>
+
+      <div onclick="toggleCategory('voices')" id="card-voices" class="theme-card cursor-pointer rounded-2xl p-6 bg-[#fdf2f6] border border-[#f7dfea] flex flex-col justify-between min-h-[144px]">
+        <div class="flex items-start justify-between">
+          <div>
+            <div class="text-xs font-mono tracking-widest text-rose-700/80 mb-1.5">03 / VOICES</div>
+            <h2 class="text-2xl font-bold text-stone-900 tracking-tight">演讲与人生</h2>
+          </div>
+          <div class="w-9 h-9 rounded-full bg-white text-stone-800 flex items-center justify-center shadow-sm text-sm">↗</div>
+        </div>
+        <p class="text-sm text-stone-600 mt-4">倾听关于成长、选择与公共责任的思考。</p>
+      </div>
+    </section>
+
+    <!-- Mobile Nav -->
+    <div class="flex md:hidden items-center gap-1 bg-stone-100 p-1 rounded-xl text-sm mb-6">
+      <button onclick="switchTab('feed')" class="flex-1 py-1.5 rounded-lg font-medium text-center tab-m-btn" data-tab="feed">最新动态</button>
+      <button onclick="switchTab('sources')" class="flex-1 py-1.5 rounded-lg font-medium text-center tab-m-btn" data-tab="sources">信源监测</button>
+      <button onclick="switchTab('bookmarks')" class="flex-1 py-1.5 rounded-lg font-medium text-center tab-m-btn" data-tab="bookmarks">收藏</button>
+    </div>
+
+    <!-- Feed View -->
+    <section id="view-feed">
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-6">
+        <div class="relative flex-1 max-w-md">
+          <input id="search-input" type="text" placeholder="搜索标题、嘉宾、节目或关键词..." oninput="renderFeed()"
+            class="w-full pl-4 pr-4 py-2.5 text-sm bg-white border border-stone-200 rounded-xl focus:outline-none focus:border-stone-400" />
+        </div>
+        <div class="flex items-center gap-2 text-sm">
+          <button onclick="clearCategory()" id="clear-cat-btn" class="hidden px-3 py-2 rounded-xl bg-stone-900 text-white text-xs font-medium">查看全部主题 ×</button>
+          <span id="result-count" class="text-xs text-stone-500"></span>
+        </div>
+      </div>
+
+      <div id="feed-list" class="space-y-4"></div>
+    </section>
+
+    <!-- Sources View -->
+    <section id="view-sources" class="hidden">
+      <div class="mb-4 flex items-center justify-between">
+        <h3 class="text-lg font-semibold text-stone-900">信源监测状态</h3>
+        <span class="text-xs text-stone-500">每日北京时间 08:00 自动刷新</span>
+      </div>
+      <div id="sources-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+  </main>
+
+  <footer class="border-t border-stone-200/80 bg-white mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-stone-500">
+      <div>Echoes · 播客与研究每日追踪</div>
+      <div>基于 RSS Show Notes 自动提炼 · 每日定时更新</div>
+    </div>
+  </footer>
+
+  <script>
+    let feedItems = [];
+    let sourceStatuses = [];
+    let currentTab = 'feed';
+    let selectedCategory = null;
+    let bookmarks = JSON.parse(localStorage.getItem('echoes_bookmarks') || '[]');
+
+    const CAT_META = {
+      tech: { label: '科技与创新', cls: 'bg-blue-50 text-blue-700 border-blue-200' },
+      investing: { label: '投资与商业', cls: 'bg-amber-50 text-amber-800 border-amber-200' },
+      voices: { label: '演讲与人生', cls: 'bg-rose-50 text-rose-700 border-rose-200' }
+    };
+
+    async function loadData() {
+      try {
+        const [feedRes, statusRes] = await Promise.all([
+          fetch('./data/feed.json?t=' + Date.now()),
+          fetch('./data/status.json?t=' + Date.now())
+        ]);
+        const feedData = await feedRes.json();
+        feedItems = feedData.items || [];
+        document.getElementById('updated-at').textContent = '更新于 ' + (feedData.updated_at || '未知');
+        sourceStatuses = await statusRes.json();
+      } catch (e) {
+        document.getElementById('updated-at').textContent = '离线模式';
+        console.error(e);
+      }
+      updateBookmarkCount();
+      renderFeed();
+      renderSources();
+    }
+
+    function updateBookmarkCount() {
+      document.getElementById('bookmark-count').textContent = bookmarks.length;
+    }
+
+    function toggleBookmark(id) {
+      if (bookmarks.includes(id)) {
+        bookmarks = bookmarks.filter(x => x !== id);
+      } else {
+        bookmarks.push(id);
+      }
+      localStorage.setItem('echoes_bookmarks', JSON.stringify(bookmarks));
+      updateBookmarkCount();
+      renderFeed();
+    }
+
+    function toggleCategory(cat) {
+      selectedCategory = selectedCategory === cat ? null : cat;
+      ['tech', 'investing', 'voices'].forEach(c => {
+        document.getElementById('card-' + c).classList.toggle('active-ring', selectedCategory === c);
+      });
+      document.getElementById('clear-cat-btn').classList.toggle('hidden', !selectedCategory);
+      if (currentTab === 'sources') renderSources();
+      else renderFeed();
+    }
+
+    function clearCategory() {
+      selectedCategory = null;
+      ['tech', 'investing', 'voices'].forEach(c => document.getElementById('card-' + c).classList.remove('active-ring'));
+      document.getElementById('clear-cat-btn').classList.add('hidden');
+      renderFeed();
+      renderSources();
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      ['feed', 'sources', 'bookmarks'].forEach(t => {
+        const btn = document.getElementById('tab-' + t);
+        if (btn) {
+          btn.className = t === tab
+            ? 'px-3.5 py-1.5 rounded-lg font-medium bg-white text-stone-900 shadow-sm transition'
+            : 'px-3.5 py-1.5 rounded-lg font-medium text-stone-600 hover:text-stone-900 transition';
+        }
+      });
+      document.getElementById('view-feed').classList.toggle('hidden', tab === 'sources');
+      document.getElementById('view-sources').classList.toggle('hidden', tab !== 'sources');
+      if (tab === 'sources') renderSources();
+      else renderFeed();
+    }
+
+    function renderFeed() {
+      const q = (document.getElementById('search-input').value || '').trim().toLowerCase();
+      let list = feedItems.filter(item => {
+        if (currentTab === 'bookmarks' && !bookmarks.includes(item.id)) return false;
+        if (selectedCategory && item.category !== selectedCategory) return false;
+        if (q) {
+          const hay = [item.title_zh, item.title_en, item.source_name, item.guest_name, item.guest_background, ...(item.summary_points || []), ...(item.tags || [])].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById('result-count').textContent = `共 ${list.length} 条`;
+      const container = document.getElementById('feed-list');
+      if (list.length === 0) {
+        container.innerHTML = `<div class="bg-white border border-stone-200 rounded-2xl p-10 text-center text-sm text-stone-500">暂无匹配内容</div>`;
+        return;
+      }
+
+      container.innerHTML = list.map(item => {
+        const cat = CAT_META[item.category] || { label: '综合', cls: 'bg-stone-100 text-stone-700 border-stone-200' };
+        const isSaved = bookmarks.includes(item.id);
+        return `
+          <article class="bg-white border border-stone-200/90 rounded-2xl p-6 hover:border-stone-300 transition">
+            <div class="flex items-start justify-between gap-4 mb-3">
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="px-2.5 py-0.5 rounded-full border font-medium ${cat.cls}">${cat.label}</span>
+                <span class="font-semibold text-stone-800">${item.source_name}</span>
+                <span class="text-stone-400">·</span>
+                <span class="text-stone-500 font-mono">${item.published_at}</span>
+              </div>
+              <button onclick="toggleBookmark('${item.id}')" class="text-sm px-2.5 py-1 rounded-lg border ${isSaved ? 'bg-amber-50 border-amber-300 text-amber-700' : 'border-stone-200 text-stone-500 hover:text-stone-800'} transition">
+                ${isSaved ? '★ 已收藏' : '☆ 收藏'}
+              </button>
+            </div>
+
+            <h3 class="text-lg font-bold text-stone-900 leading-snug mb-1">${item.title_zh}</h3>
+            <div class="text-xs text-stone-400 mb-4">${item.title_en}</div>
+
+            <div class="bg-stone-50 border border-stone-200/70 rounded-xl p-3.5 mb-4 text-sm">
+              <span class="font-semibold text-stone-800">嘉宾背景 · ${item.guest_name}：</span>
+              <span class="text-stone-600">${item.guest_background}</span>
+            </div>
+
+            <ul class="space-y-2 text-sm text-stone-700 mb-5 list-disc pl-5">
+              ${(item.summary_points || []).map(pt => `<li class="leading-relaxed">${pt}</li>`).join('')}
+            </ul>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-stone-100">
+              <div class="flex flex-wrap gap-1.5">
+                ${(item.tags || []).map(t => `<span class="text-xs px-2.5 py-0.5 rounded-md bg-stone-100 text-stone-600"># ${t}</span>`).join('')}
+              </div>
+              <a href="${item.link}" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-1 text-xs font-medium px-3.5 py-2 rounded-xl bg-stone-900 text-white hover:bg-stone-700 transition">
+                直达原文 / 收听 ↗
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderSources() {
+      const list = sourceStatuses.filter(s => !selectedCategory || s.category === selectedCategory);
+      const grid = document.getElementById('sources-grid');
+      grid.innerHTML = list.map(s => {
+        const dot = s.status === 'ok' ? 'bg-emerald-500' : s.status === 'error' ? 'bg-rose-500' : 'bg-stone-400';
+        return `
+          <div class="bg-white border border-stone-200/90 rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-2 mb-2">
+                <a href="${s.site_url || '#'}" target="_blank" class="font-semibold text-stone-900 hover:underline">${s.name} ↗</a>
+                <span class="w-2.5 h-2.5 rounded-full mt-1.5 shrink-0 ${dot}"></span>
+              </div>
+              <p class="text-xs text-stone-500 leading-relaxed mb-4">${s.description || ''}</p>
+            </div>
+            <div class="text-xs text-stone-600 bg-stone-50 px-3 py-1.5 rounded-lg border border-stone-100">${s.message}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    loadData();
+  </script>
+</body>
+</html>

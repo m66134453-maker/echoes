@@ -1,0 +1,51 @@
+{
+  "updated_at": "等待首次自动更新",
+  "items": [
+    {
+      "id": "demo-1",
+      "source_id": "dwarkesh",
+      "source_name": "Dwarkesh Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "Scaling Laws, Reasoning Models, and the Path to Reliable Agents",
+      "title_zh": "扩展定律、推理模型与通往可靠 Agent 的路径（示例数据）",
+      "guest_name": "示例嘉宾",
+      "guest_background": "本条为初始演示数据。完成 GitHub 配置并点击一次 Run workflow 后，这里会自动替换为最近 7 天真实抓取的播客内容。",
+      "summary_points": [
+        "系统每天北京时间早上 08:00 自动拉取你名单中所有播客的最新 RSS。",
+        "无需转录音频，直接从 Show Notes 提取中文标题、嘉宾背景与核心要点。",
+        "自动过滤 Highlights、Classic、Encore 等重播内容，保留干净的阅读流。"
+      ],
+      "tags": [
+        "AI 推理",
+        "Agent",
+        "示例"
+      ],
+      "link": "https://www.dwarkeshpatel.com/"
+    },
+    {
+      "id": "demo-2",
+      "source_id": "invest-like-the-best",
+      "source_name": "Invest Like the Best",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "Capital Allocation and Durable Competitive Advantages",
+      "title_zh": "资本配置与持久竞争优势（示例数据）",
+      "guest_name": "示例投资人",
+      "guest_background": "点击上方三色卡片或搜索框即可体验筛选功能；点击右上角星标可本地收藏感兴趣的内容。",
+      "summary_points": [
+        "覆盖科技与创新、投资与商业、演讲与人生三大主分类。",
+        "每条动态都附带原文直达链接，方便随时跳转收听或阅读原件。",
+        "支持随时在 config/sources.json 中增删你的播客 RSS 列表。"
+      ],
+      "tags": [
+        "资本配置",
+        "价值投资",
+        "示例"
+      ],
+      "link": "https://www.colossus.com/"
+    }
+  ]
+}

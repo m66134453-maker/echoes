@@ -1,0 +1,274 @@
+[
+  {
+    "id": "dwarkesh",
+    "name": "Dwarkesh Podcast",
+    "category": "tech",
+    "type": "podcast",
+    "rss": "https://api.substack.com/feed/podcast/69345.rss",
+    "site_url": "https://www.dwarkeshpatel.com/",
+    "description": "走进研究者的思考过程，理解技术路线背后的分歧。",
+    "mode": "active",
+    "exclude_keywords": [
+      "Trailer"
+    ]
+  },
+  {
+    "id": "latent-space",
+    "name": "Latent Space",
+    "category": "tech",
+    "type": "podcast",
+    "rss": "https://api.substack.com/feed/podcast/1084089.rss",
+    "site_url": "https://www.latent.space/",
+    "description": "从模型能力到真实产品，关注构建、部署与使用中的问题。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "pragmatic-engineer",
+    "name": "The Pragmatic Engineer",
+    "category": "tech",
+    "type": "podcast",
+    "rss": "https://newsletter.pragmaticengineer.com/feed",
+    "site_url": "https://newsletter.pragmaticengineer.com/",
+    "description": "从公司故事走向工程现场，理解团队如何把产品做出来。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "a16z-show",
+    "name": "The a16z Show",
+    "category": "tech",
+    "type": "podcast",
+    "rss": "https://feeds.simplecast.com/JGE3yC0V",
+    "site_url": "https://a16z.com/podcasts/",
+    "description": "硅谷顶级风投视角，追踪 AI、基础设施与科技趋势。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "bg2pod",
+    "name": "BG2Pod",
+    "category": "tech",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/bg2pod",
+    "site_url": "https://www.bg2pod.com/",
+    "description": "Brad Gerstner 与 Bill Gurley 深度对谈科技、市场与资本。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "all-in",
+    "name": "All-In Podcast",
+    "category": "tech",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/all-in-with-chamath-jason-sacks-friedberg",
+    "site_url": "https://www.allinpodcast.co/",
+    "description": "科技、经济、政策与创业圈每周热点圆桌讨论。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "20vc",
+    "name": "20VC",
+    "category": "tech",
+    "type": "podcast",
+    "rss": "https://thetwentyminutevc.libsyn.com/rss",
+    "site_url": "https://www.thetwentyminutevc.com/",
+    "description": "全球一线风险投资人与科技创始人的实战访谈。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "in-depth-first-round",
+    "name": "In Depth · First Round",
+    "category": "tech",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/indepth",
+    "site_url": "https://review.firstround.com/podcast/",
+    "description": "聚焦初创公司组织建设、产品增长与管理实战。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "capital-allocators",
+    "name": "Capital Allocators",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/capitalallocators",
+    "site_url": "https://www.capitalallocators.com/",
+    "description": "Ted Seides 主持，对话全球顶级机构投资者与资产配置者。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "invest-like-the-best",
+    "name": "Invest Like the Best",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/investlikethebest",
+    "site_url": "https://www.colossus.com/",
+    "description": "Colossus 官方栏目，拆解顶级投资人与商业领袖的思维框架。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "acquired",
+    "name": "Acquired",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.transistor.fm/acquired",
+    "site_url": "https://www.acquired.fm/",
+    "description": "深度公司史与创始人访谈，剖析伟大企业的护城河。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "business-breakdowns",
+    "name": "Business Breakdowns",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/businessbreakdowns",
+    "site_url": "https://www.colossus.com/series/business-breakdowns/",
+    "description": "拆开一家公司的收入、成本、行业结构和竞争优势。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "odd-lots",
+    "name": "Odd Lots",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/BLM2009837477",
+    "site_url": "https://www.bloomberg.com/oddlots",
+    "description": "Bloomberg 财经播客，探讨金融市场、供应链与宏观微观结构。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "macro-voices",
+    "name": "Macro Voices",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/macrovoices",
+    "site_url": "https://www.macrovoices.com/",
+    "description": "聚焦全球宏观经济、大宗商品与跨资产周期。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "nbim-in-good-company",
+    "name": "NBIM · In Good Company",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.acast.com/public/shows/in-good-company-with-nicolai-tangen",
+    "site_url": "https://www.nbim.no/en/in-good-company/",
+    "description": "Nicolai Tangen 主持，完整版与 Highlights 自动去重。",
+    "mode": "active",
+    "exclude_keywords": [
+      "Highlights",
+      "Trailer"
+    ]
+  },
+  {
+    "id": "rational-reminder",
+    "name": "Rational Reminder",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://rationalreminder.libsyn.com/rss",
+    "site_url": "https://rationalreminder.ca/",
+    "description": "Ben Felix 与 Cameron Passmore 主持，基于学术证据的理性投资。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "goldman-exchanges",
+    "name": "Goldman Sachs Exchanges",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/GLD9218176758",
+    "site_url": "https://www.goldmansachs.com/insights/podcasts/exchanges/",
+    "description": "补充资本市场、产业变化与跨资产的机构研究视角。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "richer-wiser-happier",
+    "name": "Richer, Wiser, Happier",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/richerwiserhappier",
+    "site_url": "https://www.theinvestorspodcast.com/richer-wiser-happier/",
+    "description": "William Green 主持，对话传奇投资人，探索财富与人生智慧。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "wealthtrack",
+    "name": "WEALTHTRACK",
+    "category": "investing",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/wealthtrack",
+    "site_url": "https://wealthtrack.com/",
+    "description": "电视财经访谈，自动过滤 Classic 与 Encore 重播。",
+    "mode": "active",
+    "exclude_keywords": [
+      "Classic",
+      "Encore"
+    ]
+  },
+  {
+    "id": "oaktree-memos",
+    "name": "Howard Marks · Oaktree Memos",
+    "category": "investing",
+    "type": "research",
+    "rss": "https://www.oaktreecapital.com/insights/rss",
+    "site_url": "https://www.oaktreecapital.com/insights/memos",
+    "description": "霍华德·马克斯备忘录与橡树资本官方研究。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "knowledge-project",
+    "name": "The Knowledge Project",
+    "category": "voices",
+    "type": "podcast",
+    "rss": "https://feeds.megaphone.fm/theknowledgeproject",
+    "site_url": "https://fs.blog/knowledge-project-podcast/",
+    "description": "Shane Parrish 主持，探讨心智模型、决策与长期成长。",
+    "mode": "active",
+    "exclude_keywords": []
+  },
+  {
+    "id": "charlie-rose",
+    "name": "Charlie Rose",
+    "category": "voices",
+    "type": "archive",
+    "rss": "",
+    "site_url": "https://charlierose.com/",
+    "description": "历史视频档案，不参与每日轮询。",
+    "mode": "archive",
+    "exclude_keywords": []
+  },
+  {
+    "id": "munger-usc-2007",
+    "name": "Charlie Munger / USC Law 2007",
+    "category": "voices",
+    "type": "archive",
+    "rss": "",
+    "site_url": "https://gould.usc.edu/",
+    "description": "历史归档 · 校方报道与演讲摘录。",
+    "mode": "archive",
+    "exclude_keywords": []
+  },
+  {
+    "id": "buffett-1977",
+    "name": "Warren Buffett · 1977 Fortune",
+    "category": "voices",
+    "type": "archive",
+    "rss": "",
+    "site_url": "https://fortune.com/",
+    "description": "How Inflation Swindles the Equity Investor（1977年5月）。",
+    "mode": "archive",
+    "exclude_keywords": []
+  }
+]
