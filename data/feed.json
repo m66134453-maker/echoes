@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 13:53",
+  "updated_at": "2026-12-02 13:58",
   "items": [
     {
       "id": "nbim-in-good-company-1796184000",
@@ -71,6 +71,53 @@
         "创新创业"
       ],
       "link": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H"
+    },
+    {
+      "id": "odd-lots-1796029200",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "Louis-Vincent Gave on the New State of US-China Relations",
+      "title_zh": "路易斯-文森特·加夫：美中关系的新格局与英伟达风波",
+      "guest_name": "Louis-Vincent Gave",
+      "guest_background": "Gavekal 联合创始人兼首席执行官，长期深入研究美中地缘政治与经济博弈的知名专家。",
+      "summary_points": [
+        "美中两国在经历英伟达风波后，其政府与商业的互动模式开始呈现出越来越多的相似性与交织点。",
+        "美国政府近期对英伟达态度的转变表明，华盛顿内部在对华强硬立场上正出现逐渐扩大的分歧。",
+        "中国经济目前展现出明显的K型分化特征，对全球科技供应链与数据中心需求产生了深远影响。"
+      ],
+      "tags": [
+        "美中关系",
+        "英伟达",
+        "地缘政治"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/louis-vincent-gave-on-the-new-state-of-us-china-relations"
+    },
+    {
+      "id": "knowledge-project-1796040000",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "1059: Google Cooked with Neon",
+      "title_zh": "谷歌推出 Gemini 4 Neon：大模型性能对标与最新科技前沿追踪",
+      "guest_name": "Scott, Wes, and CJ",
+      "guest_background": "科技播客 Syntax 的资深主讲人，长期追踪并深入探讨前端开发与人工智能领域的最新技术趋势。",
+      "summary_points": [
+        "深入评测谷歌发布的 Gemini 4 Neon，探讨其是否真正达到了 Opus 级别模型的性能，同时吐槽其混乱的命名规则。",
+        "盘点近期大模型与架构突破，包括 GLM 5.4 的全新循环变换器架构，以及本地运行表现优异的 Inkling 2 Mini。",
+        "关注开发工具与前沿技术的重大更新，如 Ladybird 浏览器正式进入 Alpha 阶段，以及 Docker 的品牌重塑与沙箱推进。",
+        "剖析 AI 供应链安全隐患，复盘 OpenRouter 等平台由于提供商提示词泄露引发的安全事件与防护思考。"
+      ],
+      "tags": [
+        "人工智能",
+        "谷歌",
+        "软件开发"
+      ],
+      "link": "https://syntax.fm/1059"
     },
     {
       "id": "a16z-show-1796036400",
@@ -190,6 +237,29 @@
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox"
     },
     {
+      "id": "odd-lots-1795770000",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "Isabella Weber's Vision for an Affordability Agenda",
+      "title_zh": "伊莎贝拉·韦伯的“可负担性议程”：对抗通胀与生活成本危机",
+      "guest_name": "Isabella Weber",
+      "guest_background": "经济学家、作家，长期研究通货膨胀、价格控制以及抗通胀经济学，著有《Anti-Fascist Economics》。",
+      "summary_points": [
+        "政治与经济的核心在于可负担性，食品、住房和能源价格的持续上涨引发了广泛的社会抗议与政治博弈。",
+        "CPI指标在衡量真实生活成本时存在误导性，家电等耐用品变便宜的同时，食品等基本生活物资却变得更加昂贵。",
+        "探讨了政府重建国家干预能力、实施战略性价格控制的可行性，并借鉴了中国战略猪肉储备等历史与国际经验。"
+      ],
+      "tags": [
+        "通货膨胀",
+        "价格控制",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/isabella-webers-vision-for-an-affordability-agenda"
+    },
+    {
       "id": "a16z-show-1795777200",
       "source_id": "a16z-show",
       "source_name": "The a16z Show",
@@ -261,6 +331,29 @@
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/ruchir-sharma-why-the-world-is-betting-on-america-and-predic"
     },
     {
+      "id": "odd-lots-1795683600",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-26",
+      "title_en": "Marc Levinson on How UPS Created Modern Logistics",
+      "title_zh": "Marc Levinson：UPS如何创造了现代物流体系",
+      "guest_name": "Marc Levinson",
+      "guest_background": "知名经济史学家与作家，著有关于UPS创始人詹姆斯·凯西及现代物流发展的传记作品。",
+      "summary_points": [
+        "UPS的前身是1907年创立于西雅图的自行车快递公司，其创始人詹姆斯·凯西刻意保持低调，使得公司的早期历史鲜为人知。",
+        "UPS通过创新实践解决物流行业的最后一公里难题，并大力普及了现代包裹递送服务，成为全球化生活的重要基石。",
+        "科学管理理论深度影响了UPS的早期运营，从配送路线规划到卡车和制服的设计，无不体现出高度的标准化。"
+      ],
+      "tags": [
+        "现代物流",
+        "UPS",
+        "商业史"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/marc-levinson-on-how-ups-created-modern-logistics"
+    },
+    {
       "id": "a16z-show-1795690800",
       "source_id": "a16z-show",
       "source_name": "The a16z Show",
@@ -330,6 +423,53 @@
         "资产配置"
       ],
       "link": "https://rationalreminder.libsyn.com/is-cape-overstating-us-stock-valuations-ben-marshall-437"
+    },
+    {
+      "id": "macro-voices-1795625940",
+      "source_id": "macro-voices",
+      "source_name": "Macro Voices",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-25",
+      "title_en": "MacroVoices #560 Daniel Lacalle: “The European ER AH Situation…”",
+      "title_zh": "宏观声音第560期：人工智能投资分化、欧洲结构性困境与黄金长期展望",
+      "guest_name": "Daniel Lacalle",
+      "guest_background": "知名经济学家、基金经理及畅销书作家，长期专注于宏观经济与金融市场研究。",
+      "summary_points": [
+        "近期市场抛售呈现复杂性，人工智能领域的投资赢家与输家未来将出现显著分化，投资者需甄别机遇与泡沫。",
+        "美联储紧缩政策、地缘政治带来的能源风险，以及欧洲不断加深的财政与结构性挑战，共同加剧了短期市场的不确定性。",
+        "在全球货币持续贬值的背景下，黄金的长期配置价值依然受到强力支撑，具备良好的避险与长期上涨前景。"
+      ],
+      "tags": [
+        "宏观经济",
+        "人工智能",
+        "黄金投资"
+      ],
+      "link": "https://macrovoices.podbean.com/e/macrovoices-560-daniel-lacalle-the-european-er-ah-situation%e2%80%a6/"
+    },
+    {
+      "id": "knowledge-project-1795608000",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-11-25",
+      "title_en": "1058: Can we still be proud of what we build?",
+      "title_zh": "我们在AI时代还能为自己构建的作品感到骄傲吗？",
+      "guest_name": "Scott和Wes",
+      "guest_background": "知名技术播客Syntax的主讲人，长期专注于前端开发、工程实践与开发者工具研究。",
+      "summary_points": [
+        "探讨了如何缩小个人审美与实际编码技能之间的差距，并推荐了实用的设计灵感来源与前端动画缓动技巧。",
+        "深入分享了AI智能体的本地沙盒化方案、全局技能的精简与隔离，以及预算内大模型的最佳编码适配方式。",
+        "针对入门级视频录制教学，提供了从灯光、摄像机到麦克风的低成本与专业级硬件搭建指南。",
+        "探讨了当AI深度参与软件开发时，开发者如何重新审视并保持对自身构建成果的职业自豪感。"
+      ],
+      "tags": [
+        "前端开发",
+        "人工智能",
+        "开发者工具"
+      ],
+      "link": "e15c9062-e7f3-11f1-97c6-177c5a1a3de7"
     },
     {
       "id": "pragmatic-engineer-1795627892",
