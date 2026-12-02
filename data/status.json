@@ -233,21 +233,21 @@
     "id": "blackstone",
     "name": "Blackstone · 黑石",
     "category": "investing",
-    "status": "archive",
-    "message": "历史归档 · 不轮询",
+    "status": "error",
+    "message": "已配置 · 本次连接失败",
     "indexed_count": 0,
     "site_url": "https://www.blackstone.com/insights/",
-    "description": "机构研究入口 · 私募市场、房地产与资本配置（点 ↗ 直达官网）。"
+    "description": "Inside Blackstone 官方播客与投资洞察，关注商业、科技与资本趋势。"
   },
   {
     "id": "wellington",
     "name": "Wellington · 惠灵顿",
     "category": "investing",
-    "status": "archive",
-    "message": "历史归档 · 不轮询",
+    "status": "ok",
+    "message": "已接入 · 暂无范围内新内容",
     "indexed_count": 0,
     "site_url": "https://www.wellington.com/en/insights",
-    "description": "机构研究入口 · 全球宏观与多资产研究（点 ↗ 直达官网）。"
+    "description": "The WellSaid Podcast 官方播客与宏观研究，探讨全球市场与多资产配置。"
   },
   {
     "id": "ark-invest",
