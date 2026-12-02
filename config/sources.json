@@ -252,14 +252,14 @@
     "mode": "active",
     "exclude_keywords": []
   },
-  {
+ {
     "id": "blackstone",
     "name": "Blackstone · 黑石",
     "category": "investing",
-    "type": "research",
-    "rss": "",
+    "type": "podcast",
+    "rss": "https://feed.podbean.com/blackstone/feed.xml",
     "site_url": "https://www.blackstone.com/insights/",
-    "description": "机构研究入口 · 私募市场、房地产与资本配置（点 ↗ 直达官网）。",
+    "description": "Inside Blackstone 官方播客与投资洞察，关注商业、科技与资本趋势。",
     "mode": "active",
     "exclude_keywords": []
   },
@@ -267,10 +267,10 @@
     "id": "wellington",
     "name": "Wellington · 惠灵顿",
     "category": "investing",
-    "type": "research",
-    "rss": "",
+    "type": "podcast",
+    "rss": "https://feeds.simplecast.com/KJp7t7J4",
     "site_url": "https://www.wellington.com/en/insights",
-    "description": "机构研究入口 · 全球宏观与多资产研究（点 ↗ 直达官网）。",
+    "description": "The WellSaid Podcast 官方播客与宏观研究，探讨全球市场与多资产配置。",
     "mode": "active",
     "exclude_keywords": []
   },
