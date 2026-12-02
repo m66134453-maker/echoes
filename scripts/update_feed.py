@@ -68,7 +68,7 @@ Show Notes：
     }
 
     resp = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
@@ -118,7 +118,7 @@ def main():
         try:
             resp = requests.get(
                 src["rss"],
-                headers={"User-Agent": "EchoesBot/1.0"},
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"},
                 timeout=20
             )
             resp.raise_for_status()
