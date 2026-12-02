@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:08",
+  "updated_at": "2026-12-02 14:15",
   "items": [
     {
       "id": "nbim-in-good-company-1796184000",
@@ -238,6 +238,30 @@
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap"
     },
     {
+      "id": "richer-wiser-happier-1795914000",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-29",
+      "title_en": "TIP865: Nebius (NBIS): Bull vs. Bear w/ Stig Brodersen, Ralph Summerford & Manish Karira",
+      "title_zh": "人工智能新云服务商 Nebius 深度多空辩论：机遇、风险与估值",
+      "guest_name": "Stig Brodersen, Ralph Summerford & Manish Karira",
+      "guest_background": "Stig Brodersen 为播客主持人，Ralph Summerford 与 Manish Karira 为资深投资者及 The Investor’s Podcast Inner Circle 成员。",
+      "summary_points": [
+        "AI 基础设施建设正推动历史上最大规模的资本支出周期，从服务器机柜延伸至大规模 AI 工厂。",
+        "多头观点认为 Nebius 拥有独特的土地与电力资源，且具备 90 亿美元的客户预付款，资产负债表优于债务缠身的同行。",
+        "空头观点则指出其客户集中度高、过度依赖英伟达（既是供应商又是股东），且未来计算短缺结束后 GPU 租赁可能面临商品化压力。",
+        "在估值分歧方面，Ralph 给出了 402 美元的内在价值估算，而 Manish 则认为未来结果的变动范围过大，难以直接下定论。"
+      ],
+      "tags": [
+        "人工智能",
+        "美股投资",
+        "云计算"
+      ],
+      "link": "98e0da3c-e8b1-11f1-8af6-7b418846258c"
+    },
+    {
       "id": "a16z-show-1795950000",
       "source_id": "a16z-show",
       "source_name": "The a16z Show",
@@ -448,6 +472,29 @@
         "宏观经济预测"
       ],
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/ruchir-sharma-why-the-world-is-betting-on-america-and-predic"
+    },
+    {
+      "id": "richer-wiser-happier-1795654800",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-26",
+      "title_en": "TIP864: Rollins (ROL): Can You Still Make a Killing in Pest Control? w/ Kyle Grieve & Shawn O'Malley",
+      "title_zh": "美股杀虫巨头罗林斯（Rollins）大跌之后：还能投资 pest control 赛道吗？",
+      "guest_name": "Kyle Grieve & Shawn O'Malley",
+      "guest_background": "投资播客《Richer, Wiser, Happier》及价值投资研究团队的主讲人。",
+      "summary_points": [
+        "罗林斯曾创下连续100个季度营收增长的纪录，但受谷歌AI搜索改变客户获取方式的影响，其股价遭遇腰斩。",
+        "虫害控制行业的路线密度是核心护城河，随着区域客户集中度提升，新增客户的边际成本极低，几乎带来纯利。",
+        "节目深入探讨了罗林斯长青的并购策略、家族企业的复利效应，以及目前公司真实的内在价值与投资机会。"
+      ],
+      "tags": [
+        "价值投资",
+        "美股研究",
+        "商业模式"
+      ],
+      "link": "38522b14-e7e7-11f1-b224-43c12ea11d57"
     },
     {
       "id": "latent-space-1795734168",

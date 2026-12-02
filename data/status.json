@@ -173,9 +173,9 @@
     "id": "richer-wiser-happier",
     "name": "Richer, Wiser, Happier",
     "category": "investing",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 2 篇/期",
+    "indexed_count": 2,
     "site_url": "https://www.theinvestorspodcast.com/richer-wiser-happier/",
     "description": "William Green 主持，对话传奇投资人，探索财富与人生智慧。"
   },
