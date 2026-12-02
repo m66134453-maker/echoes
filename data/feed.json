@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 13:58",
+  "updated_at": "2026-12-02 14:08",
   "items": [
     {
       "id": "nbim-in-good-company-1796184000",
@@ -24,6 +24,30 @@
         "财富与人生"
       ],
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/scott-galloway-why-young-men-struggle-ai-loneliness-and-the"
+    },
+    {
+      "id": "latent-space-1796156292",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "title_zh": "双子座4代如何助力谷歌DeepMind重返前沿",
+      "guest_name": "Melvin Johnson & Omar Sanseviero",
+      "guest_background": "来自Google DeepMind的核心研发与工程团队成员，致力于推动大模型在实际工程领域的应用与能力突破。",
+      "summary_points": [
+        "深入探讨了Gemini 4如何学习并执行真实的工程任务，展示了从后训练到模型能力、行为及可用性的全面演进。",
+        "分析了为什么一个看似正确的代码补丁仍然可能通不过合并测试，以及AI Agent处理多天期复杂工程任务时的挑战。",
+        "介绍了谷歌内部超过10万名Antigravity用户如何通过使用反馈塑造模型的后训练过程。",
+        "探讨了TPU软硬件协同设计以及Gemma系列模型在每层嵌入技术上的创新与应用实践。"
+      ],
+      "tags": [
+        "Google DeepMind",
+        "Gemini 4",
+        "大模型工程化"
+      ],
+      "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/"
     },
     {
       "id": "pragmatic-engineer-1796141831",
@@ -71,6 +95,53 @@
         "创新创业"
       ],
       "link": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H"
+    },
+    {
+      "id": "latent-space-1796064696",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "title_zh": "你的大脑不是内存条：Viren Jain谈果蝇大脑图谱与神经科学的未来",
+      "guest_name": "Viren Jain",
+      "guest_background": "Google Research科学家，长期从事神经元和突触的脑图谱绘制及神经科学AI应用研究。",
+      "summary_points": [
+        "Google Research与合作伙伴成功绘制了首个果蝇大脑的微观神经连接图，结合机器学习与人工校对实现了从海量影像到可搜索图谱的突破。",
+        "脑连接图谱不仅展示了神经元之间的物理连接，还能进一步揭示突触机制、神经递质以及苍蝇将头部方向转化为飞行路径的生物学原理。",
+        "从果蝇大脑扩展至斑马鱼和小鼠大脑的研究，将有助于我们更深入地理解药物作用机制、神经活动限制以及未来模拟大脑的可行性。"
+      ],
+      "tags": [
+        "神经科学",
+        "人工智能",
+        "脑科学"
+      ],
+      "link": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
+    },
+    {
+      "id": "capital-allocators-1796029200",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)",
+      "title_zh": "加州公务员退休基金2500亿美元私募股权投资变革：访Anton Orlich",
+      "guest_name": "Anton Orlich",
+      "guest_background": "加州公务员退休基金（CalPERS）副首席投资官兼私募市场主管，主导了该机构2500亿美元私募投资组合的成功转型。",
+      "summary_points": [
+        "Anton Orlich在过去四年中领导CalPERS私募市场投资项目进行了全面转型，使其从行业低分位跃升至前十位表现。",
+        "私募市场的卓越业绩成为推动该养老金基金资助率从60%大幅提升至85%的核心驱动力。",
+        "本次访谈详细探讨了推动此次资产配置逆袭的战略剧本与具体执行细节，并已被哈佛商学院收录为经典案例。",
+        "通过系统性地重塑投资策略与团队执行力，大型机构投资者能够成功实现资产组合的结构性升级。"
+      ],
+      "tags": [
+        "私募股权",
+        "资产配置",
+        "机构投资"
+      ],
+      "link": "https://tedseides.libsyn.com/calpers-250-billion-private-equity-turnaround-anton-orlich-ep530-0"
     },
     {
       "id": "odd-lots-1796029200",
@@ -237,6 +308,54 @@
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox"
     },
     {
+      "id": "dwarkesh-1795802474",
+      "source_id": "dwarkesh",
+      "source_name": "Dwarkesh Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "title_zh": "AI研究员激辩：2029年前我们会迎来超级人工智能吗？",
+      "guest_name": "Ege Erdil 与 Daniel Kokotajlo",
+      "guest_background": "Ege Erdil 为 Google DeepMind 研究员，Daniel Kokotajlo 为 AI Futures Project 研究员、AI 2027 及 AI 2040 报告作者之一。",
+      "summary_points": [
+        "两位嘉宾的核心分歧在于2029年前爆发超越人类的超级人工智能（AGI）概率：Ege Erdil 认为概率约为20%，而 Daniel Kokotajlo 认为超过50%。",
+        "双方均认同无论时间表如何，当前局势已足够激进，人类文明必须认真制定应对方案，并呼吁停止对中国采取敌对立场，以便未来推进全球条约。",
+        "Daniel Kokotajlo 预测AI研究过程将在2027年左右实现全面自动化，若不加以减速干预，人类恐将迅速失去对失控AI的控制。",
+        "Ege Erdil 对2027年的预测偏向务实，认为届时AI将能够击败Steam上的所有视频游戏，并能以人类大致速度操控机器人完成折衣服等简单物理任务。"
+      ],
+      "tags": [
+        "人工智能",
+        "AGI时间表",
+        "AI安全"
+      ],
+      "link": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
+    },
+    {
+      "id": "latent-space-1795817958",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "title_zh": "深入AI训练数据市场：前沿实验室如何购买、定价与构建数据管道",
+      "guest_name": "Gabe Greenberg",
+      "guest_background": "G2i 创始人，致力于通过资深工程师构建 AI 训练数据和强化学习环境。",
+      "summary_points": [
+        "前沿实验室会在独占训练数据和非独占折扣数据之间进行权衡，闲置GPU的需求也推动了现成数据的采购。",
+        "优质的训练任务应当略超当前模型能力，由资深工程师设计任务、选择种子数据并构建评分验证器。",
+        "G2i 在没有风险投资支持的情况下，业务规模从1500万美元增长至约1亿美元。",
+        "训练数据市场的下一个需求增长点将延伸至CAD、机械工程以及芯片设计等专业领域。"
+      ],
+      "tags": [
+        "人工智能",
+        "训练数据",
+        "初创公司"
+      ],
+      "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
+    },
+    {
       "id": "odd-lots-1795770000",
       "source_id": "odd-lots",
       "source_name": "Odd Lots",
@@ -331,6 +450,30 @@
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/ruchir-sharma-why-the-world-is-betting-on-america-and-predic"
     },
     {
+      "id": "latent-space-1795734168",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-26",
+      "title_en": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "title_zh": "Clay AI负责人 Jeff Barg：如何构建支持任何Agent的GTM基础设施",
+      "guest_name": "Jeff Barg",
+      "guest_background": "Clay 公司的 AI 负责人，此前曾是运营告警初创公司 Avenue 的联合创始人（该公司后被 Clay 收购）。",
+      "summary_points": [
+        "Clay 的平台使用量在自身 Agent 与 Claude Code 等外部工具之间接近五五开，这推动他们专注于构建任何 Agent 都能调用的通用 GTM 基础设施。",
+        "早期的 Sculptor 工具由于局限于固定的工具循环而表现不佳，促使团队将其重建为基于云端沙箱的编码 Agent，并引入全新数据层打通 CRM 与 Gong 数据。",
+        "随着推理成本的大幅下降，对全球 4,000 万家公司进行画像分类的成本已降至约 1,500 美元，使企业能够直接对整个潜在市场进行漏斗筛选。",
+        "绝大多数企业过早进行了模型后训练。Jeff 认为只有当推理支出达到千万美元级别时，优化自身模型成本才真正具有财务必要性。"
+      ],
+      "tags": [
+        "AI Agent",
+        "GTM 基础设施",
+        "大模型应用"
+      ],
+      "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
+    },
+    {
       "id": "odd-lots-1795683600",
       "source_id": "odd-lots",
       "source_name": "Odd Lots",
@@ -423,6 +566,29 @@
         "资产配置"
       ],
       "link": "https://rationalreminder.libsyn.com/is-cape-overstating-us-stock-valuations-ben-marshall-437"
+    },
+    {
+      "id": "latent-space-1795645681",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-25",
+      "title_en": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+      "title_zh": "AI时代的技术革命与人文复兴：Thariq Shihipar谈软件工程的未来",
+      "guest_name": "Thariq Shihipar",
+      "guest_background": "OpenAI研究员、知名软件工程师与AI应用探索者，曾多次分享关于AI编程代理与人机交互的前沿洞察。",
+      "summary_points": [
+        "探讨了AI如何让软件生产成本大幅降低，同时让人类有更多时间专注于打磨产品的核心体验与工匠精神。",
+        "分享了编程代理在实际应用中如何打破预期，以及决策模型如何在设计者定义的操作中进行自主选择。",
+        "通过具体的游戏开发和个人软件实验，展示了高频迭代与低门槛试验如何重塑未来的软件工程范式。"
+      ],
+      "tags": [
+        "人工智能",
+        "软件工程",
+        "OpenAI"
+      ],
+      "link": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/"
     },
     {
       "id": "macro-voices-1795625940",
