@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:49",
+  "updated_at": "2026-12-02 16:14",
   "items": [
     {
       "id": "nbim-in-good-company-1796184000",
@@ -24,6 +24,29 @@
         "财富与人生"
       ],
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/scott-galloway-why-young-men-struggle-ai-loneliness-and-the"
+    },
+    {
+      "id": "blackstone-1796108400",
+      "source_id": "blackstone",
+      "source_name": "Blackstone · 黑石",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "Mellody Hobson on Growing Up at Ariel Investments and the Business of Women's Sports",
+      "title_zh": "黑石专访梅洛迪·霍布森：从Ariel投资实习生到联席CEO的领导力法则",
+      "guest_name": "梅洛迪·霍布森 (Mellody Hobson)",
+      "guest_background": "Ariel Investments联席CEO，管理资产达157亿美元。她曾任星巴克、雅诗兰黛和梦工厂动画等知名企业的董事会主席，并担任摩根大通董事，被《时代》杂志评为年度全球最具影响力人物之一。",
+      "summary_points": [
+        "梅洛迪·霍布森从Ariel Investments的实习生做起，最终成长为管理超百亿美元资产的联席CEO，其职业跃升经历极具启发意义。",
+        "节目中深入探讨了塑造其领导者思维的重要导师，以及她数十年职业生涯中始终践行的核心职场智慧与复盘总结。",
+        "作为杰出的女性商业领袖，她不仅在金融投资领域成就斐然，还长期致力于推动金融素养普及并参与多项顶级企业治理。"
+      ],
+      "tags": [
+        "投资理财",
+        "女性领导力",
+        "职业发展"
+      ],
+      "link": "https://insideblackstone.podbean.com/e/mellody-hobson-on-growing-up-at-ariel-investments-and-the-business-of-womens-sports/"
     },
     {
       "id": "latent-space-1796156292",

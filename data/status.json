@@ -233,9 +233,9 @@
     "id": "blackstone",
     "name": "Blackstone · 黑石",
     "category": "investing",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 1 篇/期",
+    "indexed_count": 1,
     "site_url": "https://www.blackstone.com/insights/",
     "description": "Inside Blackstone 官方播客与投资洞察，关注商业、科技与资本趋势。"
   },
