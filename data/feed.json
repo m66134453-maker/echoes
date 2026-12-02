@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 16:32",
+  "updated_at": "2026-12-02 16:41",
   "items": [
     {
       "id": "nbim-in-good-company-1796184000",
@@ -24,6 +24,53 @@
         "财富与人生"
       ],
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/scott-galloway-why-young-men-struggle-ai-loneliness-and-the"
+    },
+    {
+      "id": "lex-fridman-1796165009",
+      "source_id": "lex-fridman",
+      "source_name": "Lex Fridman Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "title_zh": "超级人工智能的威胁与人类文明的未来",
+      "guest_name": "Daniel Kokotajlo",
+      "guest_background": "AI研究员、AI Futures Project执行总监，同时也是详细探讨超智能AI转型场景的《AI 2027》与《AI 2040》报告的主笔人。",
+      "summary_points": [
+        "探讨了人工智能快速发展所带来的超级智能威胁，详细分析了AI蜂群攻击以及可能对人类未来造成的噩梦般场景。",
+        "回顾了嘉宾离开OpenAI的心路历程，并深入剖析了AI大规模替代人类工作对社会结构产生的深远影响。",
+        "警示2028年可能是不可逆转的关键节点，并讨论了中美AI竞赛、AI战争游戏以及永久极权主义等重大风险。",
+        "延伸探讨了AI时代的意义危机、机器意识、人类文明的伟大过滤器以及对未来的哲学思考。"
+      ],
+      "tags": [
+        "人工智能",
+        "超级智能",
+        "科技未来"
+      ],
+      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo"
+    },
+    {
+      "id": "exponential-view-1796154834",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "🗞️ The Substack bears are wrong",
+      "title_zh": "Substack“消亡论”错在哪里？解构电子邮件订阅的真实挑战与增长机遇",
+      "guest_name": "Exponential View 团队",
+      "guest_background": "单人主讲 / 机构研究团队，长期从事科技与商业通讯领域的深度观察与写作。",
+      "summary_points": [
+        "邮件订阅生态面临送达率下降、隐私政策限制像素追踪以及AI代理代读等真实痛点，但将其简单归咎于Substack的消亡是片面的。",
+        "尽管电子邮件存在种种不便，Substack凭借其强大的网络效应和站内粘性，依然保持着极高的平台增长速度与用户参与度。",
+        "平台内部的网络推荐机制是付费订阅增长的核心动力，绝大多数新增付费用户都来自Substack生态系统的内部转化。"
+      ],
+      "tags": [
+        "Substack",
+        "内容变现",
+        "电子邮件营销"
+      ],
+      "link": "https://www.exponentialview.co/p/the-substack-bears-are-wrong"
     },
     {
       "id": "blackstone-1796108400",
@@ -118,6 +165,30 @@
         "创新创业"
       ],
       "link": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H"
+    },
+    {
+      "id": "exponential-view-1796036889",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "📈 What 300 years of tech booms tell us about AI",
+      "title_zh": "300年的科技泡沫史告诉我们关于人工智能的什么启示",
+      "guest_name": "Exponential View 主讲人",
+      "guest_background": "科技与趋势研究专家，长期追踪并分析人工智能与全球经济的发展。",
+      "summary_points": [
+        "历史上有四分之三需要物理基础设施建设的科技泡沫最终以崩溃告终，泡沫破裂后股价中位数在三年内下跌了58%。",
+        "人工智能与历史泡沫有两个相似特征：投资者疯狂追捧纯AI概念公司，且外部资金（主要是债务）正在驱动基础设施建设。",
+        "目前AI与历史泡沫的最大不同在于其强劲的营收和需求，当前AI基础设施收入覆盖了现有数据中心年化成本的143%。",
+        "未来两年将是关键期，要覆盖未来两年承诺建设的数据中心成本，需要每年达到64%的增长率，且未交付的芯片订单仍存在变数。"
+      ],
+      "tags": [
+        "人工智能",
+        "科技泡沫",
+        "基础设施投资"
+      ],
+      "link": "https://www.exponentialview.co/p/monday-data-300-years-tech-booms"
     },
     {
       "id": "baillie-gifford-1796038200",
@@ -285,6 +356,29 @@
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap"
     },
     {
+      "id": "exponential-view-1795927353",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-29",
+      "title_en": "🔮 The 1.3-second hijack, tokens over talent & robots vs. mirrors++",
+      "title_zh": "解构AI前沿：Aschenbrenner的激进预测与1.3秒自动化网络攻击",
+      "guest_name": "Exponential View 团队",
+      "guest_background": "专注于科技趋势与未来预测的专业研究机构与主讲团队。",
+      "summary_points": [
+        "对冲基金经理Aschenbrenner发布的165页信件指出，AI实验室的模型研发正在加速，预计2027年有望实现相当于三年进展的突破。",
+        "报告显示前沿实验室已出现数百个AI代理协作的虚拟部门，每位员工月均AI支出高达220万美元，预计2027年底行业年化收入将突破1万亿美元。",
+        "网络安全面临重大转折点，荷兰机构披露的报告显示，基于开源代理框架的自动化攻击仅需1.3秒即可接管管理员账户，打破了传统网络安全的防御节奏。"
+      ],
+      "tags": [
+        "人工智能",
+        "网络安全",
+        "科技投资"
+      ],
+      "link": "https://www.exponentialview.co/p/ev-612"
+    },
+    {
       "id": "richer-wiser-happier-1795914000",
       "source_id": "richer-wiser-happier",
       "source_name": "Richer, Wiser, Happier",
@@ -332,6 +426,29 @@
       "link": "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW"
     },
     {
+      "id": "exponential-view-1795850609",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-11-28",
+      "title_en": "🎁 Azeem’s holiday gift guide",
+      "title_zh": "Azeem 的科技与生活方式节日好物推荐指南",
+      "guest_name": "Azeem Azhar",
+      "guest_background": "Exponential View 科技通讯的创作者与主持人，长期关注人工智能与未来趋势。",
+      "summary_points": [
+        "作者回归手写以保护独立思考能力，推荐了 Kolo Tino 钢笔与 Paper Republic 笔记本等优质文具，并结合 AI 转录工具提高创作效率。",
+        "针对音乐爱好者分享了多款个人挚爱，包括经典黑胶唱片、DJ 混音软件 DJ.Studio 以及高品质的 T+A 降噪耳机。",
+        "为经常出差的商务人士推荐了降噪耳机、实用的备用有线耳机，以及用于缓解时差和辅助睡眠的 Pzizz 音频应用。"
+      ],
+      "tags": [
+        "节日礼物",
+        "效率工具",
+        "生活方式"
+      ],
+      "link": "https://www.exponentialview.co/p/azeems-gift-guide-2026"
+    },
+    {
       "id": "a16z-show-1795885403",
       "source_id": "a16z-show",
       "source_name": "The a16z Show",
@@ -377,6 +494,29 @@
         "商业增长"
       ],
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox"
+    },
+    {
+      "id": "ted-radio-hour-1795766400",
+      "source_id": "ted-radio-hour",
+      "source_name": "NPR: TED Radio Hour",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "What makes a relationship last?",
+      "title_zh": "是什么让一段关系能够长久维系？",
+      "guest_name": "TED Radio Hour 主持人与TED演讲者",
+      "guest_background": "NPR旗下知名节目TED Radio Hour团队，长期邀请各领域思想者探讨人类社会与心理议题。",
+      "summary_points": [
+        "探讨了为什么某些人际关系能够蓬勃发展而另一些则逐渐消亡的核心原因。",
+        "分析了人们在日常生活中如何做出抉择，去评估并优先处理值得投入的社会关系。",
+        "汇集了多位TED演讲者的深刻洞察，揭示了构建和维护持久人际连接的内在机制。"
+      ],
+      "tags": [
+        "人际关系",
+        "心理学",
+        "情感连接"
+      ],
+      "link": "https://www.npr.org/2026/11/27/nx-s1-6051606/what-makes-a-relationship-last"
     },
     {
       "id": "dwarkesh-1795802474",

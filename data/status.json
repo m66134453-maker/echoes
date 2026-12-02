@@ -438,5 +438,35 @@
     "indexed_count": 0,
     "site_url": "https://commencement.cornell.edu/",
     "description": "校方官方入口 · 毕业典礼与校方演讲（点 ↗ 直达）。"
+  },
+  {
+    "id": "lex-fridman",
+    "name": "Lex Fridman Podcast",
+    "category": "tech",
+    "status": "ok",
+    "message": "已接入 · 已索引 1 篇/期",
+    "indexed_count": 1,
+    "site_url": "https://lexfridman.com/podcast/",
+    "description": "聚焦 AI、科学、工程、数学与人类文明的长篇深度访谈。"
+  },
+  {
+    "id": "exponential-view",
+    "name": "Exponential View",
+    "category": "tech",
+    "status": "ok",
+    "message": "已接入 · 已索引 4 篇/期",
+    "indexed_count": 4,
+    "site_url": "https://www.exponentialview.co/",
+    "description": "Azeem Azhar 主持，探讨 AI 与指数级技术对经济与社会的影响。"
+  },
+  {
+    "id": "ted-radio-hour",
+    "name": "NPR: TED Radio Hour",
+    "category": "voices",
+    "status": "ok",
+    "message": "已接入 · 已索引 1 篇/期",
+    "indexed_count": 1,
+    "site_url": "https://www.npr.org/podcasts/510298/ted-radio-hour",
+    "description": "围绕主题剪辑并串联多位演讲者的观点，提供结构化思想视角。"
   }
 ]
