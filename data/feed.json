@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-03 14:45",
+  "updated_at": "2026-12-03 17:55",
   "items": [
+    {
+      "id": "20vc-1796281620",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "20VC: Leopold's $1 Trillion AI Revenue Prediction | OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20 Billion New Fund | Why YC is the Rolex of Startups",
+      "title_zh": "20VC深度探讨：人工智能万亿营收预测、OpenAI融资瓶颈与风投行业的结构性变革",
+      "guest_name": "20VC 主持人",
+      "guest_background": "单人主讲 / 机构研究团队，专注于全球科技、风险投资与人工智能前沿趋势的深度剖析。",
+      "summary_points": [
+        "深入剖析Leopold提出的AI将实现1万亿美元营收的预测，探讨这一宏伟目标的现实可行性与潜在泡沫。",
+        "分析OpenAI高达200亿美元的最新融资遭遇的困境，以及Anthropic在竞争中带来的压力。",
+        "探讨巨型风投基金的崛起，特别是a16z计划募集200亿美元对传统风投所有权规则的冲击。",
+        "指出SaaS企业的AI重塑窗口期正在关闭，Zapier等传统软件正在向AI Agent转型。"
+      ],
+      "tags": [
+        "人工智能",
+        "风险投资",
+        "OpenAI"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups"
+    },
+    {
+      "id": "odd-lots-1796288400",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "Ezra Klein on Bottlenecks and the AI Boom",
+      "title_zh": "Ezra Klein谈人工智能瓶颈与泡沫：技术繁荣为何难改物理世界的生产力",
+      "guest_name": "Ezra Klein",
+      "guest_background": "《纽约时报》专栏作家，《The Ezra Klein Show》播客主持人，长期关注并思考人工智能对全球社会与经济的深远影响。",
+      "summary_points": [
+        "人工智能技术可能会取得极大的进展，甚至能够解决世界上最著名的数学难题，但在实际生产力上可能依然难以看到显著改变。",
+        "技术进步最终取决于对物理世界的改造，而实体世界的改变在现实中非常困难，这也是当前AI繁荣下的一大瓶颈。",
+        "探讨了人工智能的安全隐患，并形容Anthropic的发展历程如同希腊悲剧般充满宿命感与张力。",
+        "结合德国社会学的视角，探讨了人类对低效率的天然需求，反思了过度追求极限效率带来的冲击。"
+      ],
+      "tags": [
+        "人工智能",
+        "生产力瓶颈",
+        "科技投资"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom"
+    },
+    {
+      "id": "rational-reminder-1796288400",
+      "source_id": "rational-reminder",
+      "source_name": "Rational Reminder",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "Inside the Broken System of Academia (Jonathan Berk and Matt Ringgenberg) | #438",
+      "title_zh": "深入剖析失效的学术出版体系：乔纳森·伯克与马特·林根贝格探讨研究评估的未来",
+      "guest_name": "Jonathan Berk & Matt Ringgenberg",
+      "guest_background": "Jonathan Berk系斯坦福大学商学院金融学教授，Matt Ringgenberg系犹他大学金融学教授，两人共同创立了旨在重构学术研究评估的平台Informed Discourse。",
+      "summary_points": [
+        "传统的学术期刊和同行评审体系由少数匿名裁判把关，容易压制创新想法并沦为晋升和终身教职的守门人。",
+        "“不发表就灭亡”的激励机制扭曲了知识追求，导致学术研究日益复杂且容易出现学术不端行为。",
+        "Informed Discourse平台通过公开、署名的同行批判和持续讨论，替代了二元的发表或拒绝机制，提高了透明度。",
+        "面对人工智能可能带来的海量研究冲击，扩大专家意见池并引入营利性结构或能更好地重塑学术出版的激励机制。"
+      ],
+      "tags": [
+        "学术出版",
+        "同行评审",
+        "科研评价"
+      ],
+      "link": "https://rationalreminder.libsyn.com/inside-the-broken-system-of-academia-jonathan-berk-and-matt-ringgenberg-438"
+    },
     {
       "id": "latent-space-1796264124",
       "source_id": "latent-space",
