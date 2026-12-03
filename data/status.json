@@ -3,9 +3,9 @@
     "id": "dwarkesh",
     "name": "Dwarkesh Podcast",
     "category": "tech",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 2 篇/期",
+    "indexed_count": 2,
     "site_url": "https://www.dwarkesh.com/",
     "description": "走进研究者的思考过程，理解技术路线背后的分歧。"
   },
@@ -468,5 +468,15 @@
     "indexed_count": 1,
     "site_url": "https://www.npr.org/podcasts/510298/ted-radio-hour",
     "description": "围绕主题剪辑并串联多位演讲者的观点，提供结构化思想视角。"
+  },
+  {
+    "id": "bloomberg-surveillance",
+    "name": "Bloomberg Surveillance",
+    "category": "investing",
+    "status": "ok",
+    "message": "已接入 · 已索引 8 篇/期",
+    "indexed_count": 8,
+    "site_url": "https://omny.fm/shows/bloomberg-surveillance",
+    "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }
 ]

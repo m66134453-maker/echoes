@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 13:35",
+  "updated_at": "2026-12-03 14:45",
   "items": [
     {
       "id": "latent-space-1796264124",
@@ -47,6 +47,53 @@
         "企业估值"
       ],
       "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3"
+    },
+    {
+      "id": "bloomberg-surveillance-1796233380",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "Bloomberg Surveillance TV: December 2nd, 2026",
+      "title_zh": "彭博监测：宏观经济展望与市场投资策略分析",
+      "guest_name": "Keith Lerner, William Dudley, David Rubenstein",
+      "guest_background": "汇集了Truist Advisory Services首席投资官、彭博专栏作家及前纽约联储主席、凯雷集团联合创始人等重量级财经嘉宾。",
+      "summary_points": [
+        "深入剖析当前宏观经济走势与美联储货币政策走向，评估通胀与利率变化对金融市场的深远影响。",
+        "探讨全球资本市场的最新动态，为投资者提供大类资产配置策略以及规避潜在风险的专业建议。",
+        "分享顶尖投资机构对私募股权行业发展现状与未来趋势的权威洞察，解读行业面临的机遇与挑战。"
+      ],
+      "tags": [
+        "宏观经济",
+        "投资策略",
+        "美联储政策"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-2nd-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1796223681",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "Remembering Warren Buffett",
+      "title_zh": "缅怀投资传奇沃伦·巴菲特：生平、智慧与长期投资理念",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目主持人，长期追踪全球金融、经济与投资市场动态。",
+      "summary_points": [
+        "多位金融学术界与投资界重磅嘉宾齐聚节目，共同回顾沃伦·巴菲特的生平事迹、传奇投资生涯及其对现代金融市场的深远影响。",
+        "传记作家爱丽丝·施罗德与哥伦比亚大学教授艾比·约瑟夫·科恩深入探讨了巴菲特的卓越商业智慧和留给后世的宝贵精神遗产。",
+        "斯米德资本创始人比尔·斯米德分享了巴菲特作为传奇价值投资人对其投资哲学的重要启发与影响。",
+        "量化与学术界专家探讨了指数基金、市场动量以及巴菲特的投资记录对现代资产管理实践和学术研究的深刻启示。"
+      ],
+      "tags": [
+        "巴菲特",
+        "价值投资",
+        "金融传奇"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/remembering-warren-buffett"
     },
     {
       "id": "goldman-exchanges-1796216400",
@@ -192,6 +239,53 @@
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/scott-galloway-why-young-men-struggle-ai-loneliness-and-the"
     },
     {
+      "id": "bloomberg-surveillance-1796147179",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "Bloomberg Surveillance TV: December 1st, 2026",
+      "title_zh": "彭博监控：全球宏观策略、中国经济展望与科技股走势分析",
+      "guest_name": "Seema Shah, Leland Miller, Ted Mortonson",
+      "guest_background": "汇聚了Principal Asset Management首席全球策略师Seema Shah、China Beige Book CEO Leland Miller以及Baird科技策略董事总经理Ted Mortonson。",
+      "summary_points": [
+        "探讨当前全球宏观经济形势，分析主要资产类别的投资机会与潜在风险，为资产配置提供专业指导。",
+        "深入解读中国经济最新动态与实际运行状况，打破常规认知，评估中国市场的投资价值与周期波动。",
+        "聚焦科技板块发展趋势，剖析前沿技术投资逻辑，帮助投资者在复杂的科技周期中精准捕捉龙头标的。"
+      ],
+      "tags": [
+        "宏观经济",
+        "中国市场",
+        "科技投资"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-1st-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1796134708",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-01",
+      "title_en": "Nvidia Drama and the Market Outlook",
+      "title_zh": "英伟达市场风波与宏观经济展望：解析债券收益率、AI资本支出及全球投资机遇",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance栏目主持人，长期邀请全球金融、经济与投资领域的顶尖专家探讨市场热点。",
+      "summary_points": [
+        "摩根资产管理固定收益CIO Bob Michele探讨了10年期美债收益率走势、通胀预期以及美联储未来加息的可能性。",
+        "Clough Capital董事长Chuck Clough分析了Anthropic与英伟达的资本创造能力，以及黄仁勋相关风波对市场的潜在影响。",
+        "Mackenzie全球量化股票团队负责人Arup Datta指出AI资本支出担忧正驱动资金转向小盘股，他对市场前景保持乐观。",
+        "塞浦路斯共和国总统Nikos Christodoulides介绍了当地经济发展、投资环境以及欧洲宏观经济与安全形势。"
+      ],
+      "tags": [
+        "宏观经济",
+        "美联储",
+        "人工智能"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/nvidia-drama-and-the-market-outlook"
+    },
+    {
       "id": "lex-fridman-1796165009",
       "source_id": "lex-fridman",
       "source_name": "Lex Fridman Podcast",
@@ -331,6 +425,52 @@
         "创新创业"
       ],
       "link": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H"
+    },
+    {
+      "id": "bloomberg-surveillance-1796059722",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "Bloomberg Surveillance TV: November 30th, 2026",
+      "title_zh": "彭博监控：宏观经济、全球风险与主题投资解析",
+      "guest_name": "Bob Elliott, Jonathan Lieber, Lei Qiu",
+      "guest_background": "汇集了来自Unlimited Funds、欧亚集团以及联博资产管理的高管与研究负责人，共同探讨全球经济与市场趋势。",
+      "summary_points": [
+        "探讨了当前宏观经济环境下的资产配置策略与市场表现，分析了不同基金与投资组合的应对之道。",
+        "评估了全球政治与地缘政治风险对美国及国际市场的潜在冲击，为投资者提供前瞻性风险视角。",
+        "聚焦主题投资的前沿方向，深入剖析了科技、绿色能源或新兴产业等领域的长期投资机遇与结构性增长逻辑。"
+      ],
+      "tags": [
+        "宏观经济",
+        "地缘政治",
+        "主题投资"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-november-30th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1796048258",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-30",
+      "title_en": "Global Stocks Rise as AI Trade Extends Comeback, Huang’s Nvidia Comeback Tour",
+      "title_zh": "全球股市随AI交易复苏上涨，英伟达迎来强势反弹",
+      "guest_name": "Paul Sweeney & Judy Lagrou",
+      "guest_background": "Bloomberg Surveillance栏目常驻主持人，长期追踪全球金融、宏观经济与投资动态。",
+      "summary_points": [
+        "受人工智能板块热度回升推动，全球股市延续反弹势头，市场对科技股信心再次增强。",
+        "英伟达近期表现强势，引领半导体及相关AI产业链迎来新一轮的市场关注与资本流入。",
+        "多位来自金融、政策与能源领域的行业专家齐聚节目，深度解析最新的宏观经济与投资趋势。"
+      ],
+      "tags": [
+        "全球股市",
+        "人工智能",
+        "宏观投资"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/global-stocks-rise-as-ai-trade-extends-comeback-huang-s-nvidia-comeback-tour"
     },
     {
       "id": "exponential-view-1796036889",
@@ -660,6 +800,53 @@
         "商业增长"
       ],
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox"
+    },
+    {
+      "id": "bloomberg-surveillance-1795798800",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "Bloomberg Surveillance TV: November 27th, 2026",
+      "title_zh": "彭博监测：全球市场宏观经济、劳动力市场与假日零售表现分析",
+      "guest_name": "Patrick Armstrong, Nicole Bachaud, Matthew Shay",
+      "guest_background": "汇聚了Plurimi Wealth首席投资官Patrick Armstrong、ZipRecruiter劳动力经济学家Nicole Bachaud以及美国零售联合会CEO Matthew Shay等多位行业专家。",
+      "summary_points": [
+        "深入分析当前全球金融市场的宏观经济走势，探讨资深投资专家对资产配置与未来投资回报的核心策略。",
+        "结合ZipRecruiter最新数据，剖析当前劳动力市场的供需变化趋势以及对整体经济复苏的影响。",
+        "聚焦美国零售联合会CEO带来的最新洞察，评估假日购物季的消费者支出表现及零售行业现状。"
+      ],
+      "tags": [
+        "宏观经济",
+        "劳动力市场",
+        "零售行业"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-november-27th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1795791432",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-27",
+      "title_en": "Markets and Black Friday",
+      "title_zh": "聚焦黑色星期五与市场趋势：零售变革、宏观策略及退休新思维",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目主持人，长期追踪全球金融、经济与投资动态。",
+      "summary_points": [
+        "Dana Telsey指出零售与奢侈品行业正在经历变革，黑色星期五期间AI代理购物技术正成为市场关注的新焦点。",
+        "Michael Ball分析了市场开盘走势及潜在催化剂，并探讨当前宏观市场环境是否会重演2018年的走势。",
+        "Bruce Wolfe提出了颠覆性的退休观点，认为现代退休策略的核心不应局限于储蓄，而应转向合理的消费规划。",
+        "Miriam Posner结合新书深入探讨了供应链管理议题，揭示了现代物流网络背后的复杂运行机制。"
+      ],
+      "tags": [
+        "黑色星期五",
+        "零售与科技",
+        "宏观投资"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-and-black-friday"
     },
     {
       "id": "ted-radio-hour-1795766400",
