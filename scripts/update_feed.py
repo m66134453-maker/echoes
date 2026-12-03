@@ -30,6 +30,33 @@ def clean_html(raw_html: str) -> str:
     return text.strip()[:6000]
 
 
+def is_valid_http_url(val: str) -> bool:
+    if not val or not isinstance(val, str):
+        return False
+    s = val.strip()
+    return s.startswith("https://") or s.startswith("http://")
+
+
+def resolve_entry_link(entry, fallback_url: str) -> str:
+    candidates = []
+    if entry.get("link"):
+        candidates.append(str(entry.get("link")).strip())
+
+    for l in entry.get("links") or []:
+        href = l.get("href") if isinstance(l, dict) else getattr(l, "href", "")
+        if href:
+            candidates.append(str(href).strip())
+
+    if entry.get("id"):
+        candidates.append(str(entry.get("id")).strip())
+
+    for cand in candidates:
+        if is_valid_http_url(cand):
+            return cand
+
+    return fallback_url
+
+
 def parse_entry_date(entry):
     parsed = entry.get("published_parsed") or entry.get("updated_parsed")
     if not parsed:
@@ -87,13 +114,27 @@ def load_json(path: Path, default):
 
 def main():
     sources = load_json(SOURCES_FILE, [])
+    source_fallback_map = {}
+    for src in sources:
+        fb = src.get("site_url") or src.get("rss") or ""
+        source_fallback_map[src["id"]] = fb.strip() if is_valid_http_url(fb) else ""
+
     existing_feed = load_json(FEED_FILE, {"updated_at": "", "items": []})
     # Remove initial demo items once real run starts
     existing_items = [
         item for item in existing_feed.get("items", [])
         if not str(item.get("id", "")).startswith("demo-")
     ]
-    seen_links = {item["link"] for item in existing_items}
+
+    # Repair any historical non-HTTP links (e.g. raw UUIDs causing 404 on GitHub Pages)
+    for item in existing_items:
+        cur_link = str(item.get("link") or "").strip()
+        if not is_valid_http_url(cur_link):
+            fb = source_fallback_map.get(item.get("source_id", ""), "")
+            if fb:
+                item["link"] = fb
+
+    seen_links = {item["link"] for item in existing_items if item.get("link")}
 
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=LOOKBACK_DAYS)
@@ -115,6 +156,8 @@ def main():
             })
             continue
 
+        fallback_url = source_fallback_map.get(src["id"], "")
+
         try:
             resp = requests.get(
                 src["rss"],
@@ -129,7 +172,7 @@ def main():
                 if not pub_dt or pub_dt < cutoff:
                     continue
 
-                link = entry.get("link") or entry.get("id")
+                link = resolve_entry_link(entry, fallback_url)
                 title = entry.get("title", "").strip()
                 if not link or link in seen_links:
                     continue
