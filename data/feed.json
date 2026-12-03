@@ -1,6 +1,148 @@
 {
-  "updated_at": "2026-12-02 16:41",
+  "updated_at": "2026-12-03 09:27",
   "items": [
+    {
+      "id": "richer-wiser-happier-1796259600",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
+      "title_zh": "Anthropic股票分析：AI的未来真的价值数万亿美元吗？",
+      "guest_name": "Daniel Mahncke & Shawn O’Malley",
+      "guest_background": "The Intrinsic Value Portfolio 机构研究团队与播客主讲人。",
+      "summary_points": [
+        "Anthropic作为首家向公众投资者公开财务数据的头部AI实验室，其收入从2023年的4100万美元飙升至2026年前九个月的330亿美元，展现了惊人的增长速度。",
+        "尽管业务规模迅速扩张，但公司面临巨大的算力支出承诺，未来二十年需投入近9000亿美元，而当前合同收入相对有限，目前估值接近1.5万亿美元。",
+        "深入剖析了Anthropic独特的公司治理结构、真实的利润率水平，以及在激烈的市场竞争下企业是否真正具备可持续的商业护城河。",
+        "基于全球知识工作市场的巨大潜在空间，从头开始构建了估值模型，探讨当前股价究竟要求投资者相信什么样的长期愿景。"
+      ],
+      "tags": [
+        "Anthropic",
+        "人工智能投资",
+        "美股估值"
+      ],
+      "link": "c536b784-ee09-11f1-8bf8-b7b60cecba13"
+    },
+    {
+      "id": "dwarkesh-1796239383",
+      "source_id": "dwarkesh",
+      "source_name": "Dwarkesh Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "Anthropic & OpenAI should release their secret internal models",
+      "title_zh": "Anthropic与OpenAI等领先AI实验室应当公开其内部最先进的机密模型",
+      "guest_name": "单人主讲 / 机构研究团队",
+      "guest_background": "专注于人工智能前沿安全、治理与递归自我改进（RSI）趋势的独立科技研究者与播客主讲。",
+      "summary_points": [
+        "建议对AI实验室引入强制性等待期，规定新模型在用于研发更强后继模型之前，必须先面向公众外部部署至少90天。",
+        "递归自我改进是人类面临的最危险任务，若模型由于对齐问题不安全而不能向公众发布，更不应该被信任用于实验室内部的递归自我改进。",
+        "让模型对公众可见能够帮助社会各界及早适应、促进对齐迭代，并有效减少激进的行业竞争动态与内部权力过度集中。",
+        "随着AI能力爆发，实验室倾向于将最强模型作为内部机密保留，通过强制公开部署可以减缓过快的递归速率，为人类争取安全缓冲时间。"
+      ],
+      "tags": [
+        "人工智能安全",
+        "AGI治理",
+        "递归自我改进"
+      ],
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap"
+    },
+    {
+      "id": "pragmatic-engineer-1796230596",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "How Ramp builds with AI",
+      "title_zh": "Ramp 如何利用 AI 进行原生转型与工程架构创新",
+      "guest_name": "Rahul Sengottuvelu & Veeral Patel",
+      "guest_background": "Rahul Sengottuvelu 为 Ramp 的 CTO，Veeral Patel 为创始工程师兼应用 AI 负责人。",
+      "summary_points": [
+        "Ramp 从零构建了自主 AI 基础设施，推出了包括智能模型路由 Ramo Router、编码助手 Inspect 和托管代理平台 Laminar 在内的核心系统。",
+        "技术团队通过利用夜间和周末的弹性 GPU 算力层以及模型混用策略，大幅降低了 AI 运行成本并提升了推理效率。",
+        "Ramp 实现了高度的自动化开发工作流，新入职工程师无需配置本地环境，直接通过云端 AI 编程环境进行开发和代码审查。"
+      ],
+      "tags": [
+        "人工智能",
+        "工程架构",
+        "金融科技"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai"
+    },
+    {
+      "id": "a16z-show-1796238145",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+      "title_zh": "人工智能会攻破密码学吗？解读最新研究成果的实际意义",
+      "guest_name": "Robert Hackett, Anne Neuberger, Justin Thaler, Ian Miers",
+      "guest_background": "由 a16z Frontier 主持人 Robert Hackett 携手网络安全与密码学领域的专家 Anne Neuberger、Justin Thaler 和 Ian Miers 共同探讨。",
+      "summary_points": [
+        "尽管近期引发广泛担忧，但最新研究结果表明人工智能并未真正攻破保护银行账户和软件更新的密码学体系。",
+        "Anthropic 近期的格密码学研究成果距离形成实质性攻击仍有很大差距，无需过度恐慌。",
+        "组织和机构当前的核心任务应转向“密码敏捷性”，即清楚自身依赖哪些加密技术并具备快速替换的能力。",
+        "未来应对的核心在于做好准备，迎接人工智能能够以极快速度发现并利用漏洞的世界。"
+      ],
+      "tags": [
+        "人工智能",
+        "密码学",
+        "网络安全"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq"
+    },
+    {
+      "id": "goldman-exchanges-1796216400",
+      "source_id": "goldman-exchanges",
+      "source_name": "Goldman Sachs Exchanges",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "How AI Is Reshaping the Workplace at Goldman Sachs",
+      "title_zh": "高盛高管探讨人工智能如何重塑职场与运营模式",
+      "guest_name": "Marco Argenti 与 Jacqueline Arthur",
+      "guest_background": "Marco Argenti 为高盛首席信息官，Jacqueline Arthur 为全球人力资本管理主管。",
+      "summary_points": [
+        "高盛将技术与人才视为统一的战略议程，AI工具、技能培训与招聘必须融入企业整体运营模式中。",
+        "尽管技术原则和业务准则可以指导AI的应用，但企业文化的核心依然是人，信任与透明度至关重要。",
+        "AI代理的引入使学徒制发生演变，年轻员工更早开始承担监督与管理职责，生产力提升需要持续的实践学习相匹配。"
+      ],
+      "tags": [
+        "人工智能",
+        "职场未来",
+        "企业管理"
+      ],
+      "link": "61128470-e36b-11f1-92b3-7b4009f339b0"
+    },
+    {
+      "id": "knowledge-project-1796212800",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "1060: You Can Build Literally Anything (Alchemy)",
+      "title_zh": "用代码构建一切：深入探讨基础设施即代码项目 Alchemy",
+      "guest_name": "Sam Goodwin",
+      "guest_background": "Alchemy 项目的创建者，专注于基础设施即代码（IaC）与 Effect 框架的深度整合与创新。",
+      "summary_points": [
+        "深入解析 Alchemy 作为垂直整合基础设施即代码工具的独特优势，以及它与 Terraform 和 SST 等传统工具的区别。",
+        "探讨了 Durable Objects 如何改变世界，以及云flare在构建TCP Workers、Tunnels和Proxies等全套云能力方面的优势。",
+        "分析了AI智能体时代的开发堆栈，包括如何通过沙盒机制保护凭证不被AI代理获取，以及管理开源PR面临的挑战。",
+        "展望了未来将整家公司的业务和架构完全用代码表达的宏大愿景，以及AI如何重塑开发者的工作流。"
+      ],
+      "tags": [
+        "基础设施即代码",
+        "软件工程",
+        "人工智能"
+      ],
+      "link": "https://syntax.fm/1060"
+    },
     {
       "id": "nbim-in-good-company-1796184000",
       "source_id": "nbim-in-good-company",
