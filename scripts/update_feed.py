@@ -57,6 +57,37 @@ def resolve_entry_link(entry, fallback_url: str) -> str:
     return fallback_url
 
 
+def normalize_title(title: str) -> str:
+    if not title or not isinstance(title, str):
+        return ""
+    return re.sub(r"\s+", " ", title.strip().lower())
+
+
+def dedupe_items(items: list) -> list:
+    seen_pairs = set()
+    seen_links = set()
+    result = []
+
+    for item in items:
+        src_id = str(item.get("source_id") or "").strip()
+        norm_title = normalize_title(item.get("title_en") or item.get("title_zh") or "")
+        link = str(item.get("link") or "").strip()
+
+        pair_key = (src_id, norm_title) if norm_title else None
+        if pair_key and pair_key in seen_pairs:
+            continue
+        if not pair_key and link and link in seen_links:
+            continue
+
+        if pair_key:
+            seen_pairs.add(pair_key)
+        if link:
+            seen_links.add(link)
+        result.append(item)
+
+    return result
+
+
 def parse_entry_date(entry):
     parsed = entry.get("published_parsed") or entry.get("updated_parsed")
     if not parsed:
@@ -120,13 +151,11 @@ def main():
         source_fallback_map[src["id"]] = fb.strip() if is_valid_http_url(fb) else ""
 
     existing_feed = load_json(FEED_FILE, {"updated_at": "", "items": []})
-    # Remove initial demo items once real run starts
     existing_items = [
         item for item in existing_feed.get("items", [])
         if not str(item.get("id", "")).startswith("demo-")
     ]
 
-    # Repair any historical non-HTTP links (e.g. raw UUIDs causing 404 on GitHub Pages)
     for item in existing_items:
         cur_link = str(item.get("link") or "").strip()
         if not is_valid_http_url(cur_link):
@@ -134,7 +163,14 @@ def main():
             if fb:
                 item["link"] = fb
 
-    seen_links = {item["link"] for item in existing_items if item.get("link")}
+    existing_items = dedupe_items(existing_items)
+
+    seen_links = {str(item.get("link") or "").strip() for item in existing_items if item.get("link")}
+    seen_title_pairs = {
+        (str(item.get("source_id") or "").strip(), normalize_title(item.get("title_en") or ""))
+        for item in existing_items
+        if normalize_title(item.get("title_en") or "")
+    }
 
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=LOOKBACK_DAYS)
@@ -174,7 +210,14 @@ def main():
 
                 link = resolve_entry_link(entry, fallback_url)
                 title = entry.get("title", "").strip()
-                if not link or link in seen_links:
+                norm_title = normalize_title(title)
+                pair_key = (src["id"], norm_title) if norm_title else None
+
+                if not link:
+                    continue
+                if pair_key and pair_key in seen_title_pairs:
+                    continue
+                if not pair_key and link in seen_links:
                     continue
 
                 if any(kw.lower() in title.lower() for kw in src.get("exclude_keywords", [])):
@@ -209,6 +252,8 @@ def main():
                     "link": link
                 })
                 seen_links.add(link)
+                if pair_key:
+                    seen_title_pairs.add(pair_key)
 
             total_for_source = sum(
                 1 for x in (new_items + existing_items) if x["source_id"] == src["id"]
@@ -245,7 +290,8 @@ def main():
         new_items + existing_items,
         key=lambda x: x["published_at"],
         reverse=True
-    )[:MAX_ITEMS_TO_KEEP]
+    )
+    merged = dedupe_items(merged)[:MAX_ITEMS_TO_KEEP]
 
     FEED_FILE.parent.mkdir(parents=True, exist_ok=True)
     FEED_FILE.write_text(
