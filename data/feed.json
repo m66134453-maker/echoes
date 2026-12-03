@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 13:20",
+  "updated_at": "2026-12-03 13:35",
   "items": [
     {
       "id": "latent-space-1796264124",
@@ -47,30 +47,6 @@
         "企业估值"
       ],
       "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3"
-    },
-    {
-      "id": "richer-wiser-happier-1796259600",
-      "source_id": "richer-wiser-happier",
-      "source_name": "Richer, Wiser, Happier",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
-      "title_zh": "Anthropic股票分析：AI的未来真的价值数万亿美元吗？",
-      "guest_name": "Daniel Mahncke & Shawn O’Malley",
-      "guest_background": "The Intrinsic Value Portfolio 机构研究团队与播客主讲人。",
-      "summary_points": [
-        "Anthropic作为首家向公众投资者公开财务数据的头部AI实验室，其收入从2023年的4100万美元飙升至2026年前九个月的330亿美元，展现了惊人的增长速度。",
-        "尽管业务规模迅速扩张，但公司面临巨大的算力支出承诺，未来二十年需投入近9000亿美元，而当前合同收入相对有限，目前估值接近1.5万亿美元。",
-        "深入剖析了Anthropic独特的公司治理结构、真实的利润率水平，以及在激烈的市场竞争下企业是否真正具备可持续的商业护城河。",
-        "基于全球知识工作市场的巨大潜在空间，从头开始构建了估值模型，探讨当前股价究竟要求投资者相信什么样的长期愿景。"
-      ],
-      "tags": [
-        "Anthropic",
-        "人工智能投资",
-        "美股估值"
-      ],
-      "link": "https://www.theinvestorspodcast.com/richer-wiser-happier/"
     },
     {
       "id": "goldman-exchanges-1796216400",
@@ -166,29 +142,6 @@
         "网络安全"
       ],
       "link": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq"
-    },
-    {
-      "id": "goldman-exchanges-1796216400",
-      "source_id": "goldman-exchanges",
-      "source_name": "Goldman Sachs Exchanges",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-02",
-      "title_en": "How AI Is Reshaping the Workplace at Goldman Sachs",
-      "title_zh": "高盛高管探讨人工智能如何重塑职场与运营模式",
-      "guest_name": "Marco Argenti 与 Jacqueline Arthur",
-      "guest_background": "Marco Argenti 为高盛首席信息官，Jacqueline Arthur 为全球人力资本管理主管。",
-      "summary_points": [
-        "高盛将技术与人才视为统一的战略议程，AI工具、技能培训与招聘必须融入企业整体运营模式中。",
-        "尽管技术原则和业务准则可以指导AI的应用，但企业文化的核心依然是人，信任与透明度至关重要。",
-        "AI代理的引入使学徒制发生演变，年轻员工更早开始承担监督与管理职责，生产力提升需要持续的实践学习相匹配。"
-      ],
-      "tags": [
-        "人工智能",
-        "职场未来",
-        "企业管理"
-      ],
-      "link": "https://www.goldmansachs.com/insights/podcasts/exchanges/"
     },
     {
       "id": "knowledge-project-1796212800",
@@ -614,30 +567,6 @@
         "科技投资"
       ],
       "link": "https://www.exponentialview.co/p/ev-612"
-    },
-    {
-      "id": "richer-wiser-happier-1795914000",
-      "source_id": "richer-wiser-happier",
-      "source_name": "Richer, Wiser, Happier",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-29",
-      "title_en": "TIP865: Nebius (NBIS): Bull vs. Bear w/ Stig Brodersen, Ralph Summerford & Manish Karira",
-      "title_zh": "人工智能新云服务商 Nebius 深度多空辩论：机遇、风险与估值",
-      "guest_name": "Stig Brodersen, Ralph Summerford & Manish Karira",
-      "guest_background": "Stig Brodersen 为播客主持人，Ralph Summerford 与 Manish Karira 为资深投资者及 The Investor’s Podcast Inner Circle 成员。",
-      "summary_points": [
-        "AI 基础设施建设正推动历史上最大规模的资本支出周期，从服务器机柜延伸至大规模 AI 工厂。",
-        "多头观点认为 Nebius 拥有独特的土地与电力资源，且具备 90 亿美元的客户预付款，资产负债表优于债务缠身的同行。",
-        "空头观点则指出其客户集中度高、过度依赖英伟达（既是供应商又是股东），且未来计算短缺结束后 GPU 租赁可能面临商品化压力。",
-        "在估值分歧方面，Ralph 给出了 402 美元的内在价值估算，而 Manish 则认为未来结果的变动范围过大，难以直接下定论。"
-      ],
-      "tags": [
-        "人工智能",
-        "美股投资",
-        "云计算"
-      ],
-      "link": "https://www.theinvestorspodcast.com/richer-wiser-happier/"
     },
     {
       "id": "a16z-show-1795950000",
