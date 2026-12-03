@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-03 09:27",
+  "updated_at": "2026-12-03 13:20",
   "items": [
+    {
+      "id": "latent-space-1796264124",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "title_zh": "大模型为何会先掌握科学方法而非生物学本身？",
+      "guest_name": "Sri Kosuri",
+      "guest_background": "Octant 联合创始人兼首席执行官，致力于利用合成生物学和计算方法加速药物发现。",
+      "summary_points": [
+        "AI可能在完全理解细胞内部机制之前，就已经擅长选择和设计下一个实验，这为药物发现软件的构建带来了全新的方向。",
+        "相比于复杂的生物学底层原理，大模型可能更容易先学会像科学方法一样进行实验决策与规划。",
+        "Octant通过构建实验室仪器的内部应用商店以及推进OpenADMET盲测项目，持续探索提高药物研发效率与模型评估的方法。"
+      ],
+      "tags": [
+        "大模型",
+        "药物发现",
+        "合成生物学"
+      ],
+      "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
+    },
+    {
+      "id": "richer-wiser-happier-1796259600",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
+      "title_zh": "Anthropic上市估值解析：万亿美元的AI未来是否值得投资？",
+      "guest_name": "Daniel Mahncke & Shawn O’Malley",
+      "guest_background": "《Richer, Wiser, Happier》播客节目的研究人员与投资分析团队，专注于企业基本面与内在价值评估。",
+      "summary_points": [
+        "Anthropic作为首家向公开投资者公开财务的前沿AI实验室，其营收在短期内实现爆发式增长，大客户留存与客单价显著提升。",
+        "尽管财务数据亮眼，但公司面临未来两年高达近900亿美元的巨额算力资本开支承诺，且面临利润率高估及竞争对手的合围压力。",
+        "核心投资逻辑在于审视其商业模式是否具备真正的技术护城河，特别是在企业客户频繁切换模型及开源模型压价的背景下。",
+        "节目从全球40万亿美元的知识工作市场切入，从底层逻辑对Anthropic进行了全面估值推演，探讨当前万亿市值背后的预期。"
+      ],
+      "tags": [
+        "Anthropic",
+        "人工智能投资",
+        "企业估值"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3"
+    },
     {
       "id": "richer-wiser-happier-1796259600",
       "source_id": "richer-wiser-happier",
@@ -23,7 +70,31 @@
         "人工智能投资",
         "美股估值"
       ],
-      "link": "c536b784-ee09-11f1-8bf8-b7b60cecba13"
+      "link": "https://www.theinvestorspodcast.com/richer-wiser-happier/"
+    },
+    {
+      "id": "goldman-exchanges-1796216400",
+      "source_id": "goldman-exchanges",
+      "source_name": "Goldman Sachs Exchanges",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-02",
+      "title_en": "How AI Is Reshaping the Workplace at Goldman Sachs",
+      "title_zh": "高盛：人工智能如何重塑职场与工作模式",
+      "guest_name": "Marco Argenti 与 Jacqueline Arthur",
+      "guest_background": "Marco Argenti 为高盛首席信息官，Jacqueline Arthur 为全球人力资本管理主管。",
+      "summary_points": [
+        "高盛将技术与人才视为统一的战略议程，AI工具、技能培训、招聘以及工作流程的变革必须纳入企业整体运营模式中。",
+        "尽管有一系列技术准则指引AI的应用，但高盛的企业文化核心依然是人，信任、透明度和人类的问责机制至关重要。",
+        "传统的学徒制正在演变，监督AI智能体使得职业生涯早期的员工就能获得委派任务和监督管理的锻炼机会。",
+        "生产力的提升必须与持续的、实践性的学习以及员工的技能发展相匹配，以应对AI带来的工作性质变化。"
+      ],
+      "tags": [
+        "人工智能",
+        "职场未来",
+        "高盛"
+      ],
+      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD6332108386.mp3"
     },
     {
       "id": "dwarkesh-1796239383",
@@ -117,7 +188,7 @@
         "职场未来",
         "企业管理"
       ],
-      "link": "61128470-e36b-11f1-92b3-7b4009f339b0"
+      "link": "https://www.goldmansachs.com/insights/podcasts/exchanges/"
     },
     {
       "id": "knowledge-project-1796212800",
@@ -498,6 +569,30 @@
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap"
     },
     {
+      "id": "richer-wiser-happier-1795914000",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-11-29",
+      "title_en": "TIP865: Nebius (NBIS): Bull vs. Bear w/ Stig Brodersen, Ralph Summerford & Manish Karira",
+      "title_zh": "深度辩论：AI新型云服务商Nebius (NBIS) 的多空逻辑与投资价值",
+      "guest_name": "Stig Brodersen, Ralph Summerford & Manish Karira",
+      "guest_background": "Stig Brodersen为播客主讲人，Ralph Summerford和Manish Karira为特邀投资嘉宾，共同探讨热门美股与投资逻辑。",
+      "summary_points": [
+        "AI基础设施建设正成为历史上规模最大的资本支出周期，从服务器机柜延伸至大规模AI工厂。",
+        "多头观点认为，Nebius通过拥有土地、电力资源以及90亿美元的客户预付款，建立了资产负债表的独特优势。",
+        "空头观点则指出，公司面临客户高度集中、严重依赖英伟达作为供应商兼股东，且存在算力短缺结束后GPU每小时租赁价格大跌的商品化风险。",
+        "在估值方面，多空双方分歧巨大，多头给出每股402美元的内在价值预估，而另一方则认为结果区间过于宽泛难以定论。"
+      ],
+      "tags": [
+        "美股投资",
+        "人工智能",
+        "Nebius"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8355631574.mp3"
+    },
+    {
       "id": "exponential-view-1795927353",
       "source_id": "exponential-view",
       "source_name": "Exponential View",
@@ -542,7 +637,7 @@
         "美股投资",
         "云计算"
       ],
-      "link": "98e0da3c-e8b1-11f1-8af6-7b418846258c"
+      "link": "https://www.theinvestorspodcast.com/richer-wiser-happier/"
     },
     {
       "id": "a16z-show-1795950000",
@@ -846,7 +941,7 @@
         "美股研究",
         "商业模式"
       ],
-      "link": "38522b14-e7e7-11f1-b224-43c12ea11d57"
+      "link": "https://www.theinvestorspodcast.com/richer-wiser-happier/"
     },
     {
       "id": "latent-space-1795734168",
@@ -1034,7 +1129,7 @@
         "人工智能",
         "开发者工具"
       ],
-      "link": "e15c9062-e7f3-11f1-97c6-177c5a1a3de7"
+      "link": "https://fs.blog/knowledge-project-podcast/"
     },
     {
       "id": "pragmatic-engineer-1795627892",
