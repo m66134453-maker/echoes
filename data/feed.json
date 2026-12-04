@@ -1,6 +1,124 @@
 {
-  "updated_at": "2026-12-04 09:22",
+  "updated_at": "2026-12-04 13:08",
   "items": [
+    {
+      "id": "latent-space-1796357767",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "title_zh": "深入解析 Grok Bot 1.0：当 AI 助手加入团队会议、Slack 与代码库",
+      "guest_name": "Lauren Tan & Matt Palmer",
+      "guest_background": "SpaceXSI及AI领域的资深工程师与研究者，探讨并推动AI代理在实际软件工程工作流中的深度应用。",
+      "summary_points": [
+        "Grok Bot 1.0 能够真正融入团队的 Slack 讨论线程和日常会议中，主动捕捉关键信息并推送到相关负责人的工作流中。",
+        "AI 代理不仅能回答问题，还能实现多bot协作，例如自动将社交媒体反馈转化为云端编码代理在 Cursor 中的实际开发任务。",
+        "面对高强度的软件工程挑战，如一个月内合并上万个PR，AI 助手在处理Bug修复、代码抛光和性能优化等非新功能开发上展现出巨大潜力。",
+        "通过对 AI 技能（skills）进行盲测评估、任务重述优化以及利用独立计算机支持，持续提升始终在线的智能代理的执行效能。"
+      ],
+      "tags": [
+        "AI Agent",
+        "软件工程",
+        "Grok Bot"
+      ],
+      "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+    },
+    {
+      "id": "nbim-in-good-company-1796357400",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "Friday Wrap-Up: The Art of Asking Better Questions and the Best Books of the Year",
+      "title_zh": "周五复盘：如何掌握精妙的提问艺术以及年度最佳商业图书推荐",
+      "guest_name": "Marthe Skaar 与 Nicolai Tangen",
+      "guest_background": "分别担任挪威央行投资管理公司（NBIM）的传讯与外部关系负责人，以及首席执行官。",
+      "summary_points": [
+        "探讨了当人们面对面交流时间减少时对社会和个体产生的深远影响，剖析了现代社会的孤独感问题。",
+        "强调了高质量的对话和精妙的提问技巧对于投资者获取关键信息、做出准确判断的核心价值。",
+        "分享了挪威央行投资管理公司（NBIM）如何对内部分析师进行系统性训练以提升提问能力。",
+        "结合金融时报年度商业图书奖的评选经验，盘点并推荐了多本值得深度阅读的年度好书。"
+      ],
+      "tags": [
+        "投资洞察",
+        "沟通艺术",
+        "书单推荐"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/friday-wrap-up-the-art-of-asking-better-questions-and-the-be"
+    },
+    {
+      "id": "nbim-in-good-company-1796356800",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "रुचिर शर्मा: दुनिया अमेरिका पर दाँव क्यों लगा रही है | In Good Company | (Hindi version)",
+      "title_zh": "全球资本为何持续涌入美国？洛克菲勒国际董事长鲁奇尔·夏尔马深度解析",
+      "guest_name": "鲁奇尔·夏尔马 (Ruchir Sharma)",
+      "guest_background": "知名投资者、金融时报（Financial Times）专栏作家及洛克菲勒国际董事长。",
+      "summary_points": [
+        "全球投资者持续将大量资金投入美国股市，而中国在吸引外资方面正面临诸多困难与挑战。",
+        "美国不断扩大的财政赤字对全球金融市场产生深远影响，成为投资者需要重点关注的风险因素。",
+        "在投资领域中，理性的分析往往被过高估计，而个人的情绪管控与心理素质（ टेम्परामेंट ）却常常被低估。"
+      ],
+      "tags": [
+        "全球投资",
+        "美股市场",
+        "资本流动"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/in-good-company-hindi-version"
+    },
+    {
+      "id": "goldman-exchanges-1796360400",
+      "source_id": "goldman-exchanges",
+      "source_name": "Goldman Sachs Exchanges",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "The Importance of Staying Invested Through Market Cycles",
+      "title_zh": "穿越市场周期：为什么坚持投资与美国市场至关重要",
+      "guest_name": "Sharmin Mossavar-Rahmani",
+      "guest_background": "高盛财富管理投资策略组负责人兼首席投资官，在高盛拥有近34年的丰富从业经验。",
+      "summary_points": [
+        "坚定看好美国市场的领先地位并坚持长期投资美国股票，面对市场的非理性波动，投资组合的调整必须基于高度的确信而非出于恐惧或恐慌。",
+        "战略资产配置应当始终作为投资组合的基石，战术性仓位调整仅可用于捕捉市场错配机会，且应在资产配置的边缘进行。",
+        "地缘政治风险对美国经济增长和企业盈利的影响可能比投资者预期的要有限，其他宏观风险可能更具决定性作用。"
+      ],
+      "tags": [
+        "资产配置",
+        "市场周期",
+        "美股投资"
+      ],
+      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD8795851790.mp3"
+    },
+    {
+      "id": "invest-like-the-best-1796302800",
+      "source_id": "invest-like-the-best",
+      "source_name": "Invest Like the Best",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "title_zh": "戴尔创始人迈克尔·戴尔：穿越科技周期的变革之道与AI时代的全新机遇",
+      "guest_name": "Michael Dell",
+      "guest_background": "戴尔科技（Dell Technologies）创始人兼首席执行官，在长达42年的科技浪潮中成功带领公司穿越多个周期。",
+      "summary_points": [
+        "迈克尔·戴尔指出AI浪潮带来了前所未有的机遇，戴尔正积极推动内部流程全面AI化，利用编程智能代理将过去需要百人一年的软件项目缩短至数周完成。",
+        "面对更快的竞争对手，戴尔选择率先自我颠覆，通过持续的技术迭代和规模化优势在AI基础设施建设和SpaceX等关键伙伴合作中占据核心地位。",
+        "回顾了将戴尔私有化的艰难财务决策，以及从其少年时期利用婚姻记录推销报纸开始，到如今通过62.5亿美元慈善基金支持美国儿童的商业创造力。",
+        "经历42年科技变迁后，迈克尔认为当下是科技史上最令人兴奋的时代，企业必须保持持续进化的危机感，迎接没有终点的变革长跑。"
+      ],
+      "tags": [
+        "人工智能",
+        "企业转型",
+        "科技投资"
+      ],
+      "link": "https://colossus.com/episode/built-to-keep-changing/"
+    },
     {
       "id": "pragmatic-engineer-1796318457",
       "source_id": "pragmatic-engineer",
