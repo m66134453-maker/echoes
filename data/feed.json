@@ -1,6 +1,146 @@
 {
-  "updated_at": "2026-12-03 17:55",
+  "updated_at": "2026-12-04 09:22",
   "items": [
+    {
+      "id": "pragmatic-engineer-1796318457",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "title_zh": "科技行业脉搏：开发者时薪250美元训练AI、IDE走向终结及谷歌账号误封事件",
+      "guest_name": "The Pragmatic Engineer 研究团队",
+      "guest_background": "专注于大厂与初创企业趋势的专业科技与工程研究团队。",
+      "summary_points": [
+        "拥有知名开源贡献的开发者正被Mercor等平台以每小时150至250美元的高薪招募，用于审核AI代码输出。",
+        "微软CEO预言IDE正在淡出主流，JetBrains已着手裁员并探索下一代开发工具的形态。",
+        "一名工程师因测试AI新模型导致整个谷歌账号被封，引发行业对使用重要账号接入新AI产品的担忧。",
+        "行业动态显示，Perplexity遭遇AI攻击，Revolut弃用Anthropic模型转投GLM-5.3。"
+      ],
+      "tags": [
+        "人工智能",
+        "软件工程",
+        "科技趋势"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150"
+    },
+    {
+      "id": "a16z-show-1796310000",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
+      "title_zh": "为什么了解内容是否由人工智能生成依然重要",
+      "guest_name": "Max Spero",
+      "guest_background": "Pangram 的联合创始人兼首席执行官，致力于研究人工智能检测技术及多模态内容识别。",
+      "summary_points": [
+        "随着AI生成内容的泛滥，核心问题已从“AI好坏”转变为“我们是否知道眼前看到的内容是什么”。",
+        "AI检测信号已从明显的特定词汇演变为整篇文章中更微妙的模式，且能力更强的模型并不一定更难被检测。",
+        "Pangram正将其检测技术从纯文本扩展到图像和视频领域，以应对多模态AI时代的内容鉴别挑战。"
+      ],
+      "tags": [
+        "人工智能",
+        "AI检测",
+        "内容鉴别"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX"
+    },
+    {
+      "id": "macro-voices-1796321414",
+      "source_id": "macro-voices",
+      "source_name": "Macro Voices",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+      "title_zh": "特朗普-詹森期权何时到期？探讨AI狂热与政府支持的极限",
+      "guest_name": "Charlie McElligott",
+      "guest_background": "知名宏观策略师与金融市场专家，长期追踪并分析全球资产配置与市场流动性动态。",
+      "summary_points": [
+        "深入探讨了当前人工智能（AI）板块的狂热是否能够持续，分析了市场估值与实际基本面之间的潜在差距。",
+        "指出政府层面的政策支持和干预可能无法根本解决问题，或许只是暂时延缓了资金链和增长压力爆发的时间。",
+        "结合宏观流动性与期权市场动态，评估了未来市场走势的潜在风险与关键转折点。"
+      ],
+      "tags": [
+        "宏观经济",
+        "人工智能",
+        "金融市场"
+      ],
+      "link": "https://macrovoices.podbean.com/e/macrovoices-561-charlie-mcelligott-when-does-the-trump-jensen-put-expire/"
+    },
+    {
+      "id": "bloomberg-surveillance-1796332287",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "Instant Reaction: Key Takeaways From Jensen Huang's Senate Testimony",
+      "title_zh": "黄仁勋国会听证会即时反应：两党对英伟达安全实践表达不满与审视",
+      "guest_name": "Carol Massar & Tim Stenovec",
+      "guest_background": "Bloomberg Businessweek Daily 联合主持人，连线前方记者共同剖析国会听证会焦点。",
+      "summary_points": [
+        "英伟达CEO黄仁勋在参议院银行委员会的公开听证会上遭到两党严厉质询，暴露出对其安全实践和芯片出口监管的强烈不满。",
+        "议员们对英伟达芯片被违规转移至中国市场的问题表现出高度关切，并直言批评黄仁勋的相关应对态度。",
+        "此次听证会表明，作为全球AI芯片领头羊的英伟达及其领导层，未来将持续面临来自美国国会的严格监管与审查。"
+      ],
+      "tags": [
+        "英伟达",
+        "人工智能",
+        "芯片监管"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-daybreak/instant-reaction-key-takeaways-from-jensen-huangs-senate-testimony"
+    },
+    {
+      "id": "bloomberg-surveillance-1796319609",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "Bloomberg Surveillance TV: December 3rd, 2026",
+      "title_zh": "彭博监控：全球投资策略、宏观经济与地缘政治深度解析",
+      "guest_name": "Angelo Kourkafas 等",
+      "guest_background": "汇聚爱德华琼斯资深全球策略师、新世纪顾问公司首席经济学家及TWG全球管理合伙人等多位行业专家。",
+      "summary_points": [
+        "爱德华琼斯资深策略师Angelo Kourkafas探讨了当前全球市场的投资策略布局与资产配置方向。",
+        "新世纪顾问公司首席经济学家Claudia Sahm就宏观经济走势与通胀、就业等核心指标发表了专业洞察。",
+        "TWG全球管理合伙人Amos Hochstein深入分析了地缘政治局势对全球能源与商业投资格局的深远影响。"
+      ],
+      "tags": [
+        "宏观经济",
+        "投资策略",
+        "地缘政治"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-3rd-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1796307265",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "Markets and the AI Trade",
+      "title_zh": "彭博监控：市场动态与人工智能交易",
+      "guest_name": "Tom Keene 与 Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目主持人，长期追踪全球宏观经济、金融市场与投资趋势。",
+      "summary_points": [
+        "Partners Group首席投资策略师Anastasia Amoroso探讨在AI与科技股不确定性背景下的市场催化剂。",
+        "Madison & Wall首席合伙人Brian Weiser分析如何为科技与媒体客户应对市场波动及创作者经济融资报告。",
+        "Fort Washington投资顾问公司副总裁Laura Mayfield分享聚焦消费者的投资策略以及科技波动的影响。",
+        "Deep Dive Analytics创始人Tom Gober指出英伟达的会计问题以及保险行业的杠杆风险。"
+      ],
+      "tags": [
+        "人工智能投资",
+        "宏观经济",
+        "市场波动"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-and-the-ai-trade"
+    },
     {
       "id": "20vc-1796281620",
       "source_id": "20vc",
