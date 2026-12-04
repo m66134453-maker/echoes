@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-04 13:08",
+  "updated_at": "2026-12-04 19:30",
   "items": [
+    {
+      "id": "odd-lots-1796374800",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "Bing Gordon on the Gamification of Everything",
+      "title_zh": "从《模拟人生》到亚马逊Prime：电子游戏如何重塑商业与生活",
+      "guest_name": "Bing Gordon",
+      "guest_background": "美国传奇游戏开发者、电子艺术公司(EA)前首席创意官，后转型为KPCB风险投资人，同时也是亚马逊Prime构想的重要幕后推手。",
+      "summary_points": [
+        "电子游戏开发经验蕴含着深刻的商业与生活哲学，能够为现代产品设计和商业模式创新提供独特的底层方法论。",
+        "嘉宾分享了其在EA传奇的创意生涯，以及这段经历如何反哺其后来的风险投资事业，并直接启发了亚马逊Prime的诞生。",
+        "探讨了人工智能技术将如何深刻重塑未来的游戏产业格局，并介绍了他关于“如何打造让人爱不释手的产品”的新书。"
+      ],
+      "tags": [
+        "游戏产业",
+        "商业创新",
+        "风险投资"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything"
+    },
     {
       "id": "latent-space-1796357767",
       "source_id": "latent-space",
