@@ -34,8 +34,8 @@
     "name": "The a16z Show",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 10 篇/期",
-    "indexed_count": 10,
+    "message": "已接入 · 已索引 11 篇/期",
+    "indexed_count": 11,
     "site_url": "https://a16z.com/podcasts/",
     "description": "硅谷顶级风投视角，追踪 AI、基础设施与科技趋势。"
   },
@@ -474,8 +474,8 @@
     "name": "Bloomberg Surveillance",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 13 篇/期",
-    "indexed_count": 13,
+    "message": "已接入 · 已索引 14 篇/期",
+    "indexed_count": 14,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }

@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-05 12:14",
+  "updated_at": "2026-12-05 21:15",
   "items": [
+    {
+      "id": "a16z-show-1796468400",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-05",
+      "title_en": "Who Decides Which AI Model Is Best? | Arena",
+      "title_zh": "谁来决定哪个AI模型最好？揭秘Arena的盲测与盲投机制",
+      "guest_name": "Anastasios Angelopoulos",
+      "guest_background": "Arena的联合创始人兼首席执行官，致力于通过真实用户的盲测来评估和衡量AI模型的前沿表现。",
+      "summary_points": [
+        "Arena通过数百万次真实用户的匿名盲测和头部对比，能够揭示传统静态基准测试无法捕捉的AI模型真实表现。",
+        "前沿AI实验室纷纷将未发布的模型放到该平台进行测试，依靠大众的真实反馈来实时勾勒AI发展的最新前沿图景。",
+        "平台坚持向用户提供免费访问权限，并通过独特的商业模式与生态闭环，持续推动AI评估方式的演进。",
+        "面对未来能够长时间运行的AI智能体（Agents），评估其能力将需要完全创新的测量方法和标准。"
+      ],
+      "tags": [
+        "人工智能",
+        "模型评估",
+        "科技创新"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c"
+    },
+    {
+      "id": "bloomberg-surveillance-1796464800",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-05",
+      "title_en": "Bloomberg Money: All-Night Trading Set to Start; Spending on Vices & Remembering Warren Buffett",
+      "title_zh": "彭博金融：全天候交易即将启动、恶习消费趋势与缅怀沃伦·巴菲特",
+      "guest_name": "Romi Savova 与 Michelle Meyer",
+      "guest_background": "PensionBee 首席执行官 Romi Savova 和万事达卡经济研究所首席经济学家 Michelle Meyer。",
+      "summary_points": [
+        "全球金融市场正迎来重大变革，全天候交易机制即将正式启动，这将对投资者的交易策略和流动性管理产生深远影响。",
+        "最新消费数据揭示了人们在各类“恶习”相关商品和服务上的支出变化，反映出当前宏观经济环境下的消费者行为偏好。",
+        "节目共同回顾与缅怀了投资巨擘沃伦·巴菲特的传奇投资生涯及其对现代金融与价值投资理念的不朽贡献。"
+      ],
+      "tags": [
+        "金融市场",
+        "消费趋势",
+        "投资巨擘"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-money/all-night-trading-set-to-start-spending-on-vices-remembering-warren-buffett"
+    },
     {
       "id": "all-in-1796430240",
       "source_id": "all-in",
