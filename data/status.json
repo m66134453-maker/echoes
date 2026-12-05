@@ -14,8 +14,8 @@
     "name": "Latent Space",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 7 篇/期",
-    "indexed_count": 7,
+    "message": "已接入 · 已索引 9 篇/期",
+    "indexed_count": 9,
     "site_url": "https://www.latent.space/",
     "description": "从模型能力到真实产品，关注构建、部署与使用中的问题。"
   },
@@ -34,8 +34,8 @@
     "name": "The a16z Show",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 9 篇/期",
-    "indexed_count": 9,
+    "message": "已接入 · 已索引 10 篇/期",
+    "indexed_count": 10,
     "site_url": "https://a16z.com/podcasts/",
     "description": "硅谷顶级风投视角，追踪 AI、基础设施与科技趋势。"
   },
@@ -54,8 +54,8 @@
     "name": "All-In Podcast",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 暂无范围内新内容",
-    "indexed_count": 0,
+    "message": "已接入 · 已索引 1 篇/期",
+    "indexed_count": 1,
     "site_url": "https://www.allinpodcast.co/",
     "description": "科技、经济、政策与创业圈每周热点圆桌讨论。"
   },
@@ -313,9 +313,9 @@
     "id": "capital-group",
     "name": "Capital Group · 资本集团",
     "category": "investing",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 2 篇/期",
+    "indexed_count": 2,
     "site_url": "https://www.capitalgroup.com/asia/institutions/",
     "description": "Capital Ideas 官方播客与全球投研视角，探讨市场、宏观与长期投资。"
   },
@@ -474,8 +474,8 @@
     "name": "Bloomberg Surveillance",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 11 篇/期",
-    "indexed_count": 11,
+    "message": "已接入 · 已索引 13 篇/期",
+    "indexed_count": 13,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }

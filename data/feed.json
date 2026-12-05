@@ -1,6 +1,148 @@
 {
-  "updated_at": "2026-12-04 19:30",
+  "updated_at": "2026-12-05 12:14",
   "items": [
+    {
+      "id": "all-in-1796430240",
+      "source_id": "all-in",
+      "source_name": "All-In Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-05",
+      "title_en": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "title_zh": "全员播客：英伟达与黄仁勋风波、加密恐慌及沃伦·巴菲特的传奇投资遗产",
+      "guest_name": "All-In Podcast 主持人团队",
+      "guest_background": "硅谷知名投资人与企业家组成的播客主讲团队，包括 Chamath Palihapitiya、Jason Calacanis、David Sacks 和 David Friedberg。",
+      "summary_points": [
+        "探讨了投资界传奇人物沃伦·巴菲特的生平遗产与核心投资教训，回顾其对几代投资者的深远影响。",
+        "深入分析了英伟达及黄仁勋近期面临的国会听证会风波、间谍指控叙事转变及国家控制AI的趋势。",
+        "评估了市场对英伟达新战略的反应、开源AI的影响以及真实芯片政策背后的地缘政治博弈。",
+        "讨论了人工智能技术快速发展是否会彻底打破现代密码学体系，引发行业对加密安全的深度恐慌。"
+      ],
+      "tags": [
+        "人工智能",
+        "英伟达",
+        "加密安全"
+      ],
+      "link": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy"
+    },
+    {
+      "id": "latent-space-1796413736",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "title_zh": "解密Ode与Anthropic的15亿美元AI服务巨额押注",
+      "guest_name": "Eddie Siegel & Hugh Wimberly",
+      "guest_background": "Eddie Siegel为Ode联合创始人兼CTO，Hugh Wimberly为该公司资深软件工程师。",
+      "summary_points": [
+        "Ode获得来自Anthropic、Blackstone等机构的15亿美元融资，旨在构建万亿美元级别的AI服务商业帝国。",
+        "公司通过极度精简的资深工程团队替代传统外包咨询，依靠Anthropic的Claude等前沿模型直接为大企业解决高价值痛点。",
+        "传统外包服务按小时计费模式面临严峻挑战，Ode通过深度介入业务、以超预期交付和灵活方案重塑了AI落地服务形态。"
+      ],
+      "tags": [
+        "人工智能",
+        "技术投资",
+        "企业服务"
+      ],
+      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+    },
+    {
+      "id": "latent-space-1796408682",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "title_zh": "解密Artificial Analysis v5：AI模型排行榜如何完成重构",
+      "guest_name": "Micah Hill-Smith 与 George Cameron",
+      "guest_background": "Artificial Analysis 的联合创始人，致力于打造工程师群体广泛使用的 AI 模型性能与成本评测天梯榜。",
+      "summary_points": [
+        "Artificial Analysis 发布了全新的 Intelligence Index v5，其中 60% 的权重来自私有测试集或保留答案，有效防止实验室过度拟合公开测试集。",
+        "探讨了 AI 代理在构建投资委员会演示文稿等复杂任务中的实际表现，指出模型评估不仅要看单次推理成本，还要关注轮次、上下文复用及最终成果质量。",
+        "介绍了开源 Token 路由器与网关 Tokedex，用户可以根据基准测试分数设定质量底线，自动将请求路由至成本最低的合规模型。"
+      ],
+      "tags": [
+        "AI模型评测",
+        "基准测试",
+        "大模型成本"
+      ],
+      "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+    },
+    {
+      "id": "a16z-show-1796398200",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "The Missile Gap: Building the Arsenal for Modern Warfare",
+      "title_zh": "现代战争的导弹缺口：Covenant如何打造大规模量产的精确打击系统",
+      "guest_name": "Abby Denburg",
+      "guest_background": "Covenant公司总裁兼首席增长官，致力于推动可负担的远程精确打击系统的大规模量产。",
+      "summary_points": [
+        "现代战争对数以千计的导弹需求迫切，但许多现有高性能系统最初的设计产量仅为几十枚，形成了巨大的产能缺口。",
+        "Covenant推出的Anthem系统从设计之初就专注于大规模量产，旨在满足盟军对高性价比远程武器的战略需求。",
+        "可信的威慑力量依赖于实际部署的武器系统，而非单纯的订单数量，因此生产本身已成为一项核心战略能力。",
+        "通过在美国和欧洲建立具韧性的供应链与工厂，Covenant致力于实现年产数万套武器系统的宏伟目标。"
+      ],
+      "tags": [
+        "国防科技",
+        "供应链",
+        "风险投资"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c"
+    },
+    {
+      "id": "bloomberg-surveillance-1796406318",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "Bloomberg Surveillance TV: December 4th, 2026",
+      "title_zh": "彭博监控：宏观经济展望、财富管理策略与劳动力市场分析",
+      "guest_name": "Cameron Dawson, Stefano Scarpetta, Ara Kharazian",
+      "guest_background": "汇聚了来自NewEdge Wealth、OECD以及Ramp的首席投资官与首席经济学家，共同探讨宏观经济与市场趋势。",
+      "summary_points": [
+        "NewEdge Wealth首席投资官Cameron Dawson探讨了当前的宏观市场环境与财富管理投资策略。",
+        "OECD首席经济学家Stefano Scarpetta分析了全球经济复苏面临的挑战与主要经济体的增长前景。",
+        "Ramp的首席经济学家Ara Kharazian结合企业支出数据，对劳动力市场和宏观经济走势提供了微观视角。",
+        "多位专家围绕货币政策转向与资产配置的关键节点，给出了专业的前瞻性研判。"
+      ],
+      "tags": [
+        "宏观经济",
+        "财富管理",
+        "投资策略"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-4th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1796398176",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-04",
+      "title_en": "November Jobs Report and Jensen Huang Testimony",
+      "title_zh": "彭博观察：11月就业报告解读与黄仁勋国会证词分析",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance栏目资深主持人，长期追踪全球金融、宏观经济与投资市场动态。",
+      "summary_points": [
+        "多位宏观经济与华尔街专家深入解读最新发布的11月美国就业报告，评估劳动力市场走势对美联储货币政策及整体经济的潜在影响。",
+        "科技行业分析师聚焦英伟达CEO黄仁勋的国会证词、公司未来发展前景，并探讨OpenAI营收未达预期对人工智能板块的波及效应。",
+        "投资机构负责人分享了在当前市场不确定性背景下的股票配置策略，盘点其看好的核心优质标的与避险方向。",
+        "兰博基尼CEO做客节目，就全球高端奢侈车市场的最新供需动态、行业竞争格局及品牌发展战略展开独家对话。"
+      ],
+      "tags": [
+        "宏观经济",
+        "美股投资",
+        "人工智能"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/november-jobs-report-and-jensen-huang-testimony"
+    },
     {
       "id": "odd-lots-1796374800",
       "source_id": "odd-lots",
@@ -117,6 +259,29 @@
         "美股投资"
       ],
       "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD8795851790.mp3"
+    },
+    {
+      "id": "capital-group-1796302800",
+      "source_id": "capital-group",
+      "source_name": "Capital Group · 资本集团",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-03",
+      "title_en": "Investing in the infrastructure behind AI",
+      "title_zh": "投资人工智能背后的实体基础设施",
+      "guest_name": "Dawid Justus",
+      "guest_background": "资本集团（Capital Group）的基金经理，专注于研究技术与物理世界的交汇点及长期投资机会。",
+      "summary_points": [
+        "人工智能正在深刻变革全球经济，但最具吸引力的投资机会可能并不在技术本身，而在其背后的基础设施。",
+        "投资者需要关注技术与现实物理世界的结合点，寻找具备强大管理能力和深厚基本面研究支撑的标的。",
+        "在面对多变的宏观市场环境与地缘政治风险时，保持开放的心态是识别长期投资机遇的关键所在。"
+      ],
+      "tags": [
+        "人工智能",
+        "基础设施投资",
+        "全球经济"
+      ],
+      "link": "https://www.capitalgroup.com/global-disclosures.html"
     },
     {
       "id": "invest-like-the-best-1796302800",
