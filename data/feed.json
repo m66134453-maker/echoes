@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-06 11:53",
+  "updated_at": "2026-12-06 21:19",
   "items": [
+    {
+      "id": "latent-space-1796535421",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-06",
+      "title_en": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "title_zh": "2026年AI百大论文前瞻：alphaXiv团队精选与NeurIPS聚焦",
+      "guest_name": "Rehaan Ahmad, Daniel Kim, Lino Le Van",
+      "guest_background": "alphaXiv团队成员，致力于利用数据分析和开源工具帮助研究人员发现、阅读和复现前沿AI论文。",
+      "summary_points": [
+        "结合alphaXiv平台的数据洞察与人工筛选，盘点2026年最具阅读价值的AI论文，涵盖智能体、后训练、推理优化等多个核心领域。",
+        "嘉宾们重点推荐了多篇突破性论文，包括利用代码检查超长输入的递归语言模型（RLM）以及探索监督微调极限的Finetuning with Sampling。",
+        "深入探讨了当前AI前沿趋势，如循环Transformer的推理终止机制、DeepSeek-V4.1-Flash的架构创新以及AI可解释性方法的有效性验证。"
+      ],
+      "tags": [
+        "NeurIPS",
+        "AI论文",
+        "alphaXiv"
+      ],
+      "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/"
+    },
+    {
+      "id": "a16z-show-1796554800",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-06",
+      "title_en": "Sam Altman: “We’re on the Eve of the Singularity”",
+      "title_zh": "萨姆·奥尔特曼：我们正处于奇点的前夜",
+      "guest_name": "Sam Altman",
+      "guest_background": "OpenAI 联合创始人兼首席执行官，引领全球人工智能技术发展的核心人物。",
+      "summary_points": [
+        "人工智能有望将原本需要一千年的发明压缩至短短一年内完成，人类正处于技术奇点爆发的前夜。",
+        "数学能力的迅猛提升改变了对密码学和递归自我改进的认知，未来可能需要限制AI超越人类的智能上限。",
+        "探讨了数千个智能体集群、科学发现及机器人技术的发展，认为即将到来的变革更像是一场全新的文艺复兴。"
+      ],
+      "tags": [
+        "人工智能",
+        "技术奇点",
+        "Sam Altman"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm"
+    },
+    {
+      "id": "exponential-view-1796550901",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-06",
+      "title_en": "🔮 The internet under attack; the first month above 2°C & human-robot love++",
+      "title_zh": "互联网遭遇安全与文化危机、全球升温突破2度，以及人工智能的前沿进展",
+      "guest_name": "Exponential View 团队",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "互联网和人工智能正在改变文化产业，创作者未来需与粉丝建立更直接的联系以摆脱传统出版的安全性束缚。",
+        "网络安全面临量子计算与AI带来的严峻挑战，美国国安局等机构正加紧推进后量子密码学过渡以应对潜在威胁。",
+        "全球气候变暖创下新纪录，刚刚过去的11月成为有记录以来首个平均气温超过2摄氏度的月份。",
+        "AI应用延伸至多个领域，包括MIT将抗癌药物转化为抗生素、人形机器人情感陪伴引发监管关注等。"
+      ],
+      "tags": [
+        "人工智能",
+        "网络安全",
+        "气候变化"
+      ],
+      "link": "https://www.exponentialview.co/p/ev-613"
+    },
     {
       "id": "richer-wiser-happier-1796518800",
       "source_id": "richer-wiser-happier",
