@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-05 21:15",
+  "updated_at": "2026-12-06 11:53",
   "items": [
+    {
+      "id": "richer-wiser-happier-1796518800",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-06",
+      "title_en": "TIP867: Are You the Biggest Risk in Your Portfolio? w/ David Fagan",
+      "title_zh": "你在投资组合中是最大的风险吗？对话大卫·法根",
+      "guest_name": "David Fagan",
+      "guest_background": "资深投资者、企业管理者及财税专业人士，长期专注于股票投资哲学与简约投资策略的研究与实践。",
+      "summary_points": [
+        "投资者的个人性格与情绪最终会融入投资策略中，因此充分了解自我、建立防范自身偏见的护城河至关重要。",
+        "面对金融危机时，相同的投资组合和顾问在不同投资者身上可能带来截然不同的结果，关键在于应对心态。",
+        "利用指数基金和严格的投资检查清单作为纪律约束，可以有效抵御自身决策过程中的盲目与偏见。"
+      ],
+      "tags": [
+        "投资心理学",
+        "风险管理",
+        "资产配置"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4686768190.mp3"
+    },
+    {
+      "id": "20vc-1796484240",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-05",
+      "title_en": "20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated | Why Foundation Model Companies Are a Race to the Bottom | How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive",
+      "title_zh": "20VC深度访谈：对话理查德·索歇尔，探讨大模型红海竞争、错失Cursor的百亿遗憾与AI世界的底层迷思",
+      "guest_name": "Richard Socher",
+      "guest_background": "Recursive Superintelligence联合创始人兼CEO，曾任Salesforce首席科学家、You.com创始人，也是Hugging Face和Perplexity的早期投资人。",
+      "summary_points": [
+        "基础模型领域正陷入利润微薄的恶性竞争，开源AI在中国的推动下取得了显著领先地位，专有数据的护城河效应可能被高估。",
+        "AI代理和智能工具的爆发将重塑商业格局，企业在AI代理上的支出未来甚至可能超过真人员工，同时引发对传统电商巨头商业模式的颠覆。",
+        "算力短缺在短期内仍将是行业发展的巨大瓶颈，且由于竞争壁垒极高，投资英伟达的潜在竞争对手存在巨大风险。",
+        "由于未能及时投资Cursor等现象级AI编程工具，错失了数十亿美元的巨大商机，成为早期投资生涯中的深刻遗憾。"
+      ],
+      "tags": [
+        "人工智能",
+        "创业投资",
+        "大模型"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive"
+    },
     {
       "id": "a16z-show-1796468400",
       "source_id": "a16z-show",
