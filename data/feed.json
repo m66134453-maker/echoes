@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-07 12:11",
+  "updated_at": "2026-12-07 23:06",
   "items": [
+    {
+      "id": "bloomberg-surveillance-1796654246",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "2027 Market Outlook",
+      "title_zh": "彭博监测：2027年市场展望与宏观经济策略",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 栏目资深主持人，长期追踪全球金融、经济与投资动态。",
+      "summary_points": [
+        "Vontobel联席CEO Christel Rendu de Lint分享了最新的市场展望以及对2027年美国宏观经济的预测。",
+        "法国巴黎银行美国策略与经济主管Calvin Tse探讨了美联储12月会议的预期及长期的利率走势判断。",
+        "渣打银行全球G10外汇研究主管Steve Englander分析了当前的外汇交易机会和美联储政策动向。",
+        "Parametric高级资深投资经理Nisha Patel剖析了债券市场的投资机遇及近期的避险资金流向。"
+      ],
+      "tags": [
+        "宏观经济",
+        "市场展望",
+        "美联储政策"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/2027-market-outlook"
+    },
     {
       "id": "acquired-1796612988",
       "source_id": "acquired",
