@@ -1,6 +1,214 @@
 {
-  "updated_at": "2026-12-07 23:06",
+  "updated_at": "2026-12-08 16:08",
   "items": [
+    {
+      "id": "blackstone-1796713200",
+      "source_id": "blackstone",
+      "source_name": "Blackstone · 黑石",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-08",
+      "title_en": "Uber President and COO Andrew Macdonald on the Future of Driverless Cars",
+      "title_zh": "黑石专访Uber总裁Andrew Macdonald：无人驾驶汽车将如何重塑未来出行与城市形态",
+      "guest_name": "Andrew Macdonald",
+      "guest_background": "Uber总裁兼首席运营官，是Uber资历最深的员工之一，自2012年起加入公司并一路见证并推动了各项核心业务的发展。",
+      "summary_points": [
+        "Uber总裁Andrew Macdonald分享了他在Uber超过十年的任职经历中，关于企业构建与持续增长的心得体会。",
+        "探讨了企业如何在应对创新者窘境的同时不断押注新增长点，并让早期实验成功演变为优化本地商业的外卖业务。",
+        "结合Uber庞大的平台数据，深入剖析了当前美国消费者的行为特征与宏观经济表现。",
+        "展望了无人驾驶汽车的未来发展，探讨其将如何深刻重塑人们的日常生活、出行方式以及城市本身的面貌。"
+      ],
+      "tags": [
+        "Uber",
+        "无人驾驶",
+        "商业创新"
+      ],
+      "link": "https://insideblackstone.podbean.com/e/uber-president-and-coo-andrew-macdonald-on-the-future-of-driverless-cars/"
+    },
+    {
+      "id": "latent-space-1796683443",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "title_zh": "用机器人技术实现个性化细胞疗法：访 Multiply Labs 创始人 Fred Parietti",
+      "guest_name": "Fred Parietti",
+      "guest_background": "MIT 机器人学博士，Multiply Labs 联合创始人兼 CEO，致力于通过机器人自动化技术革新个性化药物与细胞疗法的生产经济学。",
+      "summary_points": [
+        "个性化细胞疗法的批次规模为一，Multiply Labs 通过自动化机器人技术，旨在将原本极其昂贵的定制化药物成本大幅降低。",
+        "在机器人 AI 的应用上，大部分工作可通过手动编码完成，仅靠物理 AI 和模仿学习来解决最后 5% 到 10% 的复杂任务。",
+        "采用基于使用量的收费模式，与客户利益深度绑定，最终目标是将高昂的细胞疗法费用降至普通汽车的价格水平。"
+      ],
+      "tags": [
+        "机器人技术",
+        "细胞疗法",
+        "生物制造"
+      ],
+      "link": "https://latent.space/p/multiply/"
+    },
+    {
+      "id": "a16z-show-1796642154",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
+      "title_zh": "Databricks CEO Ali Ghodsi：当AI不仅协助员工，甚至开始管理公司",
+      "guest_name": "Ali Ghodsi",
+      "guest_background": "Databricks联合创始人兼首席执行官，长期致力于大数据与人工智能技术的企业级应用创新。",
+      "summary_points": [
+        "Databricks内部的AI系统已深入参与公司运营，能够准备会议、分析业务甚至协助决策，让CEO直言‘AI在某种程度上管理着我’。",
+        "企业级AI的最大瓶颈并非大模型的智能水平，而是缺乏组织上下文；如果智能体无法访问公司的会议记录、数据与权限，模型再聪明也无法解决实际问题。",
+        "大企业全面普及AI应用可能还需要5到10年的时间，递归自我改进虽然被过度炒作，但智能体作为全行业生产力增长的核心来源却被严重低估。"
+      ],
+      "tags": [
+        "人工智能",
+        "企业服务",
+        "Databricks"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W"
+    },
+    {
+      "id": "20vc-1796660220",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "20VC: Why OpenAI May Not Survive | Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Bull Case & Bear Case for Data Centres in Space | Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson",
+      "title_zh": "对话资深投资人Steve Jurvetson：OpenAI为何难存活、SpaceX幕后故事与AI时代的终极抉择",
+      "guest_name": "Steve Jurvetson",
+      "guest_background": "知名早期风险投资人，特斯拉与SpaceX的早期投资者，曾长期担任特斯拉和SpaceX董事会成员，也是马斯克的密友之一。",
+      "summary_points": [
+        "探讨了超级智能AI控制的不可行性及AI对齐可能带来的复杂后果，同时分析了中美在AI算力与能源基建上的竞争格局。",
+        "深度剖析了OpenAI未来的生存危机，并对Meta的人才吸引力、Waymo的技术路线以及谷歌在AI领域的反超潜力发表了独特见解。",
+        "结合自身投资经历，评估了太空数据中心的牛市与熊市逻辑，并分享了对埃隆·马斯克真实性格与商业决策的长期观察。"
+      ],
+      "tags": [
+        "人工智能",
+        "风险投资",
+        "特斯拉与SpaceX"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson"
+    },
+    {
+      "id": "capital-allocators-1796634000",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "Powering the Future at LS Power - Darpan Kapadia (EP.531)",
+      "title_zh": "对话LS Power运营长Darpan Kapadia：投资美国电力基础设施与未来能源",
+      "guest_name": "Darpan Kapadia",
+      "guest_background": "LS Power首席运营官（COO），该公司是北美领先的电力生成、输电和能源基础设施开发、投资与运营机构。",
+      "summary_points": [
+        "深入探讨了当前美国市场电力需求的激增现象，分析了持续扩充电力供应所面临的现实挑战与瓶颈。",
+        "LS Power在私募股权领域已筹集200亿美元资产，成功运营14GW的多元化发电项目以及大规模的高压输电线路。",
+        "剖析了能源行业转型与监管、技术复杂性交织所孕育出的长期投资机遇，展现了基础设施投资的巨大潜力。"
+      ],
+      "tags": [
+        "能源投资",
+        "电力基础设施",
+        "私募股权"
+      ],
+      "link": "https://tedseides.libsyn.com/powering-the-future-at-ls-power-darpan-kapadia-ep531"
+    },
+    {
+      "id": "odd-lots-1796634000",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+      "title_zh": "为什么每个人都在为后量子密码学敲响警钟？",
+      "guest_name": "Gorjan Alagic",
+      "guest_background": "计算机科学家，长期研究密码学机制及其在量子计算与人工智能时代的安全性。",
+      "summary_points": [
+        "人工智能与量子计算的快速发展对现有互联网底层的密码学系统构成了严重威胁，引发了各界对网络安全的广泛担忧。",
+        "美国国家安全局（NSA）近期发布报告并建议各界积极准备后量子密码学，获得了亚马逊、苹果、微软、OpenAI等科技巨头的罕见联合背书。",
+        "专家深入解析了支撑互联网安全的基础密码学机制，探讨了AI与量子计算带来的巨大风险，并评估了加密货币未来是否依然安全。"
+      ],
+      "tags": [
+        "网络安全",
+        "后量子密码学",
+        "人工智能"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography"
+    },
+    {
+      "id": "knowledge-project-1796644800",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "1061: Did AI break ALL Crypto?",
+      "title_zh": "人工智能是否彻底颠覆了密码学与加密货币？",
+      "guest_name": "Scott 与 CJ",
+      "guest_background": "Syntax 播客的主持人，长期关注并探讨前沿科技、Web开发及技术趋势。",
+      "summary_points": [
+        "探讨了近期因 Anthropic 在密码分析上的突破以及 VP 不等于 VNP 证明等进展，引发了 AI 是否彻底颠覆传统密码学与加密货币的安全性质疑。",
+        "盘点了近期开发者圈热点，包括 Unkernel 的持续迭代、Android 16 在其上的运行进展，以及 Google 账号因相关操作被封禁的事件。",
+        "关注了前端开发领域的最新动态，涵盖 Foldkit 更名为 Effect UI、Svelte 自定义渲染器的应用，以及 GTA 6 PC 移植版遭遇 DMCA 版权打击等行业新闻。"
+      ],
+      "tags": [
+        "人工智能",
+        "密码学",
+        "软件开发"
+      ],
+      "link": "https://syntax.fm/1061"
+    },
+    {
+      "id": "exponential-view-1796658004",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "📈 Monday data: AI revenue hits $372 billion",
+      "title_zh": "人工智能产业最新数据：年化收入达3720亿美元",
+      "guest_name": "Exponential View 团队",
+      "guest_background": "知名科技与商业趋势研究机构，专注于人工智能等前沿科技对经济与社会的影响。",
+      "summary_points": [
+        "人工智能经济在过去十二个月内创造了2120亿美元的收入，截至11月的年化运行率已达3720亿美元，较去年同期增长四倍。",
+        "人工智能行业收入呈现高速增长态势，规模每六个月翻一番，Anthropic与OpenAI等头部实验室保持强劲的增长速度。",
+        "通过对十大AI实验室招聘岗位的分析发现，11月份的大多数招聘需求集中在市场开拓（GTM）岗位，表明当前阶段AI普及与商业化落地至关重要。"
+      ],
+      "tags": [
+        "人工智能",
+        "产业收入",
+        "商业化落地"
+      ],
+      "link": "https://www.exponentialview.co/p/monday-data-7-dec-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1796663004",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-07",
+      "title_en": "Bloomberg Surveillance TV: December 7th, 2026",
+      "title_zh": "彭博监控：宏观策略、全球贸易与科技股展望",
+      "guest_name": "Kevin Gordon / Kate Kalutkiewicz / Ted Mortonson",
+      "guest_background": "汇丰、嘉信理财、McLarty Associates与Baird的多位宏观、贸易与科技领域资深策略专家与研究主管。",
+      "summary_points": [
+        "嘉信理财宏观研究主管Kevin Gordon深入剖析当前宏观经济走势与市场策略布局。",
+        "McLarty Associates高级常务董事Kate Kalutkiewicz评估最新全球贸易实践与政策走向。",
+        "Baird董事总经理兼科技策略师Ted Mortonson探讨科技板块的投资机遇与前沿趋势。"
+      ],
+      "tags": [
+        "宏观策略",
+        "全球贸易",
+        "科技投资"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-7th-2026"
+    },
     {
       "id": "bloomberg-surveillance-1796654246",
       "source_id": "bloomberg-surveillance",
