@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-08 16:08",
+  "updated_at": "2026-12-08 23:26",
   "items": [
+    {
+      "id": "a16z-show-1796727600",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-08",
+      "title_en": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
+      "title_zh": "好莱坞传奇杰弗瑞·卡森伯格：人工智能正迎来属于电影行业的“皮克斯时刻”",
+      "guest_name": "杰弗瑞·卡森伯格",
+      "guest_background": "好莱坞传奇制片人、梦工厂动画联合创始人及WndrCo创始人，曾见证并推动了数字动画时代的崛起。",
+      "summary_points": [
+        "杰弗瑞·卡森伯格认为当前人工智能在影视行业的变革类似于当年皮克斯动画诞生时引发的震撼，AI将成为拓展创作者想象力的全新媒介工具。",
+        "好莱坞对AI的抗拒遵循了历史规律，正如当年《玩具总动员》面临的内部阻力一样，新技术的核心价值在于大幅降低创作门槛并赋能艺术家。",
+        "硅谷与好莱坞必须建立紧密的合作关系，AI企业需要解决好叙事沟通问题，并在新创意时代中切实保障版权、所有权与创作者报酬。"
+      ],
+      "tags": [
+        "人工智能",
+        "好莱坞",
+        "数字创作"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS"
+    },
+    {
+      "id": "bloomberg-surveillance-1796740669",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-08",
+      "title_en": "Markets and Taxes",
+      "title_zh": "彭博监控：市场动态与税收提案展望",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目长期主持人，每日为您带来全球金融、经济与投资领域的深度解析。",
+      "summary_points": [
+        "Veda Partners联合创始人Henrietta Treyz深度剖析了Mamdani、Hochul以及Schumer等政要提出的最新税收方案。",
+        "Counterpoint Global联席研究主管Michael Mauboussin携其新书《投资思维》亮相，并分享了对全球市场的独到见解。",
+        "洛杉矶港执行董事Gene Seroka回顾了港口创纪录的下半年表现，并评估了美国消费者韧性与关税成本的影响。",
+        "Stifel首席经济学家Lindsey Piegza前瞻并预测了本周举行的美联储货币政策会议走向。"
+      ],
+      "tags": [
+        "宏观经济",
+        "全球市场",
+        "美联储"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-and-taxes"
+    },
     {
       "id": "blackstone-1796713200",
       "source_id": "blackstone",
