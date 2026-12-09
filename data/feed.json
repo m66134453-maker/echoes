@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-08 23:26",
+  "updated_at": "2026-12-09 15:38",
   "items": [
+    {
+      "id": "nbim-in-good-company-1796788800",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "EIB President: Funding Europe’s Future in Tech, Energy and Defence",
+      "title_zh": "欧洲投资银行行长娜迪亚·卡尔维尼奥：如何为欧洲的科技、能源与国防未来提供资金支持",
+      "guest_name": "Nadia Calviño",
+      "guest_background": "欧洲投资银行（EIB）行长，曾任西班牙副首相兼经济大臣，在应对疫情危机和推动欧洲经济政策方面拥有丰富经验。",
+      "summary_points": [
+        "欧洲每年面临数千亿欧元的额外投资缺口，欧洲投资银行正致力于动员资本以弥补技术资金差距并资助人工智能超级工厂。",
+        "讨论了确保欧洲能源安全、推进绿色转型的发展路径，以及如何扩大对国防和乌克兰的信贷支持力度。",
+        "娜迪亚·卡尔维尼奥分享了其在疫情期间担任西班牙副首相兼经济大臣的人性化管理经验，强调了好奇心在领导力中的重要作用。"
+      ],
+      "tags": [
+        "欧洲投资银行",
+        "科技金融",
+        "绿色转型"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/eib-president-funding-europes-future-in-tech-energy-and-defe"
+    },
+    {
+      "id": "goldman-exchanges-1796792400",
+      "source_id": "goldman-exchanges",
+      "source_name": "Goldman Sachs Exchanges",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "Why Scale Matters More in an Uncertain Economy",
+      "title_zh": "为什么在不确定经济环境中，规模至关重要",
+      "guest_name": "Tim Ingrassia",
+      "guest_background": "高盛全球银行业与市场部全球并购联席主席，拥有丰富的企业并购与资本运作经验。",
+      "summary_points": [
+        "规模带来更多抗风险手段：大公司在应对高成本、供应链限制和资本获取方面更具优势，市值超过2000亿美元的企业盈利预期持续上调，而中小企业面临更大压力。",
+        "长期增长潜力影响估值：投资者对公司五年后前景的展望对估值有决定性影响，企业需证明资本支出和收购能够转化为持久的业务增长。",
+        "中小企业并购意愿上升：股价大幅下跌的小企业独立运营受限，其被收购的概率显著增加，买家更愿意为未来增长潜力进行战略投资。"
+      ],
+      "tags": [
+        "宏观经济",
+        "企业规模",
+        "并购投资"
+      ],
+      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9234847782.mp3"
+    },
+    {
+      "id": "latent-space-1796745600",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-08",
+      "title_en": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "title_zh": "Agentic Commerce 的现状：AI 智能体如何自主购买 API 与工具服务",
+      "guest_name": "Jan Čurn",
+      "guest_background": "Apify 联合创始人兼 CEO，致力于为开发者构建网络抓取与自动化工具的双边市场。",
+      "summary_points": [
+        "探讨了 AI 智能体如何自主进行商业交易，包括智能体使用钱包为抓取工具和 API 支付费用的实际案例。",
+        "Apify 平台生态增长迅速，10月份向开发者支付超 200 万美元，展现出面向智能体的工具市场的巨大潜力。",
+        "分析了 x402 与机器支付协议在解决智能体动态付费、API 调用成本不确定性等方面的技术应用。",
+        "探讨了类似 OpenRouter 的工具分发模式，以及如何通过 MCP 协议和明文设计更好地服务智能体时代。"
+      ],
+      "tags": [
+        "Agentic Commerce",
+        "AI 智能体",
+        "Apify"
+      ],
+      "link": "https://latent.space/p/apify/"
+    },
+    {
+      "id": "pragmatic-engineer-1796749168",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-08",
+      "title_en": "What’s a “software factory” anyway?",
+      "title_zh": "到底什么是“软件工厂”？从历史演变到AI时代的实践审视",
+      "guest_name": "The Pragmatic Engineer 团队",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "“软件工厂”一词最早可追溯到1968年，当时旨在通过标准化工具和可复用模块来提升开发效率与质量，但早期受限于技术未能普及。",
+        "进入2026年后，随着AI代理成为熟练的编码员，OpenAI、Stripe等顶尖科技公司纷纷构建并分享了各自融入AI系统的“软件工厂”。",
+        "目前市场上已有众多厂商开始出售定制化的“软件工厂”组件，但也有专家认为团队更应关注工程严谨性而非单纯追求“工厂”概念。",
+        "构建自动化的有效途径可能是引入“暗循环”来生成漏洞修复等任务，而忽略虚浮的“工厂”概念回归良好工程实践或许才是长久之计。"
+      ],
+      "tags": [
+        "软件工程",
+        "AI编程",
+        "技术趋势"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
+    },
+    {
+      "id": "bloomberg-surveillance-1796752117",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-08",
+      "title_en": "Bloomberg Surveillance TV: December 8th, 2026",
+      "title_zh": "彭博观察：欧洲股市策略、科技投资趋势与雪佛龙未来展望",
+      "guest_name": "Beata Manthey、Dan Ives、Michael Wirth",
+      "guest_background": "汇丰欧洲股票策略主管、Yorkville Ives & Co.高级董事总经理兼合伙人、雪佛龙董事长兼CEO。",
+      "summary_points": [
+        "汇丰欧洲股票策略主管Beata Manthey分析了当前欧洲市场的资金流向与投资机会，评估了宏观经济对欧股的影响。",
+        "科技行业资深专家Dan Ives探讨了全球科技股的最新估值、人工智能发展带来的投资机遇以及市场风险。",
+        "雪佛龙CEO Michael Wirth分享了传统能源巨头在能源转型背景下的战略布局、资本开支计划及对全球油气市场的研判。"
+      ],
+      "tags": [
+        "全球股市",
+        "科技投资",
+        "能源转型"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-8th-2026"
+    },
     {
       "id": "a16z-show-1796727600",
       "source_id": "a16z-show",
