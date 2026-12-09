@@ -1,6 +1,148 @@
 {
-  "updated_at": "2026-12-09 15:38",
+  "updated_at": "2026-12-10 01:52",
   "items": [
+    {
+      "id": "pragmatic-engineer-1796833622",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "Building a bare-metal cloud provider with 48 people: Railway",
+      "title_zh": "48人团队如何从零打造裸金属云服务商：专访 Railway 创始人 Jake Cooper",
+      "guest_name": "Jake Cooper",
+      "guest_background": "Railway 创始人兼 CEO，曾任职于 Uber，于 2020 年创立了增长迅速的云服务平台 Railway。",
+      "summary_points": [
+        "Railway 早期源于创始人对复杂 AWS 仪表盘的不满，最初旨在实现几秒钟内快速部署数据库的极简基础设施体验。",
+        "面对传统观点认为自建数据中心不经济的看法，Jake 通过精算发现其服务器投资回报周期仅需 2.5 个月，展现了极高的资金效率。",
+        "公司通过设计高度冗余的机架系统，成功实现了无现场工程师的远程数据中心运营，大幅降低了运维成本。",
+        "凭借专为问答和 AI 代理设计的知识库论坛，Railway 获得了极高的 AI 推荐率，目前平台上 70% 的用户均为 AI 代理。"
+      ],
+      "tags": [
+        "云服务",
+        "基础设施",
+        "创业"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider"
+    },
+    {
+      "id": "a16z-show-1796832000",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "The Parts Bottlenecking American Manufacturing | Amca",
+      "title_zh": "美国制造业的瓶颈：重塑航空航天与国防核心零部件的可制造性",
+      "guest_name": "Jai Malik",
+      "guest_background": "Amca 的联合创始人兼首席执行官，致力于通过技术创新解决美国工业制造与供应链瓶颈。",
+      "summary_points": [
+        "美国工业的真正瓶颈往往不是工厂数量不足，而是那些几十年前设计、根本无法进行快速或大规模量产的陈旧零部件。",
+        "可制造性至关重要：通过重新设计关键的航空航天与国防零部件，使其更易于、更快且更便宜地制造，从而填补产能缺口。",
+        "Amca 创新性地将人工智能辅助工程与实地原型设计、测试及生产相结合，有效保存并传承了老龄化供应商群体的宝贵专业知识。",
+        "重振美国制造业需要软件、工厂、工程师和资本形成合力，多方协同共同推进工业现代化进程。"
+      ],
+      "tags": [
+        "美国制造",
+        "供应链",
+        "人工智能"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-parts-bottlenecking-american-manufacturing-amca-R74YhN8Y"
+    },
+    {
+      "id": "odd-lots-1796806800",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+      "title_zh": "黄仁勋国会听证会背后的巨大影响与华盛顿对AI行业的审视",
+      "guest_name": "Jake Sherman",
+      "guest_background": "Punchbowl News的创始人，长期追踪美国国会政治与华盛顿动态的资深记者。",
+      "summary_points": [
+        "英伟达CEO黄仁勋及总法律顾问近期在华盛顿国会出席听证会，其前后表述的差异引发了立法者的高度关注。",
+        "国会对英伟达的持续审视标志着华盛顿对整个人工智能行业的监管力度正在显著加码。",
+        "节目同时探讨了民主党内部对伊朗战争的分歧、政府关门的可能性以及下一届国会的前景展望。"
+      ],
+      "tags": [
+        "人工智能",
+        "美国国会",
+        "科技监管"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/the-humongous-ramifications-of-the-jensen-hearings-in-dc"
+    },
+    {
+      "id": "knowledge-project-1796817600",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "1062: Is Googling Dead? We Answer Your AI Engineering Questions",
+      "title_zh": "谷歌搜索已死？探讨AI工程化与智能体的实践挑战",
+      "guest_name": "Scott 与 CJ",
+      "guest_background": "Syntax播客的主持人，长期关注前端开发、全栈工程与前沿技术趋势。",
+      "summary_points": [
+        "随着AI回答成为默认选项，传统搜索正在失去主导地位，开发者亟需思考搜索引擎与品牌未来的演变方向。",
+        "在AI代理自主运行的过程中，团队必须通过确定性代码检查器和对抗性AI代码审查来保持代理不偏离轨道。",
+        "面对AI时代泛滥的克隆应用与极易被抄袭的创意，构建产品与公开展示的价值正在经历全面重估。",
+        "AI时代非计算机专业的开发者需要培养独特的领域专长，从而在技术浪潮中保持不可替代的竞争力。"
+      ],
+      "tags": [
+        "人工智能",
+        "软件工程",
+        "AI代理"
+      ],
+      "link": "https://syntax.fm/1062"
+    },
+    {
+      "id": "bloomberg-surveillance-1796838592",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "Bloomberg Surveillance TV: December 9th, 2026",
+      "title_zh": "彭博监控：聚焦市场策略、宏观经济与政治局势",
+      "guest_name": "Sarah Hunt 等",
+      "guest_background": "Alpine Saxon Woods合伙人兼首席市场策略师Sarah Hunt、前美国副总统迈克·彭斯及前费城联储主席Patrick Harker博士。",
+      "summary_points": [
+        "Alpine Saxon Woods合伙人Sarah Hunt深入剖析当前市场策略与资产配置方向。",
+        "前美国副总统迈克·彭斯就政经局势与宏观政策走向发表重要见解与回顾。",
+        "前费城联储主席Patrick Harker博士探讨美国货币政策前景及经济形势。"
+      ],
+      "tags": [
+        "宏观经济",
+        "市场策略",
+        "货币政策"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-9th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1796827311",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "Fed Preview, Export Controls, and Housing",
+      "title_zh": "美联储决议前瞻、出口管制与房地产市场展望",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 资深节目主持人，每日为您带来最新的金融、经济与投资深度剖析。",
+      "summary_points": [
+        "Veda Partners联创Henrietta Treyz深入探讨了出口管制、关税政策、国会动态以及潜在的政府关门风险。",
+        "Huringa首席执行官Melody Wright对未来几年的房地产市场走势持看空态度并分析了背后原因。",
+        "Yacktman Asset Management合伙人Molly Pieroni分享了在近期回撤与股市持续波动背景下的价值投资选股策略。",
+        "MacroPolicy Perspectives总裁Julia Crononado对当天的美联储会议进行了全面前瞻分析。"
+      ],
+      "tags": [
+        "美联储",
+        "宏观经济",
+        "投资策略"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/fed-preview-export-controls-and-housing"
+    },
     {
       "id": "nbim-in-good-company-1796788800",
       "source_id": "nbim-in-good-company",

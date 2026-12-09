@@ -24,8 +24,8 @@
     "name": "The Pragmatic Engineer",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 5 篇/期",
-    "indexed_count": 5,
+    "message": "已接入 · 已索引 6 篇/期",
+    "indexed_count": 6,
     "site_url": "https://newsletter.pragmaticengineer.com/",
     "description": "从公司故事走向工程现场，理解团队如何把产品做出来。"
   },
@@ -34,8 +34,8 @@
     "name": "The a16z Show",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 14 篇/期",
-    "indexed_count": 14,
+    "message": "已接入 · 已索引 15 篇/期",
+    "indexed_count": 15,
     "site_url": "https://a16z.com/podcasts/",
     "description": "硅谷顶级风投视角，追踪 AI、基础设施与科技趋势。"
   },
@@ -134,8 +134,8 @@
     "name": "Odd Lots",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 6 篇/期",
-    "indexed_count": 6,
+    "message": "已接入 · 已索引 7 篇/期",
+    "indexed_count": 7,
     "site_url": "https://www.bloomberg.com/oddlots",
     "description": "Bloomberg 财经播客，探讨金融市场、供应链与宏观微观结构。"
   },
@@ -274,8 +274,8 @@
     "name": "The Knowledge Project",
     "category": "voices",
     "status": "ok",
-    "message": "已接入 · 已索引 4 篇/期",
-    "indexed_count": 4,
+    "message": "已接入 · 已索引 5 篇/期",
+    "indexed_count": 5,
     "site_url": "https://fs.blog/knowledge-project-podcast/",
     "description": "Shane Parrish 主持，探讨心智模型、决策与长期成长。"
   },
@@ -474,8 +474,8 @@
     "name": "Bloomberg Surveillance",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 18 篇/期",
-    "indexed_count": 18,
+    "message": "已接入 · 已索引 20 篇/期",
+    "indexed_count": 20,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }
