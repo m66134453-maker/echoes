@@ -1,6 +1,195 @@
 {
-  "updated_at": "2026-12-10 19:14",
+  "updated_at": "2026-12-11 03:32",
   "items": [
+    {
+      "id": "pragmatic-engineer-1796924176",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "title_zh": "科技脉搏：Anthropic与微软联手遏制开源大模型？及后量子密码学与AI编码洞察",
+      "guest_name": "The Pragmatic Engineer 团队",
+      "guest_background": "专注于大型科技公司与初创企业趋势的深度研究与技术媒体团队。",
+      "summary_points": [
+        "Anthropic与微软正推动相关监管政策，试图通过立法限制开源AI大模型的发展，最终目标可能是彻底禁止开源模型，美国已起草相关的TRACE法案。",
+        "读者对“软件工厂”概念热烈讨论，普遍认为其形态多变，坚实的基础设施比以往任何时候都更容易构建且至关重要。",
+        "由于有报告称Anthropic和OpenAI取得了可能破解椭圆曲线密码学的重大突破，业界正面临向后量子密码学迁移的急迫需求。",
+        "《我的世界》创始人Notch在亲自体验AI辅助编程后，对AI的态度发生了转变，开始意识到其在编码上的能力与局限性。"
+      ],
+      "tags": [
+        "人工智能",
+        "开源模型",
+        "科技监管"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"
+    },
+    {
+      "id": "a16z-show-1796911500",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
+      "title_zh": "零人生物医药：AI如何彻底变革药物研发",
+      "guest_name": "Nicole Fitzgerald",
+      "guest_background": "Tacit Labs 联合创始人兼首席执行官，致力于探索利用人工智能实现端到端自主药物研发的前沿创新。",
+      "summary_points": [
+        "科学研究被认为是继语言、编程和数学之后，AI模型能力拓展的下一个重大前沿阵地。",
+        "实现全自动药物研发的关键不仅在于构建更好的生物学模型，更在于捕获科学家实际工作方式的数据，如设计实验和处理噪声证据。",
+        "Tacit Labs与OpenAI合作开发了LifeSciBench，正积极推动通往长周期科学智能代理的发展。",
+        "未来有望实现“零人生物医药”，使药物研发过程实现高度自主化并大幅降低成本。"
+      ],
+      "tags": [
+        "人工智能",
+        "生物医药",
+        "药物研发"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj"
+    },
+    {
+      "id": "20vc-1796886420",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "20VC: Jensen Huang Grilled By Senate: Can He Come Back? | OpenAI Spends $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Reportedly Off | Cyber Chaos Causes Bitcoin Meltdown",
+      "title_zh": "20VC周报：黄仁勋遭参议院质询、OpenAI支出达450亿美元及科技投资热点洞察",
+      "guest_name": "20VC",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "黄仁勋近期遭到美国参议院质询，引发市场对英伟达未来监管风险与应对策略的广泛讨论与评估。",
+        "OpenAI在营收保持平稳的同时支出高达450亿美元，巨额资金消耗引发行业对其财务可持续性的严格审视。",
+        "Cognition以780亿美元估值完成30亿美元融资，显示出顶尖AI初创企业在资本市场仍受高度追捧。",
+        "Salesforce停止报告Agentforce的年度经常性收入后股价大跌10%，凸显投资者对SaaS巨头AI转型数据的高度敏感。"
+      ],
+      "tags": [
+        "人工智能",
+        "风险投资",
+        "科技财经"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown"
+    },
+    {
+      "id": "in-depth-first-round-1796927700",
+      "source_id": "in-depth-first-round",
+      "source_name": "In Depth · First Round",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "Disrupting the services model behind AI data | Tomer Cohen (Co-founder, CEO of David AI)",
+      "title_zh": "颠覆AI数据服务模式：David AI创始人Tomer Cohen谈语音AI与创业洞察",
+      "guest_name": "Tomer Cohen",
+      "guest_background": "David AI联合创始人兼CEO，曾任Scale AI幕僚长。",
+      "summary_points": [
+        "David AI选择标准化数据集而非定制服务模式，通过高性价比的产品避开红海定制服务的劳务陷阱。",
+        "Tomer认为当前涌现的大量AI数据初创公司多属于短期套利行为，难以构建长期持续的商业壁垒。",
+        "语音交互是AI触及全球数十亿用户的关键路径，而解决当前技术瓶颈将是实现大规模普及的核心。",
+        "在团队招聘和高管筛选上，David AI强调独特的“电梯测试”标准，并在激烈竞争中保持专注力。"
+      ],
+      "tags": [
+        "人工智能",
+        "语音AI",
+        "创业投资"
+      ],
+      "link": "https://traffic.megaphone.fm/FRCH3127282474.mp3"
+    },
+    {
+      "id": "invest-like-the-best-1796907600",
+      "source_id": "invest-like-the-best",
+      "source_name": "Invest Like the Best",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
+      "title_zh": "深入AI前沿实验室：探寻如何教导模型像人类一样学习",
+      "guest_name": "Ben & Asher Spector",
+      "guest_background": "Flapping Airplanes创始人，兄弟二人带领23人团队致力于研究大幅提升AI模型数据效率的新方法。",
+      "summary_points": [
+        "Flapping Airplanes团队反对单纯依赖算力堆砌的 Scaling Law，认为当前AI模型的数据效率比人类低成千上万倍。",
+        "通过缩小模型与人类学习效率的差距，有望彻底解锁价值高达10万亿美元的机器人市场及相关产业应用。",
+        "节目深入探讨了他们如何利用megakernels技术榨取每一块GPU的极致算力，并围绕底层硬件来重新设计模型架构。",
+        "从麻省理工学院的学生孵化经历到创立前沿实验室，他们分享了如何通过聚集顶尖人才来押注AI的下一场技术革命。"
+      ],
+      "tags": [
+        "人工智能",
+        "技术创新",
+        "创业投资"
+      ],
+      "link": "https://colossus.com/episode/the-efficiency-frontier/"
+    },
+    {
+      "id": "macro-voices-1796926538",
+      "source_id": "macro-voices",
+      "source_name": "Macro Voices",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "MacroVoices #562 Jim Bianco: Where The Risk Are: FOMC, Encryption, Gold and France",
+      "title_zh": "MacroVoices第562期：Jim Bianco解析美联储降息预期、AI资本开支及全球地缘与债务风险",
+      "guest_name": "Jim Bianco",
+      "guest_background": "知名宏观经济分析师、Bianco Research创始人，长期致力于金融市场与宏观经济研究。",
+      "summary_points": [
+        "深入探讨美联储的利率前景与政策走向，分析当前宏观环境下的市场风险点与资产配置逻辑。",
+        "评估人工智能（AI）领域的巨额资本开支能否得到实际需求的支撑，剖析科技股投资的可持续性。",
+        "分析网络安全风险以及法国债务危机对全球金融市场与投资者信心的潜在冲击。"
+      ],
+      "tags": [
+        "宏观经济",
+        "美联储",
+        "人工智能"
+      ],
+      "link": "https://macrovoices.podbean.com/e/macrovoices-562-jim-bianco-where-the-risk-are-fomc-encryption-gold-and-france/"
+    },
+    {
+      "id": "bloomberg-surveillance-1796924717",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "Bloomberg Surveillance TV: December 10th, 2026",
+      "title_zh": "彭博监控：全球固定收益与宏观经济展望",
+      "guest_name": "Rick Rieder, Gary Cohn, Esther George",
+      "guest_background": "汇集了贝莱德全球固定收益首席投资官Rick Rieder、IBM副董事长Gary Cohn以及前堪萨斯城联储主席Esther George等顶尖金融与政策专家。",
+      "summary_points": [
+        "贝莱德固收CIO Rick Rieder深度剖析全球债券市场的最新动态与资产配置策略。",
+        "IBM副董事长Gary Cohn就科技巨头发展、企业投资与宏观经济趋势分享深刻见解。",
+        "前堪萨斯城联储主席Esther George评估当前货币政策走向及未来经济面临的潜在挑战。"
+      ],
+      "tags": [
+        "宏观经济",
+        "固定收益",
+        "货币政策"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-10th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1796918043",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "Nvidia Warns of ‘Material’ Fines, Inflation Data in Focus",
+      "title_zh": "英伟达面临重大罚款警告与最新通胀数据聚焦",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目常驻主持人，携手多位顶尖经济学家与行业分析师共同探讨全球宏观经济与科技投资趋势。",
+      "summary_points": [
+        "英伟达近期面临潜在的重大罚款警告，科技研究专家对此事件及其市场影响进行了深度前瞻分析。",
+        "花旗财富管理经济学负责人对最新的美国消费者物价指数（CPI）报告进行了详细拆解与解读。",
+        "外交关系协会高级研究员前瞻性地分析了即将召开的G20峰会及其对全球经济格局的影响。"
+      ],
+      "tags": [
+        "宏观经济",
+        "科技投资",
+        "通胀数据"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/nvidia-warns-of-material-fines-inflation-data-in-focus"
+    },
     {
       "id": "odd-lots-1796893200",
       "source_id": "odd-lots",
@@ -47,6 +236,53 @@
         "基本面研究"
       ],
       "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5837724005.mp3"
+    },
+    {
+      "id": "bloomberg-surveillance-1796851922",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "Instant Reaction: Kevin Warsh on Fed Policy",
+      "title_zh": "美联储政策即时反应：凯文·沃尔什谈美联储货币政策与通胀",
+      "guest_name": "Kevin Warsh",
+      "guest_background": "美联储主席，前美联储理事及金融政策专家。",
+      "summary_points": [
+        "美联储主席凯文·沃尔什在最新政策决定后的新闻发布会上，将美国经济描述为“强劲且持久”的状态。",
+        "沃尔什强调通胀是美国家庭具有腐蚀性的负担，不仅在宏观经济层面有害，更严重侵蚀了民众的幸福感。",
+        "他进一步澄清并缓和了对通胀恶化的担忧，指出当前的通胀问题在于绝对水平过高，而非局势正在进一步恶化。"
+      ],
+      "tags": [
+        "美联储",
+        "货币政策",
+        "通胀"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/instant-reaction-kevin-warsh-on-fed-policy"
+    },
+    {
+      "id": "bloomberg-surveillance-1796845849",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "The Fed Decides: Fed Raises Rates & Projects More Hikes in 2027",
+      "title_zh": "美联储宣布加息并预计未来将继续收紧政策",
+      "guest_name": "Bloomberg Surveillance",
+      "guest_background": "彭博社旗下深度追踪全球宏观经济与金融市场的知名播客栏目。",
+      "summary_points": [
+        "美联储官员一致投票决定将基准联邦基金利率上调25个基点，目标区间升至4%至4.25%。",
+        "尽管面临总统唐纳德·特朗普关于降低借贷成本的要求，美联储仍选择加息以持续对抗顽固通胀。",
+        "最新声明显示，官员们坚信当前的政策行动将有助于推动通胀率按时回归至2%的目标水平。",
+        "点阵图与会后信号表明，为了应对通货膨胀压力，未来一年内可能还会有进一步的加息举措。"
+      ],
+      "tags": [
+        "美联储",
+        "加息",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/the-fed-decides-fed-raises-rates-projects-more-hikes-in-2027"
     },
     {
       "id": "exponential-view-1796840091",
@@ -2584,54 +2820,6 @@
         "开发者工具"
       ],
       "link": "https://fs.blog/knowledge-project-podcast/"
-    },
-    {
-      "id": "pragmatic-engineer-1795627892",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-25",
-      "title_en": "How Anthropic builds software in 2026 with Katelyn Lesse",
-      "title_zh": "Anthropic 如何在 2026 年构建软件：专访平台工程负责人 Katelyn Lesse",
-      "guest_name": "Katelyn Lesse",
-      "guest_background": "Anthropic 平台工程负责人，曾任 Stripe 工程团队负责人，目前带领团队负责 Claude API 以及 Claude Code 等产品的底层基础设施。",
-      "summary_points": [
-        "Anthropic 仅用五个月时间由几位非 Rust 专家工程师将处理所有 Claude Token 的 API 从 Python 单体架构重写为 Rust。",
-        "借助 Claude 辅助编程与影子流量测试机制，团队无需逐行审查所有生成的 Rust 代码即可确保重写结果的正确性。",
-        "Anthropic 内部广泛应用 AI 代理处理日常工作，包括全天候代码审查分类、自动处理低风险合并，以及在人类之前值守 API 报警。",
-        "前沿实验室正演变为“软件工厂”，产品经理能够直接将功能发布至生产环境，传统的编程面试也正逐步被基于 AI 代理的实操考核所取代。"
-      ],
-      "tags": [
-        "Anthropic",
-        "软件工程",
-        "Rust 迁移"
-      ],
-      "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"
-    },
-    {
-      "id": "a16z-show-1795604400",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-25",
-      "title_en": "Replay: Principles and Algorithms for Work and Life | Ray Dalio (2019)",
-      "title_zh": "雷·达里奥谈工作与生活的原则和算法",
-      "guest_name": "Ray Dalio",
-      "guest_background": "知名对冲基金桥水（Bridgewater Associates）创始人，著有《原则》一书。",
-      "summary_points": [
-        "将决策背后的原则写下来并接受历史检验，最终将其转化为算法，能够帮助我们在面对不确定性时做出更好的决策。",
-        "强调理解事物背后的因果关系远比盲目信任黑盒模型更为重要，应当培养彻底的开放心态并从错误中学习。",
-        "在评估人员表现时应更关注决策过程而非单一结果，同时要围绕互补优势来构建团队，认知到自身的局限性。",
-        "明白自己不知道什么往往比自以为知道什么更有价值，系统化的思考方式是实现个人和组织进化的高效途径。"
-      ],
-      "tags": [
-        "雷·达里奥",
-        "决策原则",
-        "认知与算法"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/replay-principles-and-algorithms-for-work-and-life-ray-dalio-2019-c5Xl8LYw"
     }
   ]
 }
