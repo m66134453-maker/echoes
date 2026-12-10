@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-10 01:52",
+  "updated_at": "2026-12-10 19:14",
   "items": [
+    {
+      "id": "odd-lots-1796893200",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+      "title_zh": "彭博经济学如何打造追踪通胀的全新指数",
+      "guest_name": "Anna Wong",
+      "guest_background": "彭博社首席美国经济学家，领导团队开发了追踪美国通胀的“彭博价格项目（BPP）”。",
+      "summary_points": [
+        "彭博经济学团队推出了全新的通胀追踪指数——彭博价格项目（BPP），利用另类数据描绘出极为详细的经济价格趋势图谱。",
+        "BPP指数通过采集农业部调查、汽车交易、房屋租赁、软硬件采购等多元数据，能够精准识别经济中哪些板块过热或冷却。",
+        "节目探讨了BPP数据与官方CPI读数的差异、Hedonics（享乐质量调整）的奥秘，以及美国劳工统计局的当前现状。"
+      ],
+      "tags": [
+        "通胀追踪",
+        "另类数据",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation"
+    },
+    {
+      "id": "richer-wiser-happier-1796864400",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "TIP868: Nubank (NU): Mispriced Compounder or Credit Cycle Casualty? w/ Kyle Grieve & Shawn O'Malley",
+      "title_zh": "深度复盘巴西数字银行Nubank：是被低估的复利机器还是信贷周期的受害者？",
+      "guest_name": "Kyle Grieve 与 Shawn O'Malley",
+      "guest_background": "长期价值投资者，专注于企业深度基本面研究与投资组合管理。",
+      "summary_points": [
+        "Nubank在过去一年半中每股收益接近翻倍并新增超2000万客户，但股价表现停滞不前，引发投资者对其实际价值与增长潜力的重新审视。",
+        "节目深入剖析了Nubank的信贷质量、资金浮存金以及资本效率，探讨了巴西降息周期对其利润来源构成的潜在挑战与影响。",
+        "通过分析圣保罗普通用户的消费行为，评估了该银行长期盈利能力的护城河，并讨论了政府支付系统对其竞争地位带来的机遇或威胁。",
+        "两位嘉宾在公司治理问题上存在分歧，最终结合最新的估值模型对该股票做出了独立且严谨的投资组合决策评估。"
+      ],
+      "tags": [
+        "数字银行",
+        "美股投资",
+        "基本面研究"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5837724005.mp3"
+    },
+    {
+      "id": "exponential-view-1796840091",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-09",
+      "title_en": "🔮 What would it take for orbital data centers to compete with Earth?",
+      "title_zh": "太空数据中心：能否与地球数据中心竞争，代价又是什么？",
+      "guest_name": "Exponential View",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "随着AI算力需求暴涨及地面电网连接瓶颈加剧，太空数据中心凭借近乎无限的太阳能供给，正从科幻走向经济可行性探讨。",
+        "在黎明-黄昏轨道上，太空太阳能面板的发电效率可达地面同等设备的5到6倍，且无需支付高昂电费和等待数年的电网接入。",
+        "随着发射规模扩大和卫星数量达到百万级，规模效应将大幅拉低太空数据中心的部署成本，使其能够高效承载AI批处理等非实时任务。",
+        "尽管太空计算前景广阔，但也带来了卫星拥挤、轨道空间竞争以及上层大气中烧蚀铝污染等不可忽视的外部负面效应。"
+      ],
+      "tags": [
+        "太空数据中心",
+        "人工智能",
+        "科技趋势"
+      ],
+      "link": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive"
+    },
     {
       "id": "pragmatic-engineer-1796833622",
       "source_id": "pragmatic-engineer",
