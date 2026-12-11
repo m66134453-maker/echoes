@@ -1,6 +1,171 @@
 {
-  "updated_at": "2026-12-11 03:32",
+  "updated_at": "2026-12-11 19:59",
   "items": [
+    {
+      "id": "a16z-show-1796986800",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-11",
+      "title_en": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+      "title_zh": "AI模型与实际工作之间的缺失层：访Benedict Evans与Steven Sinofsky",
+      "guest_name": "Benedict Evans 与 Steven Sinofsky",
+      "guest_background": "Benedict Evans为知名科技分析师，Steven Sinofsky为前微软高管及风投合伙人，两人长期深入洞察科技与AI行业发展趋势。",
+      "summary_points": [
+        "当前AI模型虽然发展迅猛，但大众使用仍停留在表面且频率较低，广泛但浅层的应用之间存在巨大差距。",
+        "基础大模型有演变为商品化基础设施的趋势，仅仅给每位员工分发一个聊天机器人并不能改变企业的工作方式。",
+        "下一代伟大公司的机遇可能就隐藏在填补AI模型与实际落地工作之间的“缺失层”之中。",
+        "讨论涵盖了智能代理编程、AI资本支出、就业变革以及从自动化现有工作流转向发明全新工作方式的趋势。"
+      ],
+      "tags": [
+        "人工智能",
+        "科技投资",
+        "企业转型"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ"
+    },
+    {
+      "id": "odd-lots-1796979600",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-11",
+      "title_en": "How Expropriation Is Creating a New Age of State Capitalism",
+      "title_zh": "资产没收与新时代国家资本主义：专访历史学家Nicholas Mulder",
+      "guest_name": "Nicholas Mulder",
+      "guest_background": "历史学家，著有《The Age of Confiscation: Making and Taking Property in the Creation of the Modern World》。",
+      "summary_points": [
+        "荷兰政府以保护关键技术为由接管中国所有的半导体公司Nexperia，凸显了当前地缘政治下国家对资产的所有权干预。",
+        "历史学家Nicholas Mulder指出，没收和征用资产一直是国家建设和经济发展中不可或缺的长期国策工具。",
+        "现代地缘政治竞争加速了没收主义的蔓延，不仅针对地缘对手，也常用于本国公民的资产处置。",
+        "当资产没收能够促进资本的重新分配与有效配置时，它在历史上并不总是一个完全负面的经济现象。"
+      ],
+      "tags": [
+        "国家资本主义",
+        "资产没收",
+        "地缘政治"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/how-expropriation-is-creating-a-new-age-of-state-capitalism"
+    },
+    {
+      "id": "nbim-in-good-company-1796961600",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-11",
+      "title_en": "Friday Wrap-Up: Europe's Strengths and Succession Planning",
+      "title_zh": "周五复盘：欧洲企业的优势、赴美发展及接班人规划",
+      "guest_name": "Nicolai Tangen 与 Marthe Skaar",
+      "guest_background": "Nicolai Tangen 为挪威央行投资管理公司（NBIM）CEO，Marthe Skaar 为该机构通信与外部关系负责人。",
+      "summary_points": [
+        "探讨了为何众多欧洲本土企业倾向于选择美国作为业务增长的主战场，并剖析了欧洲在全球市场中真正的核心优势所在。",
+        "结合本周的市场动态，深入分析了当前网络安全风险对资本市场和企业运营带来的潜在影响与挑战。",
+        "分享了基金内部的管理动态，重点聚焦于团队建设、人才发展以及高管的接班人规划等组织核心议题。",
+        "节目最后由主持人分享了个人夏季阅读的书单推荐，为听众提供轻松的跨界启发与阅读指引。"
+      ],
+      "tags": [
+        "欧洲经济",
+        "企业管理",
+        "风险投资"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/friday-wrap-up-europes-strengths-and-succession-planning"
+    },
+    {
+      "id": "latent-space-1796939510",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "title_zh": "深入 Lovable：百亿美金“氛围编程”机器背后的工程实践",
+      "guest_name": "Fabian Hedin",
+      "guest_background": "Lovable 联合创始人兼 CTO，致力于探索 AI 驱动的软件开发与“氛围编程”的工程落地。",
+      "summary_points": [
+        "探讨了为什么 Lovable 的第一个多智能体系统反而让产品变得更糟，以及团队如何在多智能体协作与代码质量评估中找到平衡。",
+        "介绍了产品中的 Drafts 功能如何允许用户同时尝试多个开发方向，并通过技术创新显著降低了预览和运行时的内存开销。",
+        "剖析了目前 AI 生成应用容易千篇一律的痛点，并展望了未来 AI 智能体自主完成公司注册等更复杂的业务流程。"
+      ],
+      "tags": [
+        "AI编程",
+        "软件工程",
+        "大模型应用"
+      ],
+      "link": "https://latent.space/p/lovable/"
+    },
+    {
+      "id": "rational-reminder-1796898600",
+      "source_id": "rational-reminder",
+      "source_name": "Rational Reminder",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "How Fidelity Builds its Factor ETFs (Bobby Barnes) | #439",
+      "title_zh": "富达投资是如何构建因子ETF的？",
+      "guest_name": "Bobby Barnes",
+      "guest_background": "曾任美国宇航局（NASA）电气工程师，现任富达投资（Fidelity Investments）量化指数解决方案主管。",
+      "summary_points": [
+        "量化投资与基本面投资并非对立，而是高度互补的，结合两者的优势能够实现世界级的资产管理。",
+        "因子表现的底层驱动力并非传统的风险溢价，而是企业的盈利惊喜和预测修正带来的基本面变化。",
+        "通过多维度指标科学衡量价值，并将量化模型与行业基本面研究深度结合，从而有效避免投资组合中的隐性风险。",
+        "在构建策略时，资产配置者应当清晰了解自己所承担的实际风险敞口，并在单因子与多因子策略之间进行权衡。"
+      ],
+      "tags": [
+        "量化投资",
+        "因子策略",
+        "资产配置"
+      ],
+      "link": "https://rationalreminder.libsyn.com/how-fidelity-builds-its-factor-etfs-bobby-barnes-439"
+    },
+    {
+      "id": "ms-hard-lessons-1796878800",
+      "source_id": "ms-hard-lessons",
+      "source_name": "Morgan Stanley · Hard Lessons",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "Hard Lessons: Mike Arougheti",
+      "title_zh": "残酷的教训：迈克·阿鲁盖蒂谈逆势投资的艺术",
+      "guest_name": "Mike Arougheti",
+      "guest_background": "Ares Management的联合创始人兼首席执行官，曾在全球金融危机期间完成了私募信贷史上最具变革性的收购之一。",
+      "summary_points": [
+        "在做出逆势投资决策之前，必须做好充分的准备工作，这是应对市场不确定性和风险的基础保障。",
+        "回顾全球金融危机期间的颠覆性收购经验，阐述了如何在充满动荡的环境中精准把握投资时机。",
+        "深入探讨了机构投资者应如何在投资过程中坚定核心信念，以及在何种情况下应当果断选择退出。"
+      ],
+      "tags": [
+        "私募信贷",
+        "逆势投资",
+        "风险管理"
+      ],
+      "link": "https://pscrb.fm/rss/p/rss.art19.com/episodes/501835f4-6244-4a7d-9856-0ac3595fd418.mp3?rss_browser=BAhJIgtTYWZhcmkGOgZFVA%3D%3D--e8daa48e4e049c2293a0ad1663b4a762c475e386"
+    },
+    {
+      "id": "capital-group-1796907600",
+      "source_id": "capital-group",
+      "source_name": "Capital Group · 资本集团",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-10",
+      "title_en": "From rockets to data centers: The new economics of space",
+      "title_zh": "从火箭到数据中心：太空经济的全新投资逻辑",
+      "guest_name": "Andrei Muresianu",
+      "guest_background": "资本集团（Capital Group）股票分析师，专注于太空经济与近地技术领域的投资研究。",
+      "summary_points": [
+        "近地技术的快速发展推动了新一轮太空竞赛，蓬勃发展的太空经济正吸引着全球投资者的广泛关注。",
+        "太空基础设施的商业化应用正在加速，从轨道数据中心到卫星无线网络，催生了全新的经济形态与商业模式。",
+        "随着技术成熟与成本下降，太空不再只是科研探索的前沿，而是具备巨大商业价值与投资回报的新兴市场。"
+      ],
+      "tags": [
+        "太空经济",
+        "科技投资",
+        "轨道数据中心"
+      ],
+      "link": "https://www.capitalgroup.com/global-disclosures.html"
+    },
     {
       "id": "pragmatic-engineer-1796924176",
       "source_id": "pragmatic-engineer",
@@ -2656,170 +2821,6 @@
         "大模型应用"
       ],
       "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
-    },
-    {
-      "id": "odd-lots-1795683600",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-26",
-      "title_en": "Marc Levinson on How UPS Created Modern Logistics",
-      "title_zh": "Marc Levinson：UPS如何创造了现代物流体系",
-      "guest_name": "Marc Levinson",
-      "guest_background": "知名经济史学家与作家，著有关于UPS创始人詹姆斯·凯西及现代物流发展的传记作品。",
-      "summary_points": [
-        "UPS的前身是1907年创立于西雅图的自行车快递公司，其创始人詹姆斯·凯西刻意保持低调，使得公司的早期历史鲜为人知。",
-        "UPS通过创新实践解决物流行业的最后一公里难题，并大力普及了现代包裹递送服务，成为全球化生活的重要基石。",
-        "科学管理理论深度影响了UPS的早期运营，从配送路线规划到卡车和制服的设计，无不体现出高度的标准化。"
-      ],
-      "tags": [
-        "现代物流",
-        "UPS",
-        "商业史"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/marc-levinson-on-how-ups-created-modern-logistics"
-    },
-    {
-      "id": "a16z-show-1795690800",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-26",
-      "title_en": "Replay: On Food as Medicine (2020)",
-      "title_zh": "以食为药：营养如何重塑医疗健康与慢性病管理",
-      "guest_name": "Julie Yoo",
-      "guest_background": "a16z合伙人，专注于医疗健康领域的投资与前沿趋势探讨。",
-      "summary_points": [
-        "探讨将食物作为医疗干预手段的潜力，分析营养在预防和管理慢性疾病以及降低整体医疗成本方面的重要作用。",
-        "深入讨论食品安全、医学定制餐食以及医疗报销机制，指出获取渠道和便利性与了解健康知识同样关键。",
-        "分析在线杂货购物和配送服务如何重塑人们的饮食环境，推动营养健康食品真正融入现代医疗体系。"
-      ],
-      "tags": [
-        "医疗健康",
-        "营养学",
-        "慢性病管理"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X"
-    },
-    {
-      "id": "20vc-1795676820",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-26",
-      "title_en": "20VC: Jensen Huang's $1TRN Return: What Happens Now | Anthropic Goes Public: Largest IPO Of All Time & How It Changes Venture | Applied Compute, Bill.com and Mailchimp Acquisitions Broken Down",
-      "title_zh": "20VC深度解析：英伟达万亿回报、Anthropic创纪录IPO与科技投资新风向",
-      "guest_name": "20VC",
-      "guest_background": "知名科技与风险投资播客，专注于深度探讨硅谷前沿技术趋势、大额融资与并购交易。",
-      "summary_points": [
-        "英伟达迎来万亿级别的强势回归，巩固了其在AI硬件领域的绝对霸主地位，Applied Compute等底层算力需求持续爆发。",
-        "Anthropic筹备有史以来规模最大的IPO，引发风险投资界对AI巨头上市路径和财富效应的广泛讨论。",
-        "AI驱动的网络安全威胁加剧，Palo Alto与CrowdStrike等巨头的大额并购正在重塑整个网络安全产业格局。",
-        "传统科技资产估值泡沫破裂，如Mailchimp收购价从120亿美元大幅缩水，凸显市场向基本面回归的理性趋势。"
-      ],
-      "tags": [
-        "人工智能",
-        "风险投资",
-        "科技并购"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huangs-1trn-return-what-happens-now-anthropic-goes-public-largest-ipo-of-all-time-how-it-changes-venture-applied-compute-billcom-and-mailchimp-acquisitions-broken-down"
-    },
-    {
-      "id": "rational-reminder-1795689000",
-      "source_id": "rational-reminder",
-      "source_name": "Rational Reminder",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-26",
-      "title_en": "Is CAPE Overstating US Stock Valuations? (Ben Marshall) | #437",
-      "title_zh": "美股CAPE估值指标失真了吗？对话金融学教授Ben Marshall",
-      "guest_name": "Ben Marshall",
-      "guest_background": "梅西大学商学院金融学教授兼MSA慈善信托金融讲席教授，长期从事资产配置与预期股票市场回报研究。",
-      "summary_points": [
-        "传统CAPE比率存在权重不匹配的问题，即用非市值加权的盈利去预测市值加权的指数，且包含已退市公司的历史数据。",
-        "通过构建按市值加权的成分CAPE比率（Component CAPE），可以显著提升预测准确率约20%至25%。",
-        "修正后的成分CAPE显示当前美国股市确实处于高估状态，但其激进程度较传统计算方法更为温和。",
-        "节目还探讨了基于收益、增长和估值的三要素预测模型，以及哈里·布朗的永久投资组合在近年来的表现。"
-      ],
-      "tags": [
-        "美股估值",
-        "CAPE比率",
-        "资产配置"
-      ],
-      "link": "https://rationalreminder.libsyn.com/is-cape-overstating-us-stock-valuations-ben-marshall-437"
-    },
-    {
-      "id": "latent-space-1795645681",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-25",
-      "title_en": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "title_zh": "AI时代的技术革命与人文复兴：Thariq Shihipar谈软件工程的未来",
-      "guest_name": "Thariq Shihipar",
-      "guest_background": "OpenAI研究员、知名软件工程师与AI应用探索者，曾多次分享关于AI编程代理与人机交互的前沿洞察。",
-      "summary_points": [
-        "探讨了AI如何让软件生产成本大幅降低，同时让人类有更多时间专注于打磨产品的核心体验与工匠精神。",
-        "分享了编程代理在实际应用中如何打破预期，以及决策模型如何在设计者定义的操作中进行自主选择。",
-        "通过具体的游戏开发和个人软件实验，展示了高频迭代与低门槛试验如何重塑未来的软件工程范式。"
-      ],
-      "tags": [
-        "人工智能",
-        "软件工程",
-        "OpenAI"
-      ],
-      "link": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/"
-    },
-    {
-      "id": "macro-voices-1795625940",
-      "source_id": "macro-voices",
-      "source_name": "Macro Voices",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-25",
-      "title_en": "MacroVoices #560 Daniel Lacalle: “The European ER AH Situation…”",
-      "title_zh": "宏观声音第560期：人工智能投资分化、欧洲结构性困境与黄金长期展望",
-      "guest_name": "Daniel Lacalle",
-      "guest_background": "知名经济学家、基金经理及畅销书作家，长期专注于宏观经济与金融市场研究。",
-      "summary_points": [
-        "近期市场抛售呈现复杂性，人工智能领域的投资赢家与输家未来将出现显著分化，投资者需甄别机遇与泡沫。",
-        "美联储紧缩政策、地缘政治带来的能源风险，以及欧洲不断加深的财政与结构性挑战，共同加剧了短期市场的不确定性。",
-        "在全球货币持续贬值的背景下，黄金的长期配置价值依然受到强力支撑，具备良好的避险与长期上涨前景。"
-      ],
-      "tags": [
-        "宏观经济",
-        "人工智能",
-        "黄金投资"
-      ],
-      "link": "https://macrovoices.podbean.com/e/macrovoices-560-daniel-lacalle-the-european-er-ah-situation%e2%80%a6/"
-    },
-    {
-      "id": "knowledge-project-1795608000",
-      "source_id": "knowledge-project",
-      "source_name": "The Knowledge Project",
-      "category": "voices",
-      "type": "podcast",
-      "published_at": "2026-11-25",
-      "title_en": "1058: Can we still be proud of what we build?",
-      "title_zh": "我们在AI时代还能为自己构建的作品感到骄傲吗？",
-      "guest_name": "Scott和Wes",
-      "guest_background": "知名技术播客Syntax的主讲人，长期专注于前端开发、工程实践与开发者工具研究。",
-      "summary_points": [
-        "探讨了如何缩小个人审美与实际编码技能之间的差距，并推荐了实用的设计灵感来源与前端动画缓动技巧。",
-        "深入分享了AI智能体的本地沙盒化方案、全局技能的精简与隔离，以及预算内大模型的最佳编码适配方式。",
-        "针对入门级视频录制教学，提供了从灯光、摄像机到麦克风的低成本与专业级硬件搭建指南。",
-        "探讨了当AI深度参与软件开发时，开发者如何重新审视并保持对自身构建成果的职业自豪感。"
-      ],
-      "tags": [
-        "前端开发",
-        "人工智能",
-        "开发者工具"
-      ],
-      "link": "https://fs.blog/knowledge-project-podcast/"
     }
   ]
 }
