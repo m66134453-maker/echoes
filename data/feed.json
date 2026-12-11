@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-11 19:59",
+  "updated_at": "2026-12-12 04:45",
   "items": [
+    {
+      "id": "bloomberg-surveillance-1797008687",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-11",
+      "title_en": "Bloomberg Surveillance TV: December 11th, 2026",
+      "title_zh": "彭博监测：多资产策略、宏观经济与高盛零售分析",
+      "guest_name": "Barbara Reinhard 等",
+      "guest_background": "汇亚投资管理多资产策略与解决方案首席投资官 Barbara Reinhard、ADP 首席经济学家 Nela Richardson 及高盛分析师 Brooke Roach。",
+      "summary_points": [
+        "汇亚投资管理的 Barbara Reinhard 探讨了当前复杂市场环境下的多资产投资策略与资产配置方案。",
+        "ADP 首席经济学家 Nela Richardson 分析了最新的宏观经济走势以及 ESG 领域的关键指标。",
+        "高盛分析师 Brooke Roach 就零售与消费行业的发展趋势及投资机会带来了专业解读。"
+      ],
+      "tags": [
+        "宏观经济",
+        "资产配置",
+        "行业分析"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-11th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1797002296",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-11",
+      "title_en": "Stocks Halt AI-Led Rout; Oil Plunge Sinks Yields",
+      "title_zh": "美股暂缓由人工智能引发的抛售，油价暴跌拉低美债收益率",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目常驻主持人，长期追踪全球金融、宏观经济与投资市场动态。",
+      "summary_points": [
+        "美股市场暂停了近期由人工智能板块主导的抛售潮，市场情绪出现阶段性缓和。",
+        "原油价格的大幅下挫带动了全球债券收益率走低，通胀预期与宏观经济走势受关注。",
+        "多位行业专家与投资人就英伟达最新动态、国际权益市场波动及G20与印度增长发表见解。"
+      ],
+      "tags": [
+        "美股市场",
+        "宏观经济",
+        "人工智能"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/stocks-halt-ai-led-rout-oil-plunge-sinks-yields"
+    },
     {
       "id": "a16z-show-1796986800",
       "source_id": "a16z-show",
@@ -2774,53 +2820,6 @@
         "政策分析"
       ],
       "link": "https://www.capitalgroup.com/global-disclosures.html"
-    },
-    {
-      "id": "richer-wiser-happier-1795654800",
-      "source_id": "richer-wiser-happier",
-      "source_name": "Richer, Wiser, Happier",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-26",
-      "title_en": "TIP864: Rollins (ROL): Can You Still Make a Killing in Pest Control? w/ Kyle Grieve & Shawn O'Malley",
-      "title_zh": "美股杀虫巨头罗林斯（Rollins）大跌之后：还能投资 pest control 赛道吗？",
-      "guest_name": "Kyle Grieve & Shawn O'Malley",
-      "guest_background": "投资播客《Richer, Wiser, Happier》及价值投资研究团队的主讲人。",
-      "summary_points": [
-        "罗林斯曾创下连续100个季度营收增长的纪录，但受谷歌AI搜索改变客户获取方式的影响，其股价遭遇腰斩。",
-        "虫害控制行业的路线密度是核心护城河，随着区域客户集中度提升，新增客户的边际成本极低，几乎带来纯利。",
-        "节目深入探讨了罗林斯长青的并购策略、家族企业的复利效应，以及目前公司真实的内在价值与投资机会。"
-      ],
-      "tags": [
-        "价值投资",
-        "美股研究",
-        "商业模式"
-      ],
-      "link": "https://www.theinvestorspodcast.com/richer-wiser-happier/"
-    },
-    {
-      "id": "latent-space-1795734168",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-26",
-      "title_en": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "title_zh": "Clay AI负责人 Jeff Barg：如何构建支持任何Agent的GTM基础设施",
-      "guest_name": "Jeff Barg",
-      "guest_background": "Clay 公司的 AI 负责人，此前曾是运营告警初创公司 Avenue 的联合创始人（该公司后被 Clay 收购）。",
-      "summary_points": [
-        "Clay 的平台使用量在自身 Agent 与 Claude Code 等外部工具之间接近五五开，这推动他们专注于构建任何 Agent 都能调用的通用 GTM 基础设施。",
-        "早期的 Sculptor 工具由于局限于固定的工具循环而表现不佳，促使团队将其重建为基于云端沙箱的编码 Agent，并引入全新数据层打通 CRM 与 Gong 数据。",
-        "随着推理成本的大幅下降，对全球 4,000 万家公司进行画像分类的成本已降至约 1,500 美元，使企业能够直接对整个潜在市场进行漏斗筛选。",
-        "绝大多数企业过早进行了模型后训练。Jeff 认为只有当推理支出达到千万美元级别时，优化自身模型成本才真正具有财务必要性。"
-      ],
-      "tags": [
-        "AI Agent",
-        "GTM 基础设施",
-        "大模型应用"
-      ],
-      "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
     }
   ]
 }
