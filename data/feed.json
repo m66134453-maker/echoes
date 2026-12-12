@@ -1,6 +1,124 @@
 {
-  "updated_at": "2026-12-12 04:45",
+  "updated_at": "2026-12-12 20:17",
   "items": [
+    {
+      "id": "a16z-show-1797073200",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-12",
+      "title_en": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
+      "title_zh": "如果超级智能属于每一个人：Prime Intellect的开放式AI愿景",
+      "guest_name": "Vincent Weisser",
+      "guest_background": "Prime Intellect的联合创始人兼首席执行官，致力于构建开源的超级智能基础设施与智能体。",
+      "summary_points": [
+        "探讨了如何通过去中心化的基础设施和智能体，让超级智能服务于个人、公司和国家，而非由单一实体垄断。",
+        "预测未来的超级智能将从自我改进的智能体社会中涌现，而不是依赖单一的“神级模型”。",
+        "强调开放与多元化的技术路线能够显著加速科学发现，并确保人类在未来技术演进中的自主权和积极愿景。"
+      ],
+      "tags": [
+        "人工智能",
+        "超级智能",
+        "开源AI"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ"
+    },
+    {
+      "id": "all-in-1797040140",
+      "source_id": "all-in",
+      "source_name": "All-In Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-12",
+      "title_en": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "title_zh": "全员播客：Anthropic的华盛顿博弈、开源AI监管风暴与宏观经济风险",
+      "guest_name": "All-In Podcast 主持人团队",
+      "guest_background": "由科技投资界知名投资人（Chamath Palihapitiya、Jason Calacanis、David Sacks、David Friedberg）组成的常驻主讲团队。",
+      "summary_points": [
+        "深入探讨了开源大模型与闭源模型在算力消耗和市场使用率上的激烈竞争与发展趋势。",
+        "分析了Anthropic在华盛顿的政策影响力以及潜在的开源限制政策可能带来的巨大负面冲击。",
+        "剖析了英伟达推出的端到端合规与芯片追踪商业新模式，以及数据中心和国家安全领域的双标现象。",
+        "评估了当前的宏观经济形势，包括美联储再次加息引发的经济衰退风险以及AI领域的债务传染隐患。"
+      ],
+      "tags": [
+        "人工智能",
+        "开源模型",
+        "科技监管",
+        "宏观经济"
+      ],
+      "link": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk"
+    },
+    {
+      "id": "20vc-1797059220",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-12",
+      "title_en": "20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook | How to Close Bigger Deals & Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory",
+      "title_zh": "如何在不到12个月内实现1亿美元ARR：Factory的顶级企业销售策略与高绩效团队打造指南",
+      "guest_name": "Marcello Gallo",
+      "guest_background": "Factory的首席营收官（CRO），曾任Sigma和Moveworks的CRO，拥有卓越的企业级AI公司销售增长操盘经验。",
+      "summary_points": [
+        "Factory在短短11个月内凭借为全球大型企业提供AI编程助手实现1亿美元ARR，其核心在于极具侵略性且高效的企业销售策略。",
+        "销售管理的核心逻辑包括：取消佣金上限以激励大单交易、避免迷信虚假流水（Raw Pipeline）、以及如何通过深度客户对话重塑预测模型。",
+        "顶尖企业销售代表往往能通过精细化运营单一大客户实现数百万美元营收，而严苛的销售训练营和独特的面试问题是筛选与培养精英的关键。"
+      ],
+      "tags": [
+        "企业级销售",
+        "AI初创公司",
+        "营收增长"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory"
+    },
+    {
+      "id": "exponential-view-1797052467",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-12",
+      "title_en": "🔥 The bad news years of artificial intelligence",
+      "title_zh": "人工智能的“坏消息年份”：为什么AI的危害会先于红利到达",
+      "guest_name": "Azeem Azhar",
+      "guest_background": "Exponential View 创始人、《Exponential》一书作者，长期专注科技趋势与社会变革研究。",
+      "summary_points": [
+        "人工智能带来的负面冲击比预期更快，网络攻击、就业挤压和系统性风险等危害将在技术红利全面兑现之前集中爆发。",
+        "由于技术演进速度远超社会制度的适应能力，“指数鸿沟”将引发严重的恐惧风险，即对潜在伤害的担忧本身就会造成社会机能的损耗。",
+        "AI带来的经济收益在初期往往分配不均，普通企业疲于应对安全威胁，普通民众也可能在技术重组期经历类似“恩格斯暂停”的工资停滞阶段。",
+        "通过动态模型推演显示，如果不加干预，普通家庭可能需要等待数十年才能感受到收益大于危害，因此政策引导和风险控制至关重要。"
+      ],
+      "tags": [
+        "人工智能",
+        "科技趋势",
+        "社会风险"
+      ],
+      "link": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
+    },
+    {
+      "id": "bloomberg-surveillance-1797069600",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-12",
+      "title_en": "Chanos Warns of 'AI-Victims' Amid Nvidia Fallout; Private Credit's 'Reckoning'",
+      "title_zh": "吉姆·查诺斯警告人工智能受害者风险与私募信贷的清算时刻",
+      "guest_name": "Jim Chanos 与 Alexis Crow",
+      "guest_background": "Jim Chanos 为知名空头投资者、Chanos & Company 创始人；Alexis Crow 为普华永道美国合伙人兼首席经济学家。",
+      "summary_points": [
+        "传奇空头投资者吉姆·查诺斯指出，在英伟达引发的市场波动背后，已经开始浮现出一批‘人工智能受害者’。",
+        "节目深入探讨了私募信贷市场当前面临的潜在风险与即将到来的‘清算时刻’，引发对宏观经济信贷周期的担忧。",
+        "结合普华永道首席经济学家Alexis Crow的洞察，全面评估了当前全球宏观经济环境下的金融市场脉搏。"
+      ],
+      "tags": [
+        "人工智能",
+        "私募信贷",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-money/chanos-warns-of-ai-victims-amid-nvidia-fallout-private-credits-reckoning"
+    },
     {
       "id": "bloomberg-surveillance-1797008687",
       "source_id": "bloomberg-surveillance",
@@ -2703,123 +2821,6 @@
         "初创公司"
       ],
       "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
-    },
-    {
-      "id": "odd-lots-1795770000",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "Isabella Weber's Vision for an Affordability Agenda",
-      "title_zh": "伊莎贝拉·韦伯的“可负担性议程”：对抗通胀与生活成本危机",
-      "guest_name": "Isabella Weber",
-      "guest_background": "经济学家、作家，长期研究通货膨胀、价格控制以及抗通胀经济学，著有《Anti-Fascist Economics》。",
-      "summary_points": [
-        "政治与经济的核心在于可负担性，食品、住房和能源价格的持续上涨引发了广泛的社会抗议与政治博弈。",
-        "CPI指标在衡量真实生活成本时存在误导性，家电等耐用品变便宜的同时，食品等基本生活物资却变得更加昂贵。",
-        "探讨了政府重建国家干预能力、实施战略性价格控制的可行性，并借鉴了中国战略猪肉储备等历史与国际经验。"
-      ],
-      "tags": [
-        "通货膨胀",
-        "价格控制",
-        "宏观经济"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/isabella-webers-vision-for-an-affordability-agenda"
-    },
-    {
-      "id": "a16z-show-1795777200",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "Replay: From Swipe to Scale: How Tinder Became #1 (2024)",
-      "title_zh": "从滑动到规模化：Tinder是如何成为全球第一约会应用的",
-      "guest_name": "Sean Rad",
-      "guest_background": "Tinder创始人，与a16z普通合伙人Andrew Chen共同探讨网络产品的冷启动与增长策略。",
-      "summary_points": [
-        "攻克网络效应难题：早期放弃大规模营销，专注在大学校园内建立用户密度，实现从数百名用户到头号交友软件的突破。",
-        "极致的移动端体验：标志性的“滑动”交互设计是专门针对移动端设备特性量身打造的核心体验。",
-        "产品与市场契合先于营销：强调必须先实现产品与市场的契合，再考虑推广，并通过吸取失败功能的教训不断迭代产品。",
-        "回归用户本身：倾听真实用户的声音比关注竞争对手或媒体评论更为重要，这是产品持续演进的关键。"
-      ],
-      "tags": [
-        "创业故事",
-        "产品增长",
-        "网络效应"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J"
-    },
-    {
-      "id": "nbim-in-good-company-1795752600",
-      "source_id": "nbim-in-good-company",
-      "source_name": "NBIM · In Good Company",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "Friday Wrap-Up: Cyber Worries and Capital Flowing into the US",
-      "title_zh": "周五小结：美国企业领导者的网络安全焦虑与资本流向",
-      "guest_name": "Nicolai Tangen 与 Marthe Skaar",
-      "guest_background": "Nicolai Tangen 为挪威央行投资管理公司（NBIM）CEO，Marthe Skaar 为NBIM首席传讯与外部关系官。",
-      "summary_points": [
-        "尼古拉·唐根分享了过去四周在纽约拜访美国企业领袖的核心收获，人工智能和网络安全成为当前美国商界最关切的核心议题。",
-        "节目探讨了美国商业领袖对欧洲公司的看法，详细剖析了他们眼中欧洲市场的优势与劣势。",
-        "回顾了本周播客亮点，包括对全球金融基础设施Euroclear首席执行官瓦莱丽·厄班的访谈，以及对鲁奇尔·夏尔马去年预测的回顾与检验。"
-      ],
-      "tags": [
-        "网络安全",
-        "人工智能",
-        "资本流向"
-      ],
-      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/friday-wrap-up-cyber-worries-and-capital-flowing-into-the-us"
-    },
-    {
-      "id": "nbim-in-good-company-1795752000",
-      "source_id": "nbim-in-good-company",
-      "source_name": "NBIM · In Good Company",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "Ruchir Sharma: Why the World Is Betting on America and Predictions for 2027",
-      "title_zh": "Ruchir Sharma：全球资金为何持续涌入美国以及2027年市场预测",
-      "guest_name": "Ruchir Sharma",
-      "guest_background": "知名投资者、《金融时报》专栏作家兼洛克菲勒国际公司主席。",
-      "summary_points": [
-        "全球投资者持续将大量资金投入美股，而中国等市场在吸引外国资本方面则面临诸多挑战。",
-        "美国不断增长的财政赤字对未来金融市场走向产生了深远影响，成为宏观经济的重要风向标。",
-        "在投资领域，过度的宏观分析往往被高估，而投资者的情绪控制与性格特质则常常被低估。",
-        "展望未来数年，全球宏观经济环境依然复杂多变，美国市场的表现将继续引领全球资本流向。"
-      ],
-      "tags": [
-        "美股投资",
-        "全球资本流动",
-        "宏观经济预测"
-      ],
-      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/ruchir-sharma-why-the-world-is-betting-on-america-and-predic"
-    },
-    {
-      "id": "capital-group-1795698000",
-      "source_id": "capital-group",
-      "source_name": "Capital Group · 资本集团",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-26",
-      "title_en": "What the U.S. midterm election outcome means for investors",
-      "title_zh": "美国中期选举结果对投资者的影响与市场展望",
-      "guest_name": "资本集团研究团队",
-      "guest_background": "成立于1931年的全球知名投资管理机构，致力于通过深入研究帮助投资者实现财务目标。",
-      "summary_points": [
-        "美国中期选举结果改变了华盛顿的权力平衡，引发市场对政策走向的广泛关注。",
-        "深入探讨选举结果对医疗、科技、税收及监管等关键行业与宏观市场的影响。",
-        "前瞻性分析未来政治格局变化，为投资者布局通往2028年的投资策略提供专业指引。"
-      ],
-      "tags": [
-        "美国中期选举",
-        "宏观投资",
-        "政策分析"
-      ],
-      "link": "https://www.capitalgroup.com/global-disclosures.html"
     }
   ]
 }
