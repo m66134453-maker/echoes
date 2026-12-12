@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-12 20:17",
+  "updated_at": "2026-12-13 03:32",
   "items": [
+    {
+      "id": "wealthtrack-1797091306",
+      "source_id": "wealthtrack",
+      "source_name": "WEALTHTRACK",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-12",
+      "title_en": "Understanding Warren Buffett’s Unique Investment and Management Approach",
+      "title_zh": "理解沃伦·巴菲特的独特投资与管理方法",
+      "guest_name": "劳伦斯·坎宁安",
+      "guest_background": "沃伦·巴菲特研究专家、合作者，获得了巴菲特的授权出版《巴菲特致股东的信》第九版也是最终版。",
+      "summary_points": [
+        "劳伦斯·坎宁安获得沃伦·巴菲特授权，即将出版《巴菲特致股东的信》第九版也是最终版，为公众呈现完整的投资智慧。",
+        "深入探讨了数十年来巴菲特年度股东信中所蕴含的核心投资理念，揭示了其长期战胜市场的底层逻辑。",
+        "总结并剖析了巴菲特在企业管理和资本配置方面的独特方法，为现代投资者和管理者提供了宝贵的实操经验。"
+      ],
+      "tags": [
+        "沃伦·巴菲特",
+        "价值投资",
+        "企业管理"
+      ],
+      "link": "https://wealthtrack.com/theclassicbuffetapproach2026/?utm_source=rss&utm_medium=rss&utm_campaign=theclassicbuffetapproach2026"
+    },
     {
       "id": "a16z-show-1797073200",
       "source_id": "a16z-show",
@@ -2797,30 +2820,6 @@
         "AI安全"
       ],
       "link": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
-    },
-    {
-      "id": "latent-space-1795817958",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "title_zh": "深入AI训练数据市场：前沿实验室如何购买、定价与构建数据管道",
-      "guest_name": "Gabe Greenberg",
-      "guest_background": "G2i 创始人，致力于通过资深工程师构建 AI 训练数据和强化学习环境。",
-      "summary_points": [
-        "前沿实验室会在独占训练数据和非独占折扣数据之间进行权衡，闲置GPU的需求也推动了现成数据的采购。",
-        "优质的训练任务应当略超当前模型能力，由资深工程师设计任务、选择种子数据并构建评分验证器。",
-        "G2i 在没有风险投资支持的情况下，业务规模从1500万美元增长至约1亿美元。",
-        "训练数据市场的下一个需求增长点将延伸至CAD、机械工程以及芯片设计等专业领域。"
-      ],
-      "tags": [
-        "人工智能",
-        "训练数据",
-        "初创公司"
-      ],
-      "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
     }
   ]
 }
