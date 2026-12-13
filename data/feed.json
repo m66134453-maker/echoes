@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-13 03:32",
+  "updated_at": "2026-12-13 17:58",
   "items": [
+    {
+      "id": "exponential-view-1797150659",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-13",
+      "title_en": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+      "title_zh": "人工智能的六种未来、太空计算成本以及2028年超人类AI的可能性",
+      "guest_name": "Azeem Azhar",
+      "guest_background": "Exponential View创始人，科技趋势专家及畅销书作家，长期关注并研究人工智能对经济与社会的深远影响。",
+      "summary_points": [
+        "人工智能的负面冲击往往以机器的速度迅速到来，而收益的显现则受限于机构变革的缓慢步伐，两者之间存在显著的时间差。",
+        "在最悲观的情景下，普通家庭可能需要等待长达29年才能看到AI带来的净收益，即使采取积极的政策干预也需要15年。",
+        "基于Anthropic内部数据与经济学家的建模，超人类AI最早可能在2028年底到来，但这高度取决于AI自身参与研发的反馈强度。",
+        "随着算力成本和资本投入的增加，未来几年内AI将具备完成人类一年半工作量的高级任务能力，资本或将成为唯一的自然刹车。"
+      ],
+      "tags": [
+        "人工智能",
+        "未来趋势",
+        "科技投资"
+      ],
+      "link": "https://www.exponentialview.co/p/ev-614"
+    },
     {
       "id": "wealthtrack-1797091306",
       "source_id": "wealthtrack",
@@ -2796,30 +2820,6 @@
         "情感连接"
       ],
       "link": "https://www.npr.org/2026/11/27/nx-s1-6051606/what-makes-a-relationship-last"
-    },
-    {
-      "id": "dwarkesh-1795802474",
-      "source_id": "dwarkesh",
-      "source_name": "Dwarkesh Podcast",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
-      "title_zh": "AI研究员激辩：2029年前我们会迎来超级人工智能吗？",
-      "guest_name": "Ege Erdil 与 Daniel Kokotajlo",
-      "guest_background": "Ege Erdil 为 Google DeepMind 研究员，Daniel Kokotajlo 为 AI Futures Project 研究员、AI 2027 及 AI 2040 报告作者之一。",
-      "summary_points": [
-        "两位嘉宾的核心分歧在于2029年前爆发超越人类的超级人工智能（AGI）概率：Ege Erdil 认为概率约为20%，而 Daniel Kokotajlo 认为超过50%。",
-        "双方均认同无论时间表如何，当前局势已足够激进，人类文明必须认真制定应对方案，并呼吁停止对中国采取敌对立场，以便未来推进全球条约。",
-        "Daniel Kokotajlo 预测AI研究过程将在2027年左右实现全面自动化，若不加以减速干预，人类恐将迅速失去对失控AI的控制。",
-        "Ege Erdil 对2027年的预测偏向务实，认为届时AI将能够击败Steam上的所有视频游戏，并能以人类大致速度操控机器人完成折衣服等简单物理任务。"
-      ],
-      "tags": [
-        "人工智能",
-        "AGI时间表",
-        "AI安全"
-      ],
-      "link": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
     }
   ]
 }
