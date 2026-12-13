@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-13 17:58",
+  "updated_at": "2026-12-14 02:59",
   "items": [
+    {
+      "id": "a16z-show-1797159600",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-13",
+      "title_en": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
+      "title_zh": "计算的五个世界：Tim Roughgarden 谈 P 与 NP 问题及 AI 时代的密码学",
+      "guest_name": "Tim Roughgarden",
+      "guest_background": "a16z Frontier 研究负责人，普林斯顿大学计算机科学教授兼高等研究院数学学院教授。",
+      "summary_points": [
+        "探讨了人工智能是否会破解互联网加密这一热点担忧，打破了非黑即白的零和博弈悲观论调。",
+        "借助计算机科学家 Russell Impagliazzo 提出的“五个世界”理论框架，系统分析了计算复杂性理论在 AI 和密码学中的现实应用。",
+        "深入浅出地解释了 P 对 NP 这一千禧年难题，并评估了我们在算法与密码学进展之间实现双赢的机遇与局限性。",
+        "结合理论与实践，为理解当前 AI 与量子计算大背景下的技术演进提供了一个清晰且理性的思维模型。"
+      ],
+      "tags": [
+        "人工智能",
+        "密码学",
+        "计算机理论"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU"
+    },
+    {
+      "id": "richer-wiser-happier-1797123600",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-13",
+      "title_en": "RWH075: What I Learned In 2026 w/ William Green",
+      "title_zh": "回顾与前瞻：威廉·格林分享2026年从巴菲特及顶尖投资人身上学到的核心投资与人生智慧",
+      "guest_name": "William Green",
+      "guest_background": "知名畅销书作家，长期深度研究沃伦·巴菲特及全球顶尖投资者的投资哲学与生活智慧。",
+      "summary_points": [
+        "探讨了巴菲特与芒格如何通过长期坚定持有伟大企业的赢家股份，在资本市场获得巨大成功。",
+        "结合伯克希尔董事克里斯·戴维斯的亲历见闻，揭示了公司独特的资本主义文化与董事会内幕。",
+        "总结了传奇风投家迈克尔·莫里茨对盖茨和马斯克等卓越创始人的洞察，探讨了极致专注的双面性。",
+        "剖析了顶尖投资者在经历金融灾难或职业挑战后如何通过重塑自我与改变行为习惯来实现成功转型。"
+      ],
+      "tags": [
+        "价值投资",
+        "巴菲特",
+        "商业智慧"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC7262329181.mp3"
+    },
     {
       "id": "exponential-view-1797150659",
       "source_id": "exponential-view",
@@ -2773,53 +2821,6 @@
         "零售行业"
       ],
       "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-november-27th-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1795791432",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "Markets and Black Friday",
-      "title_zh": "聚焦黑色星期五与市场趋势：零售变革、宏观策略及退休新思维",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance 节目主持人，长期追踪全球金融、经济与投资动态。",
-      "summary_points": [
-        "Dana Telsey指出零售与奢侈品行业正在经历变革，黑色星期五期间AI代理购物技术正成为市场关注的新焦点。",
-        "Michael Ball分析了市场开盘走势及潜在催化剂，并探讨当前宏观市场环境是否会重演2018年的走势。",
-        "Bruce Wolfe提出了颠覆性的退休观点，认为现代退休策略的核心不应局限于储蓄，而应转向合理的消费规划。",
-        "Miriam Posner结合新书深入探讨了供应链管理议题，揭示了现代物流网络背后的复杂运行机制。"
-      ],
-      "tags": [
-        "黑色星期五",
-        "零售与科技",
-        "宏观投资"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-and-black-friday"
-    },
-    {
-      "id": "ted-radio-hour-1795766400",
-      "source_id": "ted-radio-hour",
-      "source_name": "NPR: TED Radio Hour",
-      "category": "voices",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "What makes a relationship last?",
-      "title_zh": "是什么让一段关系能够长久维系？",
-      "guest_name": "TED Radio Hour 主持人与TED演讲者",
-      "guest_background": "NPR旗下知名节目TED Radio Hour团队，长期邀请各领域思想者探讨人类社会与心理议题。",
-      "summary_points": [
-        "探讨了为什么某些人际关系能够蓬勃发展而另一些则逐渐消亡的核心原因。",
-        "分析了人们在日常生活中如何做出抉择，去评估并优先处理值得投入的社会关系。",
-        "汇集了多位TED演讲者的深刻洞察，揭示了构建和维护持久人际连接的内在机制。"
-      ],
-      "tags": [
-        "人际关系",
-        "心理学",
-        "情感连接"
-      ],
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6051606/what-makes-a-relationship-last"
     }
   ]
 }
