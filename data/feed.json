@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-14 02:59",
+  "updated_at": "2026-12-14 18:39",
   "items": [
+    {
+      "id": "20vc-1797232020",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund | Why Tripling Revenue Is No Longer Enough | Why Tranched Rounds are a Ponzi Scheme | Are Moats Dead in AI & Is Kingmaking Real with Peter Specht",
+      "title_zh": "深入欧洲顶级VC Creandum：AI时代的护城河、分阶段融资骗局与SaaS的未来",
+      "guest_name": "Peter Specht",
+      "guest_background": "欧洲知名早期风投机构Creandum的合伙人，曾投资Spotify、Bolt、Black Forest Labs等知名企业，拥有Google与贝恩咨询背景。",
+      "summary_points": [
+        "在当前的风险投资市场中，企业每年营收实现三倍增长已不再足够，VC对创业公司的预期标准正在发生显著变化。",
+        "分阶段融资轮次（Tranched Rounds）被指责为风险投资领域最大的庞氏骗局，反映了早期估值机制的某种异化。",
+        "AI时代传统的商业护城河是否已经失效，以及风投机构在激烈竞争中如何争夺并赢得最优质的创业标的。",
+        "面对2021年密集投资的大量SaaS公司，整个行业正在集体思考未来的出路与资产退出策略。"
+      ],
+      "tags": [
+        "风险投资",
+        "人工智能",
+        "初创企业"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht"
+    },
+    {
+      "id": "capital-allocators-1797238800",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "Both Sides of the LP-GP Relationship – Dan Rasmussen & Lisa Murray (EP.532)",
+      "title_zh": "LP与GP关系的双向视角：对话Dan Rasmussen与Lisa Murray",
+      "guest_name": "Dan Rasmussen 与 Lisa Murray",
+      "guest_background": "Dan Rasmussen是Verdad Advisers创始人，其姐姐Lisa Murray现任Ewing Marion Kauffman Foundation首席投资官。",
+      "summary_points": [
+        "深入探讨了机构出资人（LP）与基金管理人（GP）之间的复杂关系，分析了出资人如何真正了解并评估基金经理。",
+        "Dan Rasmussen提出将募资视为“精准匹配”而非“说服对方”的理念，重新审视了募资过程中的核心逻辑。",
+        "围绕滚动锁定期（rolling locks）等条款的争论展开讨论，并探讨了主动投资与被动投资的策略博弈。",
+        "结合Dan对私募股权的长斯批判与Lisa对管理人选择的实践视角，全面剖析了私募股权投资的现状与未来。"
+      ],
+      "tags": [
+        "LP与GP关系",
+        "私募股权",
+        "投资管理"
+      ],
+      "link": "https://tedseides.libsyn.com/both-sides-of-the-lp-gp-relationship-dan-rasmussen-lisa-murray-ep532"
+    },
+    {
+      "id": "odd-lots-1797238800",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "Lina Khan on the Right Way to Regulate AI",
+      "title_zh": "莉娜·汗谈人工智能的正确监管之道与城市经济发展",
+      "guest_name": "莉娜·汗 (Lina Khan)",
+      "guest_background": "曾任美国联邦贸易委员会（FTC）主席，现任纽约市经济发展局主席，长期专注于科技反垄断与经济政策研究。",
+      "summary_points": [
+        "莉娜·汗探讨了当前人工智能领域的正确监管方式，剖析了AI作为美国经济主导力量所带来的机遇与潜在风险。",
+        "回顾了她在FTC任职期间的工作成果及反垄断理念在当前环境下的验证，并分享了她如何引导纽约市的经济发展优先事项。",
+        "深入讨论了AI泡沫破裂对更广泛的宏观经济而言究竟会带来负面冲击还是积极的矫正作用。"
+      ],
+      "tags": [
+        "人工智能监管",
+        "科技反垄断",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai"
+    },
     {
       "id": "a16z-show-1797159600",
       "source_id": "a16z-show",
@@ -2751,76 +2822,6 @@
         "生活方式"
       ],
       "link": "https://www.exponentialview.co/p/azeems-gift-guide-2026"
-    },
-    {
-      "id": "a16z-show-1795885403",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-28",
-      "title_en": "If AI Can Do the Math, What Do the Mathematicians Do?",
-      "title_zh": "当AI能够解答数学难题：数学家的未来在何方？",
-      "guest_name": "Ittai Abraham、Dan Boneh、Scott Duke Kominers 与 Justin Thaler",
-      "guest_background": "汇集了来自顶尖研究机构的计算机科学与密码学专家，共同探讨人工智能对数学研究的深远影响。",
-      "summary_points": [
-        "AI展现出强大的数学解题能力，仅用约一小时便在研究人员耗时数年陷入停滞的问题上取得了实质性进展。",
-        "当AI生成长达十亿页、人类难以完全理解的超长证明时，人类对科学定理的“理解”和“认知”将面临全新的定义与挑战。",
-        "专家们深入探讨了AI在输出正确证明的同时可能跳过关键步骤的现象，以及人类如何在新时代挑选真正值得探索的研究课题。"
-      ],
-      "tags": [
-        "人工智能",
-        "数学研究",
-        "前沿科技"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi"
-    },
-    {
-      "id": "20vc-1795849620",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-28",
-      "title_en": "20VC: Why ARR Per Employee is a BS Metric | Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products | The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox",
-      "title_zh": "为什么人均ARR是虚荣指标：Juicebox创始人David Paffenholz谈AI初创公司的爆发与增长迷思",
-      "guest_name": "David Paffenholz",
-      "guest_background": "硅谷高速增长的AI初创公司Juicebox联合创始人兼CEO，公司已累计融资1.16亿美元，估值达8.5亿美元。",
-      "summary_points": [
-        "人均ARR（ARR Per Employee）往往是一个误导性的虚荣指标，创始人不应盲目迷信这一效率衡量标准。",
-        "相比传统的产品市场匹配（PMF），创始人更应关注信息市场匹配（Message-Market Fit），并敢于在早期推出尚不完美的产品。",
-        "在扩展销售团队时，创始人常犯盲目扩张等错误，必须掌握正确的团队建设与国际化扩张策略。",
-        "融资时不应过度追求最高估值，而应综合考量投资机构的支持与长期战略价值。"
-      ],
-      "tags": [
-        "AI初创企业",
-        "初创公司融资",
-        "商业增长"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox"
-    },
-    {
-      "id": "bloomberg-surveillance-1795798800",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-27",
-      "title_en": "Bloomberg Surveillance TV: November 27th, 2026",
-      "title_zh": "彭博监测：全球市场宏观经济、劳动力市场与假日零售表现分析",
-      "guest_name": "Patrick Armstrong, Nicole Bachaud, Matthew Shay",
-      "guest_background": "汇聚了Plurimi Wealth首席投资官Patrick Armstrong、ZipRecruiter劳动力经济学家Nicole Bachaud以及美国零售联合会CEO Matthew Shay等多位行业专家。",
-      "summary_points": [
-        "深入分析当前全球金融市场的宏观经济走势，探讨资深投资专家对资产配置与未来投资回报的核心策略。",
-        "结合ZipRecruiter最新数据，剖析当前劳动力市场的供需变化趋势以及对整体经济复苏的影响。",
-        "聚焦美国零售联合会CEO带来的最新洞察，评估假日购物季的消费者支出表现及零售行业现状。"
-      ],
-      "tags": [
-        "宏观经济",
-        "劳动力市场",
-        "零售行业"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-november-27th-2026"
     }
   ]
 }
