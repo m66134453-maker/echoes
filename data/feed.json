@@ -1,6 +1,122 @@
 {
-  "updated_at": "2026-12-14 18:39",
+  "updated_at": "2026-12-15 04:43",
   "items": [
+    {
+      "id": "a16z-show-1797246000",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
+      "title_zh": "AI时代的全新游戏规则：Reid Hoffman谈技术变革与创业新范式",
+      "guest_name": "Reid Hoffman",
+      "guest_background": "LinkedIn联合创始人、著名风险投资人及科技思想家。",
+      "summary_points": [
+        "AI大幅降低了编程、实验和公司构建的成本，但这种技术变革在各行业的普及速度将是不均衡的。",
+        "AI原生企业需要彻底重塑整个业务流程，而不是仅仅将新工具生硬地套用在旧模式之上。",
+        "面对AI转型，年轻人应当保持积极的主动性与掌控力，选择逃避科技变革将是一个严重的错误。",
+        "讨论了消费者AI应用、高校教育转型、中国市场竞争以及公众信任等宏观议题。"
+      ],
+      "tags": [
+        "人工智能",
+        "风险投资",
+        "创业创新"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn"
+    },
+    {
+      "id": "knowledge-project-1797249600",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "1063: XBOX Gatekeeping Nothing",
+      "title_zh": "后量子密码学恐慌、Xbox开放独立开发者工具及本周Web开发前沿动态",
+      "guest_name": "Scott, Wes, and CJ",
+      "guest_background": "Syntax.fm 播客常驻主讲人与全栈开发专家团队。",
+      "summary_points": [
+        "深入探讨Anthropic与各大科技巨头引发的后量子密码学恐慌，分析HTTPS、OpenSSH及主流加密协议向抗量子过渡的最新进展与时间表。",
+        "聚焦Xbox CLI工具链的重大更新，独立开发者现在可以直接将作品发布到零售版Xbox主机上，降低了主机游戏开发门槛。",
+        "盘点近期热门技术开源项目，包括终端多路复用器Rex、Laravel的Rust与Go移植版本，以及基于SvelteKit 3重建的全新Syntax.fm网站。"
+      ],
+      "tags": [
+        "Web开发",
+        "后量子密码学",
+        "独立游戏开发"
+      ],
+      "link": "https://syntax.fm/1063"
+    },
+    {
+      "id": "exponential-view-1797255715",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "📈 Monday data: How is AI changing who gets a first interview?",
+      "title_zh": "周一数据：人工智能是如何改变初次面试机会获取的？",
+      "guest_name": "Exponential View",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "自2023年以来，入门级岗位的求职难度显著增加，初级求职者面临更激烈的竞争。",
+        "最新研究表明，人工智能技术的大规模应用是导致这一现象的重要原因之一。",
+        "求职者利用人工智能自动化生成求职申请文件，导致招聘端收到大量同质化材料。"
+      ],
+      "tags": [
+        "人工智能",
+        "就业市场",
+        "职场趋势"
+      ],
+      "link": "https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who"
+    },
+    {
+      "id": "bloomberg-surveillance-1797269286",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "Bloomberg Surveillance TV: December 14th, 2026",
+      "title_zh": "彭博监控：美股策略、科技政策与芬兰地缘政治展望",
+      "guest_name": "Abigail Yoder 等",
+      "guest_background": "汇丰证券美股策略师、卡托研究所高级科技政策研究员及芬兰总统等多位嘉宾共同探讨热点议题。",
+      "summary_points": [
+        "摩根大通美国股票策略师Abigail Yoder深入解析了当前美股市场的策略布局与未来走势预测。",
+        "卡托研究所高级科技政策研究员Jennifer Huddleston探讨了前沿科技政策的发展方向与监管挑战。",
+        "芬兰总统亚历山大·斯图布就地缘政治局势及国际外交关系发表了重要看法。"
+      ],
+      "tags": [
+        "美股策略",
+        "科技政策",
+        "地缘政治"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-14th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1797260360",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "G20 and Markets",
+      "title_zh": "G20峰会前瞻与市场回调分析：复苏、圣诞行情及2027年经济展望",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance栏目资深主持人，长期追踪全球金融、宏观经济与投资市场动态。",
+      "summary_points": [
+        "Federated Hermes全球股票首席投资官Steve Chiavarone探讨了近期市场回撤行情，并评估了圣诞节前后出现反弹行情的可能性。",
+        "野村证券美国财富业务负责人Milissa Hutchinson复盘了近期的市场抛售潮，并总结了投资者从中获得的核心经验。",
+        "摩根士丹利高级经济学家Sarah Wolfe分享了2027年宏观经济展望，并指出千禧一代的实际财富状况可能超出了他们的预期。"
+      ],
+      "tags": [
+        "宏观经济",
+        "全球市场",
+        "投资策略"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/g20-and-markets"
+    },
     {
       "id": "20vc-1797232020",
       "source_id": "20vc",
@@ -2705,123 +2821,6 @@
         "商业壁垒"
       ],
       "link": "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA"
-    },
-    {
-      "id": "20vc-1796022420",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "20VC: Why It's BS to Think You Can Pick Seed Managers | Why an AI Crash Could Be the Best Thing for VC | Why All Performance Metrics Under Five Years Are BS | Why the Mega Platforms Have Won with David Clark @ VenCap",
-      "title_zh": "解密风险投资的底层逻辑：从挑选VC的神话、AI泡沫到五年以下业绩皆为浮云",
-      "guest_name": "David Clark",
-      "guest_background": "VenCap首席投资官。VenCap是全球领先的风险投资母基金（FoF），自1987年成立以来已向约500家风险投资基金承诺投资超30亿美元。",
-      "summary_points": [
-        "传统观点认为可以通过业绩挑选种子期基金经理，但大卫·克拉克指出这种做法存在盲区，五年以下的短期业绩指标并不能真实反映投资能力。",
-        "超级大平台和巨型基金虽然在资金规模和融资速度上占优，但过度分散投资会扼杀成长型基金的优秀回报率。",
-        "一个风险投资机构如果长期没有人员离职，这往往是内部缺乏活力和流动性的巨大危险信号。",
-        "潜在的AI泡沫破裂或市场崩盘对风险投资行业而言可能并非坏事，反而是一次清除泡沫、促进行业健康发展的绝佳契机。"
-      ],
-      "tags": [
-        "风险投资",
-        "母基金FoF",
-        "人工智能泡沫"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-its-bs-to-think-you-can-pick-seed-managers-why-an-ai-crash-could-be-the-best-thing-for-vc-why-all-performance-metrics-under-five-years-are-bs-why-the-mega-platforms-have-won-with-david-clark-vencap"
-    },
-    {
-      "id": "richer-wiser-happier-1795914000",
-      "source_id": "richer-wiser-happier",
-      "source_name": "Richer, Wiser, Happier",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-29",
-      "title_en": "TIP865: Nebius (NBIS): Bull vs. Bear w/ Stig Brodersen, Ralph Summerford & Manish Karira",
-      "title_zh": "深度辩论：AI新型云服务商Nebius (NBIS) 的多空逻辑与投资价值",
-      "guest_name": "Stig Brodersen, Ralph Summerford & Manish Karira",
-      "guest_background": "Stig Brodersen为播客主讲人，Ralph Summerford和Manish Karira为特邀投资嘉宾，共同探讨热门美股与投资逻辑。",
-      "summary_points": [
-        "AI基础设施建设正成为历史上规模最大的资本支出周期，从服务器机柜延伸至大规模AI工厂。",
-        "多头观点认为，Nebius通过拥有土地、电力资源以及90亿美元的客户预付款，建立了资产负债表的独特优势。",
-        "空头观点则指出，公司面临客户高度集中、严重依赖英伟达作为供应商兼股东，且存在算力短缺结束后GPU每小时租赁价格大跌的商品化风险。",
-        "在估值方面，多空双方分歧巨大，多头给出每股402美元的内在价值预估，而另一方则认为结果区间过于宽泛难以定论。"
-      ],
-      "tags": [
-        "美股投资",
-        "人工智能",
-        "Nebius"
-      ],
-      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8355631574.mp3"
-    },
-    {
-      "id": "exponential-view-1795927353",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-29",
-      "title_en": "🔮 The 1.3-second hijack, tokens over talent & robots vs. mirrors++",
-      "title_zh": "解构AI前沿：Aschenbrenner的激进预测与1.3秒自动化网络攻击",
-      "guest_name": "Exponential View 团队",
-      "guest_background": "专注于科技趋势与未来预测的专业研究机构与主讲团队。",
-      "summary_points": [
-        "对冲基金经理Aschenbrenner发布的165页信件指出，AI实验室的模型研发正在加速，预计2027年有望实现相当于三年进展的突破。",
-        "报告显示前沿实验室已出现数百个AI代理协作的虚拟部门，每位员工月均AI支出高达220万美元，预计2027年底行业年化收入将突破1万亿美元。",
-        "网络安全面临重大转折点，荷兰机构披露的报告显示，基于开源代理框架的自动化攻击仅需1.3秒即可接管管理员账户，打破了传统网络安全的防御节奏。"
-      ],
-      "tags": [
-        "人工智能",
-        "网络安全",
-        "科技投资"
-      ],
-      "link": "https://www.exponentialview.co/p/ev-612"
-    },
-    {
-      "id": "a16z-show-1795950000",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-29",
-      "title_en": "Why the Road to Rosie Starts With a Vacuum | Matic",
-      "title_zh": "从一台吸尘器开始：Matic的家庭机器人演进之路",
-      "guest_name": "Mehul Nariyawala",
-      "guest_background": "Matic联合创始人，致力于研发可靠的家庭服务机器人，通过解决单一日常家务逐步推进通用机器人愿景。",
-      "summary_points": [
-        "家庭机器人研发不应盲目追求全能人形机器人，Matic选择从解决单一、高频的地面清洁痛点切入，赢得用户真实信任。",
-        "阐述了从感知、操控到全机自动化三步走的演进路径，强调视觉优先、端侧AI以及真实世界部署的重要性远胜于炫技演示。",
-        "指出家庭环境导航的复杂性远超想象，模拟训练数据存在局限性，扎实的制造与质量控制才是产品落地的关键。"
-      ],
-      "tags": [
-        "机器人",
-        "人工智能",
-        "硬件创业"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW"
-    },
-    {
-      "id": "exponential-view-1795850609",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-28",
-      "title_en": "🎁 Azeem’s holiday gift guide",
-      "title_zh": "Azeem 的科技与生活方式节日好物推荐指南",
-      "guest_name": "Azeem Azhar",
-      "guest_background": "Exponential View 科技通讯的创作者与主持人，长期关注人工智能与未来趋势。",
-      "summary_points": [
-        "作者回归手写以保护独立思考能力，推荐了 Kolo Tino 钢笔与 Paper Republic 笔记本等优质文具，并结合 AI 转录工具提高创作效率。",
-        "针对音乐爱好者分享了多款个人挚爱，包括经典黑胶唱片、DJ 混音软件 DJ.Studio 以及高品质的 T+A 降噪耳机。",
-        "为经常出差的商务人士推荐了降噪耳机、实用的备用有线耳机，以及用于缓解时差和辅助睡眠的 Pzizz 音频应用。"
-      ],
-      "tags": [
-        "节日礼物",
-        "效率工具",
-        "生活方式"
-      ],
-      "link": "https://www.exponentialview.co/p/azeems-gift-guide-2026"
     }
   ]
 }
