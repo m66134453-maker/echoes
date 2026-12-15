@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-15 04:43",
+  "updated_at": "2026-12-16 00:43",
   "items": [
+    {
+      "id": "a16z-show-1797332400",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-15",
+      "title_en": "AI Needs a New Capital Playbook | Alan Waxman",
+      "title_zh": "AI基础设施需要全新的资本逻辑：访Sixth Street创始人Alan Waxman",
+      "guest_name": "Alan Waxman",
+      "guest_background": "Sixth Street 联合创始人兼首席执行官，拥有丰富的私募股权与资本运作经验。",
+      "summary_points": [
+        "AI产业极高的资本密集度正在打破硅谷以往边际成本接近零的商业逻辑，迫使科技界重新审视资本运作方式。",
+        "电力、数据中心建设及芯片融资的瓶颈导致AI基础设施建设出现消化不良，目前估计约有200亿美元的芯片闲置在仓库中。",
+        "相较于基础设施信贷，当前应用层的部分领域更具投资吸引力，科技公司需要向私募资本学习如何进行风险管理。",
+        "优秀的投资机构应当是长青的实体企业而非单纯的资金集合，文化、激励机制和跨学科专业性是持久的竞争优势。"
+      ],
+      "tags": [
+        "人工智能",
+        "资本投资",
+        "基础设施"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J"
+    },
+    {
+      "id": "invest-like-the-best-1797339600",
+      "source_id": "invest-like-the-best",
+      "source_name": "Invest Like the Best",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-15",
+      "title_en": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+      "title_zh": "对话Todd Combs：向巴菲特学习、投资Anthropic与重塑美国工业",
+      "guest_name": "Todd Combs",
+      "guest_background": "曾与沃伦·巴菲特在伯克希尔·哈撒韦公司共事15年，现任摩根大通战略投资集团负责人。",
+      "summary_points": [
+        "深入解析巴菲特的名言“价格就是我的尽调”，探讨如何通过精简的日常练习来高效寻找投资标的并判断商业模式的持久性。",
+        "分享了对AI巨头Anthropic的投资逻辑，解释了为什么它在更高估值时反而被认为是一个更好的投资机会。",
+        "回忆了与沃伦·巴菲特和查理·芒格共事多年的核心感悟，并讲述了埃隆·马斯克与查理·芒格关于比亚迪投资的精彩交锋故事。"
+      ],
+      "tags": [
+        "价值投资",
+        "人工智能",
+        "巴菲特"
+      ],
+      "link": "https://colossus.com/episode/the-price-of-certainty/"
+    },
+    {
+      "id": "goldman-exchanges-1797310800",
+      "source_id": "goldman-exchanges",
+      "source_name": "Goldman Sachs Exchanges",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-15",
+      "title_en": "Finding Balance and Opportunity in a More Demanding Market",
+      "title_zh": "在高要求市场中寻找平衡与机遇",
+      "guest_name": "Christian Mueller-Glissmann 与 Alexandra Wilson-Elizondo",
+      "guest_background": "Christian Mueller-Glissmann 来自高盛研究部，Alexandra Wilson-Elizondo 来自高盛资产管理公司。",
+      "summary_points": [
+        "在2027年更具挑战性的市场环境中，经济扩张有望持续并带来投资机遇，政府债券在经历多年低回报后凭借约3%的实际收益率重新具备良好的缓冲作用。",
+        "尽管企业盈利增长正在见顶且增速放缓，但由于估值有所下降，股票资产对投资者而言依然具有吸引力。",
+        "在人工智能领域投资应当遵循稀缺性原则，重点关注熟练劳动力、光纤以及连接设备等稀缺资源提供商，同时警惕加速颠覆带来的市场波动。",
+        "投资者需要动态调整投资组合策略，在债券与股票之间寻找平衡，以应对宏观经济与市场环境的变化。"
+      ],
+      "tags": [
+        "投资策略",
+        "宏观经济",
+        "人工智能"
+      ],
+      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD5188834367.mp3"
+    },
     {
       "id": "a16z-show-1797246000",
       "source_id": "a16z-show",
@@ -2751,76 +2822,6 @@
         "机构投资"
       ],
       "link": "https://tedseides.libsyn.com/calpers-250-billion-private-equity-turnaround-anton-orlich-ep530-0"
-    },
-    {
-      "id": "odd-lots-1796029200",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "Louis-Vincent Gave on the New State of US-China Relations",
-      "title_zh": "路易斯-文森特·加夫：美中关系的新格局与英伟达风波",
-      "guest_name": "Louis-Vincent Gave",
-      "guest_background": "Gavekal 联合创始人兼首席执行官，长期深入研究美中地缘政治与经济博弈的知名专家。",
-      "summary_points": [
-        "美中两国在经历英伟达风波后，其政府与商业的互动模式开始呈现出越来越多的相似性与交织点。",
-        "美国政府近期对英伟达态度的转变表明，华盛顿内部在对华强硬立场上正出现逐渐扩大的分歧。",
-        "中国经济目前展现出明显的K型分化特征，对全球科技供应链与数据中心需求产生了深远影响。"
-      ],
-      "tags": [
-        "美中关系",
-        "英伟达",
-        "地缘政治"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/louis-vincent-gave-on-the-new-state-of-us-china-relations"
-    },
-    {
-      "id": "knowledge-project-1796040000",
-      "source_id": "knowledge-project",
-      "source_name": "The Knowledge Project",
-      "category": "voices",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "1059: Google Cooked with Neon",
-      "title_zh": "谷歌推出 Gemini 4 Neon：大模型性能对标与最新科技前沿追踪",
-      "guest_name": "Scott, Wes, and CJ",
-      "guest_background": "科技播客 Syntax 的资深主讲人，长期追踪并深入探讨前端开发与人工智能领域的最新技术趋势。",
-      "summary_points": [
-        "深入评测谷歌发布的 Gemini 4 Neon，探讨其是否真正达到了 Opus 级别模型的性能，同时吐槽其混乱的命名规则。",
-        "盘点近期大模型与架构突破，包括 GLM 5.4 的全新循环变换器架构，以及本地运行表现优异的 Inkling 2 Mini。",
-        "关注开发工具与前沿技术的重大更新，如 Ladybird 浏览器正式进入 Alpha 阶段，以及 Docker 的品牌重塑与沙箱推进。",
-        "剖析 AI 供应链安全隐患，复盘 OpenRouter 等平台由于提供商提示词泄露引发的安全事件与防护思考。"
-      ],
-      "tags": [
-        "人工智能",
-        "谷歌",
-        "软件开发"
-      ],
-      "link": "https://syntax.fm/1059"
-    },
-    {
-      "id": "a16z-show-1796036400",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
-      "title_zh": "初创公司如何真正建立竞争壁垒？经济学家眼中的网络效应与防御性",
-      "guest_name": "Andrey Fradkin",
-      "guest_background": "知名经济学家，与a16z合伙人Martin Casado共同探讨初创企业的竞争优势与商业壁垒。",
-      "summary_points": [
-        "创始人常谈论网络效应和数据护城河，但并非所有商业闭环和反馈循环都能真正转化为长期的竞争优势。",
-        "市场和平台模式在特定条件下能够创造持久的护城河，经济学视角有助于识别真实的竞争壁垒。",
-        "在快速增长或全新的市场中，过早担忧防御性可能会导致投资人错过伟大的创新企业。"
-      ],
-      "tags": [
-        "初创企业",
-        "网络效应",
-        "商业壁垒"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA"
     }
   ]
 }
