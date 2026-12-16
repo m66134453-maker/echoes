@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-16 18:10",
+  "updated_at": "2026-12-16 23:19",
   "items": [
+    {
+      "id": "exponential-view-1797427201",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "🚨 The cyber siren",
+      "title_zh": "警惕网络安全危机：从纸质银行对账单到实体门锁的回归",
+      "guest_name": "Azeem Azhar",
+      "guest_background": "Exponential View 创始人兼科技趋势研究专家，长期追踪人工智能与全球数字基础设施变革。",
+      "summary_points": [
+        "人工智能的指数级加速引发了前所未有的数字混乱，促使企业开始重新采用打印纸质银行对账单等传统应对方式。",
+        "加拿大与英国等政府相继发出网络攻击警告，甚至建议民众保留实体门锁的物理钥匙以防范极端数字中断。",
+        "全球范围内重大零售商和金融系统遭受严重黑客攻击的频率显著上升，公开安全警告的针对性与频次正在加剧。",
+        "面对日益严峻的威胁，网络安全边界不断收缩，研究者开始探讨为了维护部分互联网安全而不得不关闭部分网络的可能性。"
+      ],
+      "tags": [
+        "网络安全",
+        "人工智能",
+        "风险管理"
+      ],
+      "link": "https://www.exponentialview.co/p/the-cyber-siren"
+    },
     {
       "id": "nbim-in-good-company-1797393600",
       "source_id": "nbim-in-good-company",
@@ -2797,29 +2821,6 @@
         "大模型工程化"
       ],
       "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/"
-    },
-    {
-      "id": "pragmatic-engineer-1796141831",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-01",
-      "title_en": "Inside Ramp's AI Transformation",
-      "title_zh": "深入剖析金融科技巨头 Ramp 的全面 AI 转型之路",
-      "guest_name": "The Pragmatic Engineer 主持人与 Ramp 工程团队",
-      "guest_background": "知名科技与投资研究频道 The Pragmatic Engineer，实地走访了金融科技独角兽 Ramp 的纽约总部，深度对话其 CTO 及应用 AI 团队。",
-      "summary_points": [
-        "Ramp 采取自研策略构建 AI 基础设施，不仅推出内部 AI 编程代理 Inspect（开发人员采用率高达99%），还开始将这些基础设施作为独立产品商业化。",
-        "在全面转向 AI 代理之前，Ramp 依靠成熟的质量门禁系统（包含静态分析与海量端到端测试）来保障高度监管的金融业务安全性。",
-        "通过自动化修复 CI 问题和生产错误，并将所有 AI 编程会话默认设为多人协作模式，显著提升了工程团队的开发效率和代码产出。"
-      ],
-      "tags": [
-        "AI转型",
-        "软件工程",
-        "金融科技"
-      ],
-      "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
     }
   ]
 }
