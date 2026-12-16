@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-16 08:16",
+  "updated_at": "2026-12-16 18:10",
   "items": [
+    {
+      "id": "nbim-in-good-company-1797393600",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "Arthur Mensch: Building Mistral, Europe's AI Independence and Cyber Threats",
+      "title_zh": "对话 Mistral AI 联合创始人 Arthur Mensch：欧洲人工智能主权、开源模式与网络安全威胁",
+      "guest_name": "Arthur Mensch",
+      "guest_background": "Mistral AI 联合创始人兼 CEO，致力于打造欧洲领先的开源人工智能模型公司。",
+      "summary_points": [
+        "探讨了为什么越来越多的企业在人工智能应用中选择开源模型而非封闭模型，开源正在成为行业的重要趋势。",
+        "深入分析了真正的人工智能主权所需要的核心要素，涵盖从底层芯片到数据中心的完整产业链布局。",
+        "审视了人工智能领域的监管方向以及日益严峻的网络安全威胁，强调在发展速度与安全性之间寻找平衡。",
+        "分享了年轻团队的管理经验与企业文化建设，探讨如何在高速发展中吸引并留住顶尖的技术人才。"
+      ],
+      "tags": [
+        "Mistral AI",
+        "人工智能主权",
+        "开源大模型"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/arthur-mensch-building-mistral-europes-ai-independence-and-c"
+    },
+    {
+      "id": "baillie-gifford-1797404400",
+      "source_id": "baillie-gifford",
+      "source_name": "Baillie Gifford · 柏基",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "Islamic investing: rethinking how faith meets finance",
+      "title_zh": "伊斯兰投资：重新思考信仰与金融的结合",
+      "guest_name": "Tolibjon Tursunov",
+      "guest_background": "柏基（Baillie Gifford）伊斯兰全球股票策略及全球伊斯兰全球股票基金的创始经理。",
+      "summary_points": [
+        "伊斯兰股票策略要求投资公司遵循宗教原则，通常禁止将利息等违禁活动收入占比较高的企业纳入门槛，但这与早期生物医药等注重社会福祉的创新企业产生了收益周期的冲突。",
+        "基金经理积极推动伊斯兰学者为早期生物科技等长线创新企业给予特殊考量，认为其研发突破符合伊斯兰教义中造福社会的根本宗旨。",
+        "策略通过与独立伊斯兰学者委员会合作进行合规监督与指导，在坚守长期主义视角的同时，探讨了如何评估符合伊斯兰价值观的现代科技企业。"
+      ],
+      "tags": [
+        "伊斯兰金融",
+        "影响力投资",
+        "长期主义"
+      ],
+      "link": "https://podcast.show/short_briefings/episode/156328124/"
+    },
+    {
+      "id": "bloomberg-surveillance-1797342678",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-15",
+      "title_en": "Equities and G20",
+      "title_zh": "彭博监视：解析全球股市走势与G20峰会地缘政治格局",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance栏目资深主持人，长期追踪全球宏观经济与金融市场动态。",
+      "summary_points": [
+        "Evercore ISI首席股票与量化策略师Julian Emanuel探讨了当前市场的波动特征并预测了标普年终走势。",
+        "RBC首席经济学家Frances Donald分析了最新经济数据及其对美国和全球经济增长隐忧的指示意义。",
+        "斯坦福大学教授Elizabeth Economy与伦敦商学院院长Sergei Guriev分别就G20峰会及大国博弈发表了专业见解。"
+      ],
+      "tags": [
+        "全球股市",
+        "宏观经济",
+        "G20峰会"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/equities-and-g20"
+    },
     {
       "id": "latent-space-1797371463",
       "source_id": "latent-space",
@@ -2750,76 +2820,6 @@
         "金融科技"
       ],
       "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
-    },
-    {
-      "id": "a16z-show-1796122800",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-01",
-      "title_en": "What Happens When Making the Game Becomes the Game? | Spawn",
-      "title_zh": "当制作游戏本身成为游戏：AI如何重塑游戏开发与游玩体验",
-      "guest_name": "Jacob Sansbury",
-      "guest_background": "Spawn创始人，致力于通过AI技术打破传统游戏制作与游玩之间的界限。",
-      "summary_points": [
-        "Spawn通过AI代理让玩家能够通过简单对话实时改变游戏世界、规则与机制，消除了游戏创作与游玩之间的鸿沟。",
-        "创作者可以在游玩过程中共同实验，即时调整并创造出最具趣味性的互动体验。",
-        "Spawn高度依赖AI代理处理工程、支持和运营等工作，展现了AI原生初创公司的组织形态。",
-        "尽管AI能够高效处理大量执行工作，但人类在决定哪些问题值得解决以及突破AI能力边界方面仍然至关重要。"
-      ],
-      "tags": [
-        "人工智能",
-        "游戏开发",
-        "创新创业"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H"
-    },
-    {
-      "id": "bloomberg-surveillance-1796059722",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "Bloomberg Surveillance TV: November 30th, 2026",
-      "title_zh": "彭博监控：宏观经济、全球风险与主题投资解析",
-      "guest_name": "Bob Elliott, Jonathan Lieber, Lei Qiu",
-      "guest_background": "汇集了来自Unlimited Funds、欧亚集团以及联博资产管理的高管与研究负责人，共同探讨全球经济与市场趋势。",
-      "summary_points": [
-        "探讨了当前宏观经济环境下的资产配置策略与市场表现，分析了不同基金与投资组合的应对之道。",
-        "评估了全球政治与地缘政治风险对美国及国际市场的潜在冲击，为投资者提供前瞻性风险视角。",
-        "聚焦主题投资的前沿方向，深入剖析了科技、绿色能源或新兴产业等领域的长期投资机遇与结构性增长逻辑。"
-      ],
-      "tags": [
-        "宏观经济",
-        "地缘政治",
-        "主题投资"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-november-30th-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1796048258",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "Global Stocks Rise as AI Trade Extends Comeback, Huang’s Nvidia Comeback Tour",
-      "title_zh": "全球股市随AI交易复苏上涨，英伟达迎来强势反弹",
-      "guest_name": "Paul Sweeney & Judy Lagrou",
-      "guest_background": "Bloomberg Surveillance栏目常驻主持人，长期追踪全球金融、宏观经济与投资动态。",
-      "summary_points": [
-        "受人工智能板块热度回升推动，全球股市延续反弹势头，市场对科技股信心再次增强。",
-        "英伟达近期表现强势，引领半导体及相关AI产业链迎来新一轮的市场关注与资本流入。",
-        "多位来自金融、政策与能源领域的行业专家齐聚节目，深度解析最新的宏观经济与投资趋势。"
-      ],
-      "tags": [
-        "全球股市",
-        "人工智能",
-        "宏观投资"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/global-stocks-rise-as-ai-trade-extends-comeback-huang-s-nvidia-comeback-tour"
     }
   ]
 }

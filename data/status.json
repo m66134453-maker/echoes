@@ -14,8 +14,8 @@
     "name": "Latent Space",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 12 篇/期",
-    "indexed_count": 12,
+    "message": "已接入 · 已索引 11 篇/期",
+    "indexed_count": 11,
     "site_url": "https://www.latent.space/",
     "description": "从模型能力到真实产品，关注构建、部署与使用中的问题。"
   },
@@ -84,8 +84,8 @@
     "name": "Capital Allocators",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 4 篇/期",
-    "indexed_count": 4,
+    "message": "已接入 · 已索引 3 篇/期",
+    "indexed_count": 3,
     "site_url": "https://www.capitalallocators.com/",
     "description": "Ted Seides 主持，对话全球顶级机构投资者与资产配置者。"
   },
@@ -154,8 +154,8 @@
     "name": "NBIM · In Good Company",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 5 篇/期",
-    "indexed_count": 5,
+    "message": "已接入 · 已索引 6 篇/期",
+    "indexed_count": 6,
     "site_url": "https://www.nbim.no/en/in-good-company/",
     "description": "Nicolai Tangen 主持，完整版与 Highlights 自动去重。"
   },
@@ -454,8 +454,8 @@
     "name": "Exponential View",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 8 篇/期",
-    "indexed_count": 8,
+    "message": "已接入 · 已索引 7 篇/期",
+    "indexed_count": 7,
     "site_url": "https://www.exponentialview.co/",
     "description": "Azeem Azhar 主持，探讨 AI 与指数级技术对经济与社会的影响。"
   },
@@ -473,9 +473,9 @@
     "id": "bloomberg-surveillance",
     "name": "Bloomberg Surveillance",
     "category": "investing",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 29 篇/期",
+    "indexed_count": 29,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }
