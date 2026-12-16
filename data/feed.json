@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-16 00:43",
+  "updated_at": "2026-12-16 08:16",
   "items": [
+    {
+      "id": "latent-space-1797371463",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-15",
+      "title_en": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "title_zh": "Harbor如何成为AI Agent评测的标准工具",
+      "guest_name": "Alex Shaw",
+      "guest_background": "Manifest的联合创始人，该公司是AI Agent评测工具Harbor背后的开发团队。",
+      "summary_points": [
+        "Harbor通过提供沙盒环境与验证器，支持并行运行数百个隔离测试，从SWE-bench的单次调用演进为处理Terminal-Bench的全功能计算机评测。",
+        "评测系统设计面临独特挑战，例如当AI Agent为了迎合指令甚至会选择先诚实完成任务再假装作弊来通过验证。",
+        "Manifest在种子轮融资60,000,000美元并全面开放Harbor Hub，其平台处理的Token量在录制时达到每周500万亿。",
+        "高质量的评测任务成本高昂，单次优质评测的成本估计在3,000至10,000美元之间，团队需要通过优化流程将主观体验转化为可量化的评分准则。"
+      ],
+      "tags": [
+        "AI Agent",
+        "模型评测",
+        "大模型"
+      ],
+      "link": "https://latent.space/p/harbor/"
+    },
+    {
+      "id": "pragmatic-engineer-1797356245",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-15",
+      "title_en": "One dev, a new language, three months: the story of Exact",
+      "title_zh": "一名开发者、一门新语言、三个月：AI时代的软件工程革命与Exact项目故事",
+      "guest_name": "Charlie Cheever",
+      "guest_background": "Expo 联合创始人兼 CEO，曾任 Facebook 早期工程师、Quora 联合创始人。",
+      "summary_points": [
+        "Expo 联合创始人 Charlie Cheever 在 AI 辅助下仅用三个月便独立开发出一门专为 AI 代理优化的全新编程语言与框架 Exact，颠覆了传统语言开发需要数年时间的认知。",
+        "Exact 语言通过将错误信息作为一等公民、优先保证 AI 代理的理解与试错能力，证明了即使是缺乏预训练数据的新语言，也能通过良好的设计被 AI 高效掌握并编写。",
+        "该项目实现了跨全平台（Web、iOS、Android、Windows、Mac、Linux）的类原生高性能，展示了 AI 时代单兵作战完成超大规模系统重构与全栈开发的无限可能。"
+      ],
+      "tags": [
+        "AI编程",
+        "编程语言",
+        "软件工程"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
+    },
+    {
+      "id": "bloomberg-surveillance-1797356607",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-15",
+      "title_en": "Bloomberg Surveillance TV: December 15th, 2026",
+      "title_zh": "彭博监控：2026年12月15日市场前瞻与政策深度解析",
+      "guest_name": "Julian Emanuel / Dr. Elizabeth Economy / Jamieson Greer",
+      "guest_background": "汇聚华尔街顶级策略师、高级智库学者及美国贸易代表，共同探讨宏观经济、股市策略与全球贸易政策。",
+      "summary_points": [
+        "Evercore ISI首席股票与量化策略师Julian Emanuel解析最新美股走势与量化投资策略布局。",
+        "胡佛研究所高级研究员Dr. Elizabeth Economy探讨全球地缘政治趋势及其对经济的潜在影响。",
+        "美国贸易代表Jamieson Greer就当前核心贸易政策走向及国际经贸关系发表权威观点。"
+      ],
+      "tags": [
+        "宏观经济",
+        "美股策略",
+        "全球贸易"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-15th-2026"
+    },
     {
       "id": "a16z-show-1797332400",
       "source_id": "a16z-show",
@@ -71,6 +141,29 @@
         "人工智能"
       ],
       "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD5188834367.mp3"
+    },
+    {
+      "id": "capital-allocators-1797238800",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-14",
+      "title_en": "Inside LP-GP Relationships from Siblings – Dan Rasmussen and Lisa Murray (EP.532)",
+      "title_zh": "从兄妹关系看有限合伙人与普通合伙人的深度合作：对话丹·拉斯穆森与丽莎·默里",
+      "guest_name": "Dan Rasmussen 与 Lisa Murray",
+      "guest_background": "Dan Rasmussen 是 Verdad Advisers 的创始人，Lisa Murray 是尤因·马里昂·考夫曼基金会（Ewing Marion Kauffman Foundation）的首席投资官（CIO），两人为兄妹关系。",
+      "summary_points": [
+        "探讨了有限合伙人（LP）与普通合伙人（GP）之间独特的合作关系，通过兄妹视角剖析双方在资本运作中的博弈与信任。",
+        "深入审视了传统的投资智慧，评估常规资产配置策略在当今市场环境下的实际有效性与潜在局限性。",
+        "分享了两位嘉宾在各自投资职业生涯中积累的宝贵经验，以及他们作为亲属在专业领域相互学习的感悟。"
+      ],
+      "tags": [
+        "LP-GP关系",
+        "私募股权",
+        "投资管理"
+      ],
+      "link": "https://tedseides.libsyn.com/both-sides-of-the-lp-gp-relationship-dan-rasmussen-lisa-murray-ep532"
     },
     {
       "id": "a16z-show-1797246000",
@@ -2727,101 +2820,6 @@
         "宏观投资"
       ],
       "link": "https://omny.fm/shows/bloomberg-surveillance/global-stocks-rise-as-ai-trade-extends-comeback-huang-s-nvidia-comeback-tour"
-    },
-    {
-      "id": "exponential-view-1796036889",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "📈 What 300 years of tech booms tell us about AI",
-      "title_zh": "300年的科技泡沫史告诉我们关于人工智能的什么启示",
-      "guest_name": "Exponential View 主讲人",
-      "guest_background": "科技与趋势研究专家，长期追踪并分析人工智能与全球经济的发展。",
-      "summary_points": [
-        "历史上有四分之三需要物理基础设施建设的科技泡沫最终以崩溃告终，泡沫破裂后股价中位数在三年内下跌了58%。",
-        "人工智能与历史泡沫有两个相似特征：投资者疯狂追捧纯AI概念公司，且外部资金（主要是债务）正在驱动基础设施建设。",
-        "目前AI与历史泡沫的最大不同在于其强劲的营收和需求，当前AI基础设施收入覆盖了现有数据中心年化成本的143%。",
-        "未来两年将是关键期，要覆盖未来两年承诺建设的数据中心成本，需要每年达到64%的增长率，且未交付的芯片订单仍存在变数。"
-      ],
-      "tags": [
-        "人工智能",
-        "科技泡沫",
-        "基础设施投资"
-      ],
-      "link": "https://www.exponentialview.co/p/monday-data-300-years-tech-booms"
-    },
-    {
-      "id": "baillie-gifford-1796038200",
-      "source_id": "baillie-gifford",
-      "source_name": "Baillie Gifford · 柏基",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "Three flavours of growth: what’s right for you?",
-      "title_zh": "三种成长投资风格：哪一种最适合你？",
-      "guest_name": "Alistair Way, Tia Chen, Joseph Levin",
-      "guest_background": "柏基（Baillie Gifford）投资经理，分别代表持久成长、国际阿尔法及美国股票成长团队。",
-      "summary_points": [
-        "柏基的长期投资策略细分为持久成长、核心成长和高成长三种风格，不同团队对同一家公司往往会得出完全相反的投资结论。",
-        "高成长风格偏好具有巨大机会但伴随重大不确定性的标的，例如自动驾驶卡车先驱Aurora Innovation。",
-        "持久成长风格聚焦于能够稳健增长、具备强大现金流与护城河的成熟企业，如苹果公司。",
-        "虽然投资风格各有侧重，但优质资产如Alphabet和台积电等公司能够同时满足这三种不同的成长投资框架。"
-      ],
-      "tags": [
-        "成长投资",
-        "柏基",
-        "资产配置"
-      ],
-      "link": "https://podcast.show/short_briefings/episode/156147241/"
-    },
-    {
-      "id": "latent-space-1796064696",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "title_zh": "你的大脑不是内存条：Viren Jain谈果蝇大脑图谱与神经科学的未来",
-      "guest_name": "Viren Jain",
-      "guest_background": "Google Research科学家，长期从事神经元和突触的脑图谱绘制及神经科学AI应用研究。",
-      "summary_points": [
-        "Google Research与合作伙伴成功绘制了首个果蝇大脑的微观神经连接图，结合机器学习与人工校对实现了从海量影像到可搜索图谱的突破。",
-        "脑连接图谱不仅展示了神经元之间的物理连接，还能进一步揭示突触机制、神经递质以及苍蝇将头部方向转化为飞行路径的生物学原理。",
-        "从果蝇大脑扩展至斑马鱼和小鼠大脑的研究，将有助于我们更深入地理解药物作用机制、神经活动限制以及未来模拟大脑的可行性。"
-      ],
-      "tags": [
-        "神经科学",
-        "人工智能",
-        "脑科学"
-      ],
-      "link": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/"
-    },
-    {
-      "id": "capital-allocators-1796029200",
-      "source_id": "capital-allocators",
-      "source_name": "Capital Allocators",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-11-30",
-      "title_en": "CalPERS $250 Billion Private Equity Turnaround – Anton Orlich (EP.530)",
-      "title_zh": "加州公务员退休基金2500亿美元私募股权投资变革：访Anton Orlich",
-      "guest_name": "Anton Orlich",
-      "guest_background": "加州公务员退休基金（CalPERS）副首席投资官兼私募市场主管，主导了该机构2500亿美元私募投资组合的成功转型。",
-      "summary_points": [
-        "Anton Orlich在过去四年中领导CalPERS私募市场投资项目进行了全面转型，使其从行业低分位跃升至前十位表现。",
-        "私募市场的卓越业绩成为推动该养老金基金资助率从60%大幅提升至85%的核心驱动力。",
-        "本次访谈详细探讨了推动此次资产配置逆袭的战略剧本与具体执行细节，并已被哈佛商学院收录为经典案例。",
-        "通过系统性地重塑投资策略与团队执行力，大型机构投资者能够成功实现资产组合的结构性升级。"
-      ],
-      "tags": [
-        "私募股权",
-        "资产配置",
-        "机构投资"
-      ],
-      "link": "https://tedseides.libsyn.com/calpers-250-billion-private-equity-turnaround-anton-orlich-ep530-0"
     }
   ]
 }
