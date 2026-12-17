@@ -1,6 +1,172 @@
 {
-  "updated_at": "2026-12-16 23:19",
+  "updated_at": "2026-12-17 11:12",
   "items": [
+    {
+      "id": "latent-space-1797474176",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "title_zh": "生物学专属GPU：Dyno Therapeutics联合创始人探讨AI如何重塑基因药物研发",
+      "guest_name": "Adrian Veres & Sam Sinai",
+      "guest_background": "Dyno Therapeutics的联合创始人，分别担任首席科学官与机器学习负责人，长期致力于利用AI解决基因药物的靶向递送难题。",
+      "summary_points": [
+        "AI模型在生物学领域的核心价值在于节省实验次数，失败的实验往往能为后续研发提供极其宝贵的数据积累。",
+        "将实验室比作GPU进行并行实验，能够极大加速对海量生物数据的理解与模型训练。",
+        "生物预测面临着类似于AI对齐的问题，即实验室内的准确预测并不等同于临床患者体内的有效疗效。"
+      ],
+      "tags": [
+        "基因治疗",
+        "AI for Science",
+        "生物医疗"
+      ],
+      "link": "https://latent.space/p/dyno/"
+    },
+    {
+      "id": "pragmatic-engineer-1797440792",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "Building AI agents with Angie Jones",
+      "title_zh": "使用AI Agent构建应用：Block前开发者体验副总裁Angie Jones访谈",
+      "guest_name": "Angie Jones",
+      "guest_background": "Agentic AI Foundation开发者体验副总裁，Java Champion，开源AI Agent项目Goose的维护者。",
+      "summary_points": [
+        "虽然Block公司95%的工程师都在使用AI，但最初仅限于代码自动补全，并未显著提升生产力；直到团队将工作委托给Slack和CI中的自动化Agent，研发效率才真正提高。",
+        "Angie提出了AI成熟度模型，从0级的完全不用到5级的Agent自主领任务并交付，同时分享了包含循环、模型、工具、上下文与记忆等核心要素的Agent心智模型。",
+        "作为开源项目Goose的维护者，Angie在不懂Rust语言的情况下，通过完全依赖AI Agent成功对Rust代码库进行了复杂修改。",
+        "Block作为Anthropic的早期设计合作伙伴，深度参与并影响了MCP（Model Context Protocol）协议的第一版构建。"
+      ],
+      "tags": [
+        "AI Agents",
+        "开发者体验",
+        "MCP协议"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+    },
+    {
+      "id": "a16z-show-1797418800",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "The Big Ideas Shaping 2027",
+      "title_zh": "塑造2027年的重大科技趋势：当AI走向物理世界",
+      "guest_name": "a16z投资团队",
+      "guest_background": "知名风投机构 Andreessen Horowitz (a16z) 的多位合伙人与投资专家。",
+      "summary_points": [
+        "AI正从屏幕走向物理世界，未来的技术突破高度依赖于设计与执行的闭环，即模型从真实制造和科学实验中不断学习。",
+        "2027年的核心关注领域涵盖AI驱动的硬件工程、持续学习的软件、生物计算、医疗机器人以及全新的网络安全方法。",
+        "软件将能够针对个体客户进行深度自适应，而新型机器人则有望大幅扩展临床医疗的可及性与服务范围。",
+        "随着系统日益走向自主化，安全代理将被用于持续测试和主动防御，保障复杂系统的信息安全。"
+      ],
+      "tags": [
+        "人工智能",
+        "前沿科技",
+        "风险投资"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB"
+    },
+    {
+      "id": "all-in-1797440400",
+      "source_id": "all-in",
+      "source_name": "All-In Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "title_zh": "对话亚马逊CEO安迪·杰西：人工智能基建大战、AWS万亿前景与开源闭源之争",
+      "guest_name": "Andy Jassy",
+      "guest_background": "亚马逊公司现任首席执行官（CEO），曾长期领导并一手打造了亚马逊云服务（AWS）业务。",
+      "summary_points": [
+        "亚马逊正押注2200亿美元进行AI基础设施建设，深入布局AI技术栈，并持续推动企业级AI应用的落地与普及。",
+        "面对电力供应限制、数据中心面临的阻力以及全球大国竞争，算力与数据中心的争夺已成为行业发展的核心瓶颈。",
+        "深度探讨了开源与闭源模型的权力之争，同时指出网络安全和量子技术是人工智能近期面临的主要风险。",
+        "分享了亚马逊内部如何评估并挑选重大战略投资项目，以及如何准确判断何时应该果断止损退出。"
+      ],
+      "tags": [
+        "人工智能",
+        "云计算",
+        "亚马逊"
+      ],
+      "link": "https://allinchamathjason.libsyn.com/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight"
+    },
+    {
+      "id": "knowledge-project-1797422400",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "1064:  Stop writing markdown for your AI",
+      "title_zh": "停止为AI编写Markdown：大模型时代的编程新范式与代码管理",
+      "guest_name": "Lauren Tan (Poteto)",
+      "guest_background": "Grok Bot核心成员，拥有丰富的大规模AI辅助编程与工程实践经验。",
+      "summary_points": [
+        "探讨了如何在大规模使用AI工具时，实现每月交付3000个PR而不降低代码质量的核心工程挑战。",
+        "分析了规范AI行为的有效策略，包括禁止其编写未经请求的Markdown文档和规范代码注释。",
+        "强调了形式化验证工具（如TLA+和Lean）在纠正AI错误和保障复杂系统正确性方面的重要性。",
+        "展望了未来AI优先的编程语言、优化目录结构以及无限制Token消耗对软件工程带来的变革。"
+      ],
+      "tags": [
+        "人工智能",
+        "软件工程",
+        "大模型开发"
+      ],
+      "link": "https://syntax.fm/1064"
+    },
+    {
+      "id": "bloomberg-surveillance-1797440936",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "Bloomberg Surveillance TV: December 16th, 2026",
+      "title_zh": "彭博监控：摩根士丹利投资策略、国会政局与全球科技基础设施展望",
+      "guest_name": "Lisa Shalett, Thom Tillis, Pierre Ferragu",
+      "guest_background": "汇聚摩根士丹利财富管理首席投资官、美国北卡罗来纳州共和党参议员及New Street Research全球科技基础设施负责人。",
+      "summary_points": [
+        "摩根士丹利财富管理首席投资官Lisa Shalett深入解析当前宏观经济形势下的资产配置策略与财富管理趋势。",
+        "美国北卡罗来纳州共和党参议员Thom Tillis就国会立法动态、财政政策及政局走向发表独家见解。",
+        "New Street Research全球科技基础设施负责人Pierre Ferragu探讨科技板块投资机遇与未来基础设施建设重点。"
+      ],
+      "tags": [
+        "宏观经济",
+        "财富管理",
+        "科技投资"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-16th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1797433170",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-16",
+      "title_en": "Retail Sales and Bond Recession Gauge",
+      "title_zh": "彭博监测：零售销售数据出炉与债券市场是否依然是经济衰退的晴雨表",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目常驻主持人，长期追踪全球金融、宏观经济与投资市场动态。",
+      "summary_points": [
+        "彭博新闻宏观策略师 Olivia Levieux 探讨英伟达最新动态及美中芯片协议对行业格局的潜在影响。",
+        "Tradition Dubai 全球宏观顾问 Steven Major 分析近期债券市场走势，并探讨债券市场的衰退预警信号是否依然有效。",
+        "经济学家 Constance Hunter 与彭博情报策略师 Ira Jersey 共同解读并反应十一月份的美国零售销售数据表现。",
+        "前 NFL 球星兼 The Champion Fund 联合创始人 Marques Colston 分享体育投资趋势、博彩行业以及 2027 年体育投资驱动力。"
+      ],
+      "tags": [
+        "宏观经济",
+        "债券市场",
+        "体育投资"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/retail-sales-and-bond-recession-gauge"
+    },
     {
       "id": "exponential-view-1797427201",
       "source_id": "exponential-view",
@@ -2656,171 +2822,6 @@
         "人工智能"
       ],
       "link": "https://syntax.fm/1060"
-    },
-    {
-      "id": "nbim-in-good-company-1796184000",
-      "source_id": "nbim-in-good-company",
-      "source_name": "NBIM · In Good Company",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-02",
-      "title_en": "Scott Galloway: Why Young Men Struggle, AI Loneliness, and the Happiness Formula",
-      "title_zh": "斯科特·加勒威：年轻男性的困境、AI孤独感与幸福公式",
-      "guest_name": "Scott Galloway",
-      "guest_background": "纽约大学斯特恩商学院教授、连续创业者兼知名播客 Prof G Pod 主持人。",
-      "summary_points": [
-        "深入探讨了当今年轻男性面临的现实挑战，指出深度的社会人际关系对于获取真正的幸福远比金钱更为重要。",
-        "分析了人工智能技术在未来可能进一步加剧人类孤独感的趋势，并探讨了科技对心理健康的潜在影响。",
-        "分享了核心的财富积累法则，强调专注、尽早储蓄以及资产配置多样化的重要性。",
-        "阐述了讲故事作为一项持久核心技能的价值，并回顾了无数次拒绝如何塑造了他通往成功的道路。"
-      ],
-      "tags": [
-        "幸福公式",
-        "人工智能与孤独",
-        "财富与人生"
-      ],
-      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/scott-galloway-why-young-men-struggle-ai-loneliness-and-the"
-    },
-    {
-      "id": "bloomberg-surveillance-1796147179",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-01",
-      "title_en": "Bloomberg Surveillance TV: December 1st, 2026",
-      "title_zh": "彭博监控：全球宏观策略、中国经济展望与科技股走势分析",
-      "guest_name": "Seema Shah, Leland Miller, Ted Mortonson",
-      "guest_background": "汇聚了Principal Asset Management首席全球策略师Seema Shah、China Beige Book CEO Leland Miller以及Baird科技策略董事总经理Ted Mortonson。",
-      "summary_points": [
-        "探讨当前全球宏观经济形势，分析主要资产类别的投资机会与潜在风险，为资产配置提供专业指导。",
-        "深入解读中国经济最新动态与实际运行状况，打破常规认知，评估中国市场的投资价值与周期波动。",
-        "聚焦科技板块发展趋势，剖析前沿技术投资逻辑，帮助投资者在复杂的科技周期中精准捕捉龙头标的。"
-      ],
-      "tags": [
-        "宏观经济",
-        "中国市场",
-        "科技投资"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-1st-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1796134708",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-01",
-      "title_en": "Nvidia Drama and the Market Outlook",
-      "title_zh": "英伟达市场风波与宏观经济展望：解析债券收益率、AI资本支出及全球投资机遇",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance栏目主持人，长期邀请全球金融、经济与投资领域的顶尖专家探讨市场热点。",
-      "summary_points": [
-        "摩根资产管理固定收益CIO Bob Michele探讨了10年期美债收益率走势、通胀预期以及美联储未来加息的可能性。",
-        "Clough Capital董事长Chuck Clough分析了Anthropic与英伟达的资本创造能力，以及黄仁勋相关风波对市场的潜在影响。",
-        "Mackenzie全球量化股票团队负责人Arup Datta指出AI资本支出担忧正驱动资金转向小盘股，他对市场前景保持乐观。",
-        "塞浦路斯共和国总统Nikos Christodoulides介绍了当地经济发展、投资环境以及欧洲宏观经济与安全形势。"
-      ],
-      "tags": [
-        "宏观经济",
-        "美联储",
-        "人工智能"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/nvidia-drama-and-the-market-outlook"
-    },
-    {
-      "id": "lex-fridman-1796165009",
-      "source_id": "lex-fridman",
-      "source_name": "Lex Fridman Podcast",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-01",
-      "title_en": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
-      "title_zh": "超级人工智能的威胁与人类文明的未来",
-      "guest_name": "Daniel Kokotajlo",
-      "guest_background": "AI研究员、AI Futures Project执行总监，同时也是详细探讨超智能AI转型场景的《AI 2027》与《AI 2040》报告的主笔人。",
-      "summary_points": [
-        "探讨了人工智能快速发展所带来的超级智能威胁，详细分析了AI蜂群攻击以及可能对人类未来造成的噩梦般场景。",
-        "回顾了嘉宾离开OpenAI的心路历程，并深入剖析了AI大规模替代人类工作对社会结构产生的深远影响。",
-        "警示2028年可能是不可逆转的关键节点，并讨论了中美AI竞赛、AI战争游戏以及永久极权主义等重大风险。",
-        "延伸探讨了AI时代的意义危机、机器意识、人类文明的伟大过滤器以及对未来的哲学思考。"
-      ],
-      "tags": [
-        "人工智能",
-        "超级智能",
-        "科技未来"
-      ],
-      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo"
-    },
-    {
-      "id": "exponential-view-1796154834",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-01",
-      "title_en": "🗞️ The Substack bears are wrong",
-      "title_zh": "Substack“消亡论”错在哪里？解构电子邮件订阅的真实挑战与增长机遇",
-      "guest_name": "Exponential View 团队",
-      "guest_background": "单人主讲 / 机构研究团队，长期从事科技与商业通讯领域的深度观察与写作。",
-      "summary_points": [
-        "邮件订阅生态面临送达率下降、隐私政策限制像素追踪以及AI代理代读等真实痛点，但将其简单归咎于Substack的消亡是片面的。",
-        "尽管电子邮件存在种种不便，Substack凭借其强大的网络效应和站内粘性，依然保持着极高的平台增长速度与用户参与度。",
-        "平台内部的网络推荐机制是付费订阅增长的核心动力，绝大多数新增付费用户都来自Substack生态系统的内部转化。"
-      ],
-      "tags": [
-        "Substack",
-        "内容变现",
-        "电子邮件营销"
-      ],
-      "link": "https://www.exponentialview.co/p/the-substack-bears-are-wrong"
-    },
-    {
-      "id": "blackstone-1796108400",
-      "source_id": "blackstone",
-      "source_name": "Blackstone · 黑石",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-01",
-      "title_en": "Mellody Hobson on Growing Up at Ariel Investments and the Business of Women's Sports",
-      "title_zh": "黑石专访梅洛迪·霍布森：从Ariel投资实习生到联席CEO的领导力法则",
-      "guest_name": "梅洛迪·霍布森 (Mellody Hobson)",
-      "guest_background": "Ariel Investments联席CEO，管理资产达157亿美元。她曾任星巴克、雅诗兰黛和梦工厂动画等知名企业的董事会主席，并担任摩根大通董事，被《时代》杂志评为年度全球最具影响力人物之一。",
-      "summary_points": [
-        "梅洛迪·霍布森从Ariel Investments的实习生做起，最终成长为管理超百亿美元资产的联席CEO，其职业跃升经历极具启发意义。",
-        "节目中深入探讨了塑造其领导者思维的重要导师，以及她数十年职业生涯中始终践行的核心职场智慧与复盘总结。",
-        "作为杰出的女性商业领袖，她不仅在金融投资领域成就斐然，还长期致力于推动金融素养普及并参与多项顶级企业治理。"
-      ],
-      "tags": [
-        "投资理财",
-        "女性领导力",
-        "职业发展"
-      ],
-      "link": "https://insideblackstone.podbean.com/e/mellody-hobson-on-growing-up-at-ariel-investments-and-the-business-of-womens-sports/"
-    },
-    {
-      "id": "latent-space-1796156292",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-01",
-      "title_en": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "title_zh": "双子座4代如何助力谷歌DeepMind重返前沿",
-      "guest_name": "Melvin Johnson & Omar Sanseviero",
-      "guest_background": "来自Google DeepMind的核心研发与工程团队成员，致力于推动大模型在实际工程领域的应用与能力突破。",
-      "summary_points": [
-        "深入探讨了Gemini 4如何学习并执行真实的工程任务，展示了从后训练到模型能力、行为及可用性的全面演进。",
-        "分析了为什么一个看似正确的代码补丁仍然可能通不过合并测试，以及AI Agent处理多天期复杂工程任务时的挑战。",
-        "介绍了谷歌内部超过10万名Antigravity用户如何通过使用反馈塑造模型的后训练过程。",
-        "探讨了TPU软硬件协同设计以及Gemma系列模型在每层嵌入技术上的创新与应用实践。"
-      ],
-      "tags": [
-        "Google DeepMind",
-        "Gemini 4",
-        "大模型工程化"
-      ],
-      "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/"
     }
   ]
 }
