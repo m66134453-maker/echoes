@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-17 11:12",
+  "updated_at": "2026-12-17 18:55",
   "items": [
+    {
+      "id": "odd-lots-1797498000",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "title_zh": "大买家视角下的AI算力市场：从GPU租赁现状到芯片价格走势",
+      "guest_name": "Erik Bernhardsson",
+      "guest_background": "Modal的联合创始人兼CEO，致力于构建面向AI计算的云基础设施公司。",
+      "summary_points": [
+        "Modal作为AI计算云服务商，需要直接对接各类新兴云服务商以锁定GPU算力资源再转售给客户。",
+        "公司的客户群体广泛，涵盖生物科技、气象服务等多个领域，展示了多元化的AI计算需求。",
+        "AI计算与GPU租赁市场的运作逻辑类似于货运经纪业务，且芯片价格波动和开源模型需求备受关注。"
+      ],
+      "tags": [
+        "AI算力",
+        "GPU租赁",
+        "云基础设施"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute"
+    },
+    {
+      "id": "goldman-exchanges-1797483600",
+      "source_id": "goldman-exchanges",
+      "source_name": "Goldman Sachs Exchanges",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "Graham Capital on Macro Investing, AI, and Market Volatility",
+      "title_zh": "高盛洞察：格雷厄姆资本创始人Ken Tropin谈宏观投资、人工智能与市场波动",
+      "guest_name": "Ken Tropin",
+      "guest_background": "格雷厄姆资本管理公司（Graham Capital Management）的创始人兼董事长。",
+      "summary_points": [
+        "随着央行政策转向及债券与股票联动性增强，宏观投资面临全新机遇，但通胀高企使债券的投资组合分散风险作用下降，短期内现金更具吸引力。",
+        "更高的借贷成本对正在构建人工智能的企业构成了明显的财务压力和潜在隐患。",
+        "美国高额财政赤字对债券市场构成了潜在风险，对冲基金的风险管理在此背景下显得尤为关键。"
+      ],
+      "tags": [
+        "宏观投资",
+        "人工智能",
+        "市场波动"
+      ],
+      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD2338969950.mp3"
+    },
+    {
+      "id": "richer-wiser-happier-1797469200",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "TIP869: Bending Spoons: The Next Great Software Compounder? w/ Daniel Mahncke & Shawn O'Malley",
+      "title_zh": "深度剖析 Bending Spoons：下一个伟大的软件复利巨头？",
+      "guest_name": "Daniel Mahncke 与 Shawn O’Malley",
+      "guest_background": "播客 The Intrinsic Value 的研究者与投资分析师，专注于全球优秀软件企业和复利商业模式的研究。",
+      "summary_points": [
+        "Bending Spoons 是一家通过收购被遗忘的软件巨头（如 Evernote、Vimeo 等）并进行深度重组而迅速崛起的欧洲软件企业。",
+        "其商业模式与传统连续收购者不同，它会替换原团队、将产品迁移至统一平台，并依靠极少数精英员工大幅提升运营利润率。",
+        "核心投资逻辑在于评估其能否在保持高回报率的同时，持续消化并吸收每年数数十亿美元的收购交易规模。",
+        "节目最后从交易数学和现金流底层逻辑出发，对 Bending Spoons 的真实估值及其是否具备抗 AI 冲击能力进行了全面探讨。"
+      ],
+      "tags": [
+        "软件投资",
+        "企业估值",
+        "商业模式"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4809532951.mp3"
+    },
     {
       "id": "latent-space-1797474176",
       "source_id": "latent-space",
@@ -2751,77 +2821,6 @@
         "递归自我改进"
       ],
       "link": "https://www.dwarkesh.com/p/no-internal-external-gap"
-    },
-    {
-      "id": "pragmatic-engineer-1796230596",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-02",
-      "title_en": "How Ramp builds with AI",
-      "title_zh": "Ramp 如何利用 AI 进行原生转型与工程架构创新",
-      "guest_name": "Rahul Sengottuvelu & Veeral Patel",
-      "guest_background": "Rahul Sengottuvelu 为 Ramp 的 CTO，Veeral Patel 为创始工程师兼应用 AI 负责人。",
-      "summary_points": [
-        "Ramp 从零构建了自主 AI 基础设施，推出了包括智能模型路由 Ramo Router、编码助手 Inspect 和托管代理平台 Laminar 在内的核心系统。",
-        "技术团队通过利用夜间和周末的弹性 GPU 算力层以及模型混用策略，大幅降低了 AI 运行成本并提升了推理效率。",
-        "Ramp 实现了高度的自动化开发工作流，新入职工程师无需配置本地环境，直接通过云端 AI 编程环境进行开发和代码审查。"
-      ],
-      "tags": [
-        "人工智能",
-        "工程架构",
-        "金融科技"
-      ],
-      "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai"
-    },
-    {
-      "id": "a16z-show-1796238145",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-02",
-      "title_en": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
-      "title_zh": "人工智能会攻破密码学吗？解读最新研究成果的实际意义",
-      "guest_name": "Robert Hackett, Anne Neuberger, Justin Thaler, Ian Miers",
-      "guest_background": "由 a16z Frontier 主持人 Robert Hackett 携手网络安全与密码学领域的专家 Anne Neuberger、Justin Thaler 和 Ian Miers 共同探讨。",
-      "summary_points": [
-        "尽管近期引发广泛担忧，但最新研究结果表明人工智能并未真正攻破保护银行账户和软件更新的密码学体系。",
-        "Anthropic 近期的格密码学研究成果距离形成实质性攻击仍有很大差距，无需过度恐慌。",
-        "组织和机构当前的核心任务应转向“密码敏捷性”，即清楚自身依赖哪些加密技术并具备快速替换的能力。",
-        "未来应对的核心在于做好准备，迎接人工智能能够以极快速度发现并利用漏洞的世界。"
-      ],
-      "tags": [
-        "人工智能",
-        "密码学",
-        "网络安全"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq"
-    },
-    {
-      "id": "knowledge-project-1796212800",
-      "source_id": "knowledge-project",
-      "source_name": "The Knowledge Project",
-      "category": "voices",
-      "type": "podcast",
-      "published_at": "2026-12-02",
-      "title_en": "1060: You Can Build Literally Anything (Alchemy)",
-      "title_zh": "用代码构建一切：深入探讨基础设施即代码项目 Alchemy",
-      "guest_name": "Sam Goodwin",
-      "guest_background": "Alchemy 项目的创建者，专注于基础设施即代码（IaC）与 Effect 框架的深度整合与创新。",
-      "summary_points": [
-        "深入解析 Alchemy 作为垂直整合基础设施即代码工具的独特优势，以及它与 Terraform 和 SST 等传统工具的区别。",
-        "探讨了 Durable Objects 如何改变世界，以及云flare在构建TCP Workers、Tunnels和Proxies等全套云能力方面的优势。",
-        "分析了AI智能体时代的开发堆栈，包括如何通过沙盒机制保护凭证不被AI代理获取，以及管理开源PR面临的挑战。",
-        "展望了未来将整家公司的业务和架构完全用代码表达的宏大愿景，以及AI如何重塑开发者的工作流。"
-      ],
-      "tags": [
-        "基础设施即代码",
-        "软件工程",
-        "人工智能"
-      ],
-      "link": "https://syntax.fm/1060"
     }
   ]
 }
