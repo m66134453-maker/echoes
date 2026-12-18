@@ -1,6 +1,122 @@
 {
-  "updated_at": "2026-12-18 10:09",
+  "updated_at": "2026-12-18 18:29",
   "items": [
+    {
+      "id": "odd-lots-1797584400",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-18",
+      "title_en": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+      "title_zh": "高盛专家展望2027：经济、股市走向与通胀趋势分析",
+      "guest_name": "Jan Hatzius 与 Ben Snider",
+      "guest_background": "Jan Hatzius 担任高盛首席经济学家兼研究部主管，Ben Snider 担任高盛首席美国股票策略师。",
+      "summary_points": [
+        "回顾了2025至2026年市场在衰退担忧中保持韧性但波动加剧的特点，并前瞻2027年的宏观经济与股市走向。",
+        "探讨了AI交易在2026年的起伏表现，以及《GTA VI》等现象级产品对整体经济生产力提升的潜在影响。",
+        "高盛专家预测，随着市场周期的演变，2027年的通胀水平将会出现显著下降，为政策和市场带来新变化。"
+      ],
+      "tags": [
+        "高盛预测",
+        "宏观经济",
+        "美股策略"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027"
+    },
+    {
+      "id": "pragmatic-engineer-1797531786",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "title_zh": "The Pulse：Outlook电邮服务为何宕机长达24小时？",
+      "guest_name": "The Pragmatic Engineer",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "探讨了微软Outlook电子邮件服务遭遇长达24小时重大故障的深层原因与技术背景。",
+        "介绍了The Pragmatic Summit峰会的最新筹备进展及即将出席演讲的行业核心技术专家。",
+        "通过对大型科技基础设施故障的剖析，为软件工程与系统可靠性管理提供行业洞察。"
+      ],
+      "tags": [
+        "系统宕机",
+        "软件工程",
+        "技术基础设施"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go"
+    },
+    {
+      "id": "20vc-1797491220",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? | Meta Blocks Instinct: Who Wins the Agent Wars | Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? | Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?",
+      "title_zh": "OpenAI 2027年终局：IPO还是被微软收购？Agent战争与科技投资委员会深度解析",
+      "guest_name": "20VC 投资委员会",
+      "guest_background": "知名科技投资播客 20VC 的主持团队与常驻投资人，专注于硅谷创投、AI 发展与宏观科技趋势研究。",
+      "summary_points": [
+        "AI Agent 的兴起可能对传统 SaaS 行业造成毁灭性打击，未来投资将彻底转向不再依赖人类用户的纯软件形态。",
+        "OpenAI 泄露的财务数据显示其业务目标未达预期，市场对其 2027 年究竟是通过 IPO 独立上市还是被微软收购展开激烈讨论。",
+        "随着网络安全成本飙升，市场担忧其可能吞噬掉人工智能带来的全部生产力红利，但相关网络安全股票近期依然大幅飙升。",
+        "投资委员会对当前高估值的 AI 基础设施与垂直初创公司（如 ClickHouse、Rogo 和 Exa）进行了严格的估值与投资价值评估。"
+      ],
+      "tags": [
+        "人工智能",
+        "风险投资",
+        "OpenAI"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber"
+    },
+    {
+      "id": "bloomberg-surveillance-1797528459",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "Bloomberg Surveillance TV: December 17th, 2026",
+      "title_zh": "彭博监测：2026年12月17日市场展望与地缘政治分析",
+      "guest_name": "Russ Koesterich 等",
+      "guest_background": "汇聚贝莱德董事总经理兼投资组合经理Russ Koesterich、Baird科技策略师Ted Mortonson及前美国驻华大使Nicholas Burns。",
+      "summary_points": [
+        "汇聚来自贝莱德的投资专家，深度解析当前宏观经济形势下的资产配置策略与投资组合管理方向。",
+        "邀请Baird科技策略师前瞻性探讨科技板块的发展趋势、投资机会以及潜在的市场风险挑战。",
+        "特邀前美国驻华大使Nicholas Burns剖析复杂的国际地缘政治格局及其对全球经济的影响。"
+      ],
+      "tags": [
+        "宏观经济",
+        "科技投资",
+        "地缘政治"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-17th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1797515206",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "Market Outlook Ahead of Lutnick Testimony",
+      "title_zh": "彭博监测：卢特尼克证词前的市场展望与多头策略",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "彭博监测（Bloomberg Surveillance）资深主持人，长期追踪全球宏观经济、金融市场及投资趋势。",
+      "summary_points": [
+        "摩根士丹利投资管理公司CIO吉姆·卡隆探讨了市场从英伟达热潮中去风险化的现状以及重新获得动能的潜在路径。",
+        "景顺全球市场策略师布赖恩·莱维特分享了其对2027年全球宏观市场的最新展望与资产配置策略。",
+        "摩根大通资产管理另类固定收益市场策略负责人奥克萨娜·阿罗诺夫分析了债券市场的预警信号及其对股市回调的潜在指示意义。"
+      ],
+      "tags": [
+        "市场展望",
+        "宏观经济",
+        "投资策略"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/market-outlook-ahead-of-lutnick-testimony"
+    },
     {
       "id": "latent-space-1797516472",
       "source_id": "latent-space",
@@ -2700,125 +2816,6 @@
         "地缘政治"
       ],
       "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-3rd-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1796307265",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "Markets and the AI Trade",
-      "title_zh": "彭博监控：市场动态与人工智能交易",
-      "guest_name": "Tom Keene 与 Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance 节目主持人，长期追踪全球宏观经济、金融市场与投资趋势。",
-      "summary_points": [
-        "Partners Group首席投资策略师Anastasia Amoroso探讨在AI与科技股不确定性背景下的市场催化剂。",
-        "Madison & Wall首席合伙人Brian Weiser分析如何为科技与媒体客户应对市场波动及创作者经济融资报告。",
-        "Fort Washington投资顾问公司副总裁Laura Mayfield分享聚焦消费者的投资策略以及科技波动的影响。",
-        "Deep Dive Analytics创始人Tom Gober指出英伟达的会计问题以及保险行业的杠杆风险。"
-      ],
-      "tags": [
-        "人工智能投资",
-        "宏观经济",
-        "市场波动"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-and-the-ai-trade"
-    },
-    {
-      "id": "20vc-1796281620",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "20VC: Leopold's $1 Trillion AI Revenue Prediction | OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20 Billion New Fund | Why YC is the Rolex of Startups",
-      "title_zh": "20VC深度探讨：人工智能万亿营收预测、OpenAI融资瓶颈与风投行业的结构性变革",
-      "guest_name": "20VC 主持人",
-      "guest_background": "单人主讲 / 机构研究团队，专注于全球科技、风险投资与人工智能前沿趋势的深度剖析。",
-      "summary_points": [
-        "深入剖析Leopold提出的AI将实现1万亿美元营收的预测，探讨这一宏伟目标的现实可行性与潜在泡沫。",
-        "分析OpenAI高达200亿美元的最新融资遭遇的困境，以及Anthropic在竞争中带来的压力。",
-        "探讨巨型风投基金的崛起，特别是a16z计划募集200亿美元对传统风投所有权规则的冲击。",
-        "指出SaaS企业的AI重塑窗口期正在关闭，Zapier等传统软件正在向AI Agent转型。"
-      ],
-      "tags": [
-        "人工智能",
-        "风险投资",
-        "OpenAI"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups"
-    },
-    {
-      "id": "odd-lots-1796288400",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "Ezra Klein on Bottlenecks and the AI Boom",
-      "title_zh": "Ezra Klein谈人工智能瓶颈与泡沫：技术繁荣为何难改物理世界的生产力",
-      "guest_name": "Ezra Klein",
-      "guest_background": "《纽约时报》专栏作家，《The Ezra Klein Show》播客主持人，长期关注并思考人工智能对全球社会与经济的深远影响。",
-      "summary_points": [
-        "人工智能技术可能会取得极大的进展，甚至能够解决世界上最著名的数学难题，但在实际生产力上可能依然难以看到显著改变。",
-        "技术进步最终取决于对物理世界的改造，而实体世界的改变在现实中非常困难，这也是当前AI繁荣下的一大瓶颈。",
-        "探讨了人工智能的安全隐患，并形容Anthropic的发展历程如同希腊悲剧般充满宿命感与张力。",
-        "结合德国社会学的视角，探讨了人类对低效率的天然需求，反思了过度追求极限效率带来的冲击。"
-      ],
-      "tags": [
-        "人工智能",
-        "生产力瓶颈",
-        "科技投资"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom"
-    },
-    {
-      "id": "rational-reminder-1796288400",
-      "source_id": "rational-reminder",
-      "source_name": "Rational Reminder",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "Inside the Broken System of Academia (Jonathan Berk and Matt Ringgenberg) | #438",
-      "title_zh": "深入剖析失效的学术出版体系：乔纳森·伯克与马特·林根贝格探讨研究评估的未来",
-      "guest_name": "Jonathan Berk & Matt Ringgenberg",
-      "guest_background": "Jonathan Berk系斯坦福大学商学院金融学教授，Matt Ringgenberg系犹他大学金融学教授，两人共同创立了旨在重构学术研究评估的平台Informed Discourse。",
-      "summary_points": [
-        "传统的学术期刊和同行评审体系由少数匿名裁判把关，容易压制创新想法并沦为晋升和终身教职的守门人。",
-        "“不发表就灭亡”的激励机制扭曲了知识追求，导致学术研究日益复杂且容易出现学术不端行为。",
-        "Informed Discourse平台通过公开、署名的同行批判和持续讨论，替代了二元的发表或拒绝机制，提高了透明度。",
-        "面对人工智能可能带来的海量研究冲击，扩大专家意见池并引入营利性结构或能更好地重塑学术出版的激励机制。"
-      ],
-      "tags": [
-        "学术出版",
-        "同行评审",
-        "科研评价"
-      ],
-      "link": "https://rationalreminder.libsyn.com/inside-the-broken-system-of-academia-jonathan-berk-and-matt-ringgenberg-438"
-    },
-    {
-      "id": "latent-space-1796264124",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "title_zh": "大模型为何会先掌握科学方法而非生物学本身？",
-      "guest_name": "Sri Kosuri",
-      "guest_background": "Octant 联合创始人兼首席执行官，致力于利用合成生物学和计算方法加速药物发现。",
-      "summary_points": [
-        "AI可能在完全理解细胞内部机制之前，就已经擅长选择和设计下一个实验，这为药物发现软件的构建带来了全新的方向。",
-        "相比于复杂的生物学底层原理，大模型可能更容易先学会像科学方法一样进行实验决策与规划。",
-        "Octant通过构建实验室仪器的内部应用商店以及推进OpenADMET盲测项目，持续探索提高药物研发效率与模型评估的方法。"
-      ],
-      "tags": [
-        "大模型",
-        "药物发现",
-        "合成生物学"
-      ],
-      "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
     }
   ]
 }
