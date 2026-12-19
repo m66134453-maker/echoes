@@ -1,6 +1,146 @@
 {
-  "updated_at": "2026-12-18 18:29",
+  "updated_at": "2026-12-19 09:59",
   "items": [
+    {
+      "id": "all-in-1797641100",
+      "source_id": "all-in",
+      "source_name": "All-In Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-19",
+      "title_en": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "title_zh": "卢特尼克听证会争议、英伟达与中美关系，以及巴菲特遗嘱泄露事件解析",
+      "guest_name": "All-In Podcast 主持人团队",
+      "guest_background": "由科技与投资界知名投资人组成的固定播客主讲团队，包括 Chamath Palihapitiya、Jason Calacanis、David Sacks 和 David Friedberg。",
+      "summary_points": [
+        "深入探讨卢特尼克参议院听证会，重点分析其中的“有罪推定”问题及其对政商关系的影响。",
+        "分析美中关系走向、英伟达股价反弹以及AI技术在软硬件领域的逃逸速度与市场反应。",
+        "关注纽约市 DSP 司机事件中 Mamdani 击败亚马逊的重大胜利及其背后的劳工争议。",
+        "对沃伦·巴菲特价值1600亿美元的泄露遗嘱内容进行深度解读与反应。"
+      ],
+      "tags": [
+        "宏观经济",
+        "人工智能",
+        "科技投资"
+      ],
+      "link": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will"
+    },
+    {
+      "id": "latent-space-1797606000",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-18",
+      "title_en": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "title_zh": "Atlassian CEO 谈软件开发的未来：黑暗工厂是无稽之谈与AI软件工厂的崛起",
+      "guest_name": "Mike Cannon-Brookes",
+      "guest_background": "Atlassian 联合创始人兼 CEO，公司年营收达 70 亿美元规模的软件协作巨头掌舵人。",
+      "summary_points": [
+        "Atlassian 核心痛点始终是如何为团队协作提供精准上下文，当前正通过 AI 代理、Teamwork Graph 与 Rovo 增强跨应用搜索与任务关联能力。",
+        "AI 合并代码比例在 10 月达到 70%，但如何让顶尖 AI 工程师走出“巫师塔”融入团队、减少 AI 垃圾代码的泛滥是当下关键挑战。",
+        "探讨了将软件从单一 PR 转变为可编程资产的趋势，以及 Story Factory 和浏览器公司 Arc、Dia 等内部创新产品的实践。"
+      ],
+      "tags": [
+        "Atlassian",
+        "AI软件工程",
+        "开发者工具"
+      ],
+      "link": "https://latent.space/p/atlassian/"
+    },
+    {
+      "id": "a16z-show-1797591600",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-18",
+      "title_en": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
+      "title_zh": "人工智能建设背后的巨额资本：Blue Owl联合首席执行官Marc Lipschultz谈私有市场与数字基础设施融资",
+      "guest_name": "Marc Lipschultz",
+      "guest_background": "Blue Owl Capital的联合首席执行官，在私募信贷、GP股权投资和真实资产领域拥有丰富经验。",
+      "summary_points": [
+        "人工智能表面上是一场软件革命，但其底层融资正在演变成一个规模达数万亿美元的基础设施问题。",
+        "私有市场已从金融的小众角落演变为长期资本的主要来源，追求预测性、隐私性和伙伴关系的发展哲学。",
+        "数据中心和数字基础设施具有极高的资本需求，需要公共和私有市场共同参与才能完成这一建设浪潮。",
+        "硅谷的科技创新与另类资产管理世界正在加速融合，资本与技术的结合成为推动产业发展的关键。"
+      ],
+      "tags": [
+        "人工智能",
+        "私募信贷",
+        "数字基础设施"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO"
+    },
+    {
+      "id": "nbim-in-good-company-1797566400",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-18",
+      "title_en": "Friday Wrap-Up: Takeaways from 2026",
+      "title_zh": "2026年度复盘：欧洲AI独立性、市场趋势与全球CEO晚宴的深刻洞察",
+      "guest_name": "Nicolai Tangen 与 Marthe Skaar",
+      "guest_background": "Nicolai Tangen 为挪威央行投资管理公司（NBIM）CEO，Marthe Skaar 为该公司传讯与外部关系主管。",
+      "summary_points": [
+        "回顾了与欧洲AI公司Mistral CEO Arthur Mensch的对话，强调了欧洲拥有自主AI服务提供商的重要战略意义。",
+        "全面盘点2026年全球市场动态，重点探讨了人工智能、利率政策、公司治理、地缘政治以及IPO市场的全年表现。",
+        "分享了Nicolai Tangen通过与全球各地企业CEO共进晚餐所获得的宝贵商业洞察与个人年度回忆。"
+      ],
+      "tags": [
+        "人工智能",
+        "宏观经济",
+        "年度复盘"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/friday-wrap-up-takeaways-from-2026"
+    },
+    {
+      "id": "wealthtrack-1797621823",
+      "source_id": "wealthtrack",
+      "source_name": "WEALTHTRACK",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-18",
+      "title_en": "The American Financial Revolution That Created the World’s Richest Nation",
+      "title_zh": "塑造全球最富国家的美国金融革命",
+      "guest_name": "WEALTHTRACK",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "首任美国财政部长亚历山大·汉密尔顿发起了一场深刻的金融革命。",
+        "汉密尔顿奠定了美国金融体系的基础，使其具备崛起为超级大国的潜力。",
+        "这一历史性的金融蓝图直接促成了美国成为历史上最富有和最强大的国家。"
+      ],
+      "tags": [
+        "美国历史",
+        "金融革命",
+        "经济发展"
+      ],
+      "link": "https://wealthtrack.com/americas-financial-revolution/?utm_source=rss&utm_medium=rss&utm_campaign=americas-financial-revolution"
+    },
+    {
+      "id": "bloomberg-surveillance-1797613200",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-18",
+      "title_en": "Bloomberg Surveillance TV: December 18th, 2026",
+      "title_zh": "彭博监控：2026年全球投资策略与美洲金融板块展望",
+      "guest_name": "Stephen Parker, Erika Najarian, David McCormick",
+      "guest_background": "Stephen Parker为全球投资策略董事总经理兼联席主管，Erika Najarian为美洲金融板块研究主管，David McCormick为宾夕法尼亚州共和党参议员。",
+      "summary_points": [
+        "深入探讨2026年全球宏观经济环境下的资产配置与投资策略布局。",
+        "分析美洲金融板块的最新监管动向、市场表现及行业研究前沿趋势。",
+        "特邀美国参议员David McCormick解读当前经济政策及财政立法走向。"
+      ],
+      "tags": [
+        "全球投资",
+        "金融研究",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-18th-2026"
+    },
     {
       "id": "odd-lots-1797584400",
       "source_id": "odd-lots",
@@ -23,6 +163,29 @@
         "美股策略"
       ],
       "link": "https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027"
+    },
+    {
+      "id": "a16z-show-1797525907",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-17",
+      "title_en": "Why Venture Is Still Undersized | StepStone’s Brian Borton",
+      "title_zh": "为什么说风险投资依然规模偏小：对话StepStone的Brian Borton",
+      "guest_name": "Brian Borton",
+      "guest_background": "StepStone Group合伙人，专注于风险投资与成长型股权投资领域。",
+      "summary_points": [
+        "虽然风投基金整体规模在扩大，但投资机会的扩张速度更快，简单以规模否定大基金忽略了资产类别的根本变化。",
+        "企业选择长期保持私有化状态，大幅扩展了可投资市场，而AI、国防、医疗等资本密集型行业正创造高回报业务。",
+        "优秀的投资者应聚焦产品周期而非试图择时资本周期，风投资产未来可能越来越多地充当应对不确定性的对冲工具。"
+      ],
+      "tags": [
+        "风险投资",
+        "资产配置",
+        "科技创新"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ"
     },
     {
       "id": "pragmatic-engineer-1797531786",
@@ -2653,169 +2816,6 @@
         "美股投资"
       ],
       "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD8795851790.mp3"
-    },
-    {
-      "id": "capital-group-1796302800",
-      "source_id": "capital-group",
-      "source_name": "Capital Group · 资本集团",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "Investing in the infrastructure behind AI",
-      "title_zh": "投资人工智能背后的实体基础设施",
-      "guest_name": "Dawid Justus",
-      "guest_background": "资本集团（Capital Group）的基金经理，专注于研究技术与物理世界的交汇点及长期投资机会。",
-      "summary_points": [
-        "人工智能正在深刻变革全球经济，但最具吸引力的投资机会可能并不在技术本身，而在其背后的基础设施。",
-        "投资者需要关注技术与现实物理世界的结合点，寻找具备强大管理能力和深厚基本面研究支撑的标的。",
-        "在面对多变的宏观市场环境与地缘政治风险时，保持开放的心态是识别长期投资机遇的关键所在。"
-      ],
-      "tags": [
-        "人工智能",
-        "基础设施投资",
-        "全球经济"
-      ],
-      "link": "https://www.capitalgroup.com/global-disclosures.html"
-    },
-    {
-      "id": "invest-like-the-best-1796302800",
-      "source_id": "invest-like-the-best",
-      "source_name": "Invest Like the Best",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
-      "title_zh": "戴尔创始人迈克尔·戴尔：穿越科技周期的变革之道与AI时代的全新机遇",
-      "guest_name": "Michael Dell",
-      "guest_background": "戴尔科技（Dell Technologies）创始人兼首席执行官，在长达42年的科技浪潮中成功带领公司穿越多个周期。",
-      "summary_points": [
-        "迈克尔·戴尔指出AI浪潮带来了前所未有的机遇，戴尔正积极推动内部流程全面AI化，利用编程智能代理将过去需要百人一年的软件项目缩短至数周完成。",
-        "面对更快的竞争对手，戴尔选择率先自我颠覆，通过持续的技术迭代和规模化优势在AI基础设施建设和SpaceX等关键伙伴合作中占据核心地位。",
-        "回顾了将戴尔私有化的艰难财务决策，以及从其少年时期利用婚姻记录推销报纸开始，到如今通过62.5亿美元慈善基金支持美国儿童的商业创造力。",
-        "经历42年科技变迁后，迈克尔认为当下是科技史上最令人兴奋的时代，企业必须保持持续进化的危机感，迎接没有终点的变革长跑。"
-      ],
-      "tags": [
-        "人工智能",
-        "企业转型",
-        "科技投资"
-      ],
-      "link": "https://colossus.com/episode/built-to-keep-changing/"
-    },
-    {
-      "id": "pragmatic-engineer-1796318457",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-      "title_zh": "科技行业脉搏：开发者时薪250美元训练AI、IDE走向终结及谷歌账号误封事件",
-      "guest_name": "The Pragmatic Engineer 研究团队",
-      "guest_background": "专注于大厂与初创企业趋势的专业科技与工程研究团队。",
-      "summary_points": [
-        "拥有知名开源贡献的开发者正被Mercor等平台以每小时150至250美元的高薪招募，用于审核AI代码输出。",
-        "微软CEO预言IDE正在淡出主流，JetBrains已着手裁员并探索下一代开发工具的形态。",
-        "一名工程师因测试AI新模型导致整个谷歌账号被封，引发行业对使用重要账号接入新AI产品的担忧。",
-        "行业动态显示，Perplexity遭遇AI攻击，Revolut弃用Anthropic模型转投GLM-5.3。"
-      ],
-      "tags": [
-        "人工智能",
-        "软件工程",
-        "科技趋势"
-      ],
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150"
-    },
-    {
-      "id": "a16z-show-1796310000",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
-      "title_zh": "为什么了解内容是否由人工智能生成依然重要",
-      "guest_name": "Max Spero",
-      "guest_background": "Pangram 的联合创始人兼首席执行官，致力于研究人工智能检测技术及多模态内容识别。",
-      "summary_points": [
-        "随着AI生成内容的泛滥，核心问题已从“AI好坏”转变为“我们是否知道眼前看到的内容是什么”。",
-        "AI检测信号已从明显的特定词汇演变为整篇文章中更微妙的模式，且能力更强的模型并不一定更难被检测。",
-        "Pangram正将其检测技术从纯文本扩展到图像和视频领域，以应对多模态AI时代的内容鉴别挑战。"
-      ],
-      "tags": [
-        "人工智能",
-        "AI检测",
-        "内容鉴别"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX"
-    },
-    {
-      "id": "macro-voices-1796321414",
-      "source_id": "macro-voices",
-      "source_name": "Macro Voices",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
-      "title_zh": "特朗普-詹森期权何时到期？探讨AI狂热与政府支持的极限",
-      "guest_name": "Charlie McElligott",
-      "guest_background": "知名宏观策略师与金融市场专家，长期追踪并分析全球资产配置与市场流动性动态。",
-      "summary_points": [
-        "深入探讨了当前人工智能（AI）板块的狂热是否能够持续，分析了市场估值与实际基本面之间的潜在差距。",
-        "指出政府层面的政策支持和干预可能无法根本解决问题，或许只是暂时延缓了资金链和增长压力爆发的时间。",
-        "结合宏观流动性与期权市场动态，评估了未来市场走势的潜在风险与关键转折点。"
-      ],
-      "tags": [
-        "宏观经济",
-        "人工智能",
-        "金融市场"
-      ],
-      "link": "https://macrovoices.podbean.com/e/macrovoices-561-charlie-mcelligott-when-does-the-trump-jensen-put-expire/"
-    },
-    {
-      "id": "bloomberg-surveillance-1796332287",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "Instant Reaction: Key Takeaways From Jensen Huang's Senate Testimony",
-      "title_zh": "黄仁勋国会听证会即时反应：两党对英伟达安全实践表达不满与审视",
-      "guest_name": "Carol Massar & Tim Stenovec",
-      "guest_background": "Bloomberg Businessweek Daily 联合主持人，连线前方记者共同剖析国会听证会焦点。",
-      "summary_points": [
-        "英伟达CEO黄仁勋在参议院银行委员会的公开听证会上遭到两党严厉质询，暴露出对其安全实践和芯片出口监管的强烈不满。",
-        "议员们对英伟达芯片被违规转移至中国市场的问题表现出高度关切，并直言批评黄仁勋的相关应对态度。",
-        "此次听证会表明，作为全球AI芯片领头羊的英伟达及其领导层，未来将持续面临来自美国国会的严格监管与审查。"
-      ],
-      "tags": [
-        "英伟达",
-        "人工智能",
-        "芯片监管"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-daybreak/instant-reaction-key-takeaways-from-jensen-huangs-senate-testimony"
-    },
-    {
-      "id": "bloomberg-surveillance-1796319609",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-03",
-      "title_en": "Bloomberg Surveillance TV: December 3rd, 2026",
-      "title_zh": "彭博监控：全球投资策略、宏观经济与地缘政治深度解析",
-      "guest_name": "Angelo Kourkafas 等",
-      "guest_background": "汇聚爱德华琼斯资深全球策略师、新世纪顾问公司首席经济学家及TWG全球管理合伙人等多位行业专家。",
-      "summary_points": [
-        "爱德华琼斯资深策略师Angelo Kourkafas探讨了当前全球市场的投资策略布局与资产配置方向。",
-        "新世纪顾问公司首席经济学家Claudia Sahm就宏观经济走势与通胀、就业等核心指标发表了专业洞察。",
-        "TWG全球管理合伙人Amos Hochstein深入分析了地缘政治局势对全球能源与商业投资格局的深远影响。"
-      ],
-      "tags": [
-        "宏观经济",
-        "投资策略",
-        "地缘政治"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-3rd-2026"
     }
   ]
 }
