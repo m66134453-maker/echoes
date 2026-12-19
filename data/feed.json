@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-19 09:59",
+  "updated_at": "2026-12-19 17:58",
   "items": [
+    {
+      "id": "20vc-1797664020",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-19",
+      "title_en": "20VC: 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense and Are BS | Missing Etched and Hugging Face and How it Changed Me as an Investor with Ed Lando",
+      "title_zh": "从1000次天使投资中学到的10个教训：知名投资人Ed Lando的早期投资法则",
+      "guest_name": "Ed Lando",
+      "guest_background": "历史上最活跃的天使投资人之一，过去十年开出超过1150张支票，早期投资了Ramp、Modern Treasury、Mercury等多家知名初创企业。",
+      "summary_points": [
+        "不要忽视那些安静且坚定的极客，初看时往往很难立刻发现伟大创始人的特质，需要更深层的洞察。",
+        "时机远比创始人的完美程度重要，一个7分创始人和10分时机的组合，往往能击败10分创始人和7分时机。",
+        "优秀的人周围通常都是优秀的人，创始人的人际网络是评估其潜力的重要风向标。",
+        "早期投资中要极度关注新兴趋势，同时保持对估值的敏感度，并时刻警惕初始想法的局限性。"
+      ],
+      "tags": [
+        "天使投资",
+        "风险投资",
+        "初创企业"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando"
+    },
     {
       "id": "all-in-1797641100",
       "source_id": "all-in",
@@ -2793,29 +2817,6 @@
         "资本流动"
       ],
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/in-good-company-hindi-version"
-    },
-    {
-      "id": "goldman-exchanges-1796360400",
-      "source_id": "goldman-exchanges",
-      "source_name": "Goldman Sachs Exchanges",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-04",
-      "title_en": "The Importance of Staying Invested Through Market Cycles",
-      "title_zh": "穿越市场周期：为什么坚持投资与美国市场至关重要",
-      "guest_name": "Sharmin Mossavar-Rahmani",
-      "guest_background": "高盛财富管理投资策略组负责人兼首席投资官，在高盛拥有近34年的丰富从业经验。",
-      "summary_points": [
-        "坚定看好美国市场的领先地位并坚持长期投资美国股票，面对市场的非理性波动，投资组合的调整必须基于高度的确信而非出于恐惧或恐慌。",
-        "战略资产配置应当始终作为投资组合的基石，战术性仓位调整仅可用于捕捉市场错配机会，且应在资产配置的边缘进行。",
-        "地缘政治风险对美国经济增长和企业盈利的影响可能比投资者预期的要有限，其他宏观风险可能更具决定性作用。"
-      ],
-      "tags": [
-        "资产配置",
-        "市场周期",
-        "美股投资"
-      ],
-      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD8795851790.mp3"
     }
   ]
 }
