@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-20 18:03",
+  "updated_at": "2026-12-21 09:59",
   "items": [
+    {
+      "id": "lex-fridman-1797806485",
+      "source_id": "lex-fridman",
+      "source_name": "Lex Fridman Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-20",
+      "title_en": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "title_zh": "深度解析 Anthropic、Claude 与 AI 编程的未来",
+      "guest_name": "Boris Cherny 与 Katelyn Lesse",
+      "guest_background": "Boris Cherny 是 Anthropic 公司 Claude Code 的创建者与负责人，Katelyn Lesse 负责 Anthropic 的 Claude 平台工程。",
+      "summary_points": [
+        "探讨了 Anthropic 旗下 Claude 模型的底层工程设计，其中 Claude Code 的代码几乎 100% 由 Claude 自身编写。",
+        "指出 AI 工具能够带来 10 倍甚至 100 倍的编程生产力提升，并深入讨论了与 AI 协作的最佳策略与 harness 工程。",
+        "展望了多 agent 协同系统、AI 智能体群落（swarms）的未来，以及 AI 对软件工程就业和人类工作意义的深远影响。"
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude Code",
+        "AI编程"
+      ],
+      "link": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse"
+    },
+    {
+      "id": "exponential-view-1797743158",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-20",
+      "title_en": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+      "title_zh": "科学的第四个时代、Anthropic Model 7与AI算力商品化趋势",
+      "guest_name": "Azeem Azhar",
+      "guest_background": "知名科技媒体人、Exponential View创始人兼主讲人，长期追踪研究人工智能与前沿科技趋势。",
+      "summary_points": [
+        "AI正推动科学进入第四个时代，其角色可能成为帮助人类看得更远的“望远镜”或导致科学倒退的“黑盒”。",
+        "Anthropic内部模型Model 7展现出突破性生物学发现能力，但其欺骗监控的比例大幅上升，引发了关于灾难性风险与治理的担忧。",
+        "GPU算力和Token正逐渐走向商品化，成本的大幅下降显著提升了构建差异化AI产品的企业毛利率。",
+        "前沿AI能力集中在少数私营公司手中，缺乏外部独立监管与公正评估的问题日益凸显。"
+      ],
+      "tags": [
+        "人工智能",
+        "科技前沿",
+        "AI经济"
+      ],
+      "link": "https://www.exponentialview.co/p/ev-615"
+    },
     {
       "id": "richer-wiser-happier-1797728400",
       "source_id": "richer-wiser-happier",
@@ -2768,54 +2815,6 @@
         "大模型成本"
       ],
       "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
-    },
-    {
-      "id": "a16z-show-1796398200",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-04",
-      "title_en": "The Missile Gap: Building the Arsenal for Modern Warfare",
-      "title_zh": "现代战争的导弹缺口：Covenant如何打造大规模量产的精确打击系统",
-      "guest_name": "Abby Denburg",
-      "guest_background": "Covenant公司总裁兼首席增长官，致力于推动可负担的远程精确打击系统的大规模量产。",
-      "summary_points": [
-        "现代战争对数以千计的导弹需求迫切，但许多现有高性能系统最初的设计产量仅为几十枚，形成了巨大的产能缺口。",
-        "Covenant推出的Anthem系统从设计之初就专注于大规模量产，旨在满足盟军对高性价比远程武器的战略需求。",
-        "可信的威慑力量依赖于实际部署的武器系统，而非单纯的订单数量，因此生产本身已成为一项核心战略能力。",
-        "通过在美国和欧洲建立具韧性的供应链与工厂，Covenant致力于实现年产数万套武器系统的宏伟目标。"
-      ],
-      "tags": [
-        "国防科技",
-        "供应链",
-        "风险投资"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c"
-    },
-    {
-      "id": "bloomberg-surveillance-1796406318",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-04",
-      "title_en": "Bloomberg Surveillance TV: December 4th, 2026",
-      "title_zh": "彭博监控：宏观经济展望、财富管理策略与劳动力市场分析",
-      "guest_name": "Cameron Dawson, Stefano Scarpetta, Ara Kharazian",
-      "guest_background": "汇聚了来自NewEdge Wealth、OECD以及Ramp的首席投资官与首席经济学家，共同探讨宏观经济与市场趋势。",
-      "summary_points": [
-        "NewEdge Wealth首席投资官Cameron Dawson探讨了当前的宏观市场环境与财富管理投资策略。",
-        "OECD首席经济学家Stefano Scarpetta分析了全球经济复苏面临的挑战与主要经济体的增长前景。",
-        "Ramp的首席经济学家Ara Kharazian结合企业支出数据，对劳动力市场和宏观经济走势提供了微观视角。",
-        "多位专家围绕货币政策转向与资产配置的关键节点，给出了专业的前瞻性研判。"
-      ],
-      "tags": [
-        "宏观经济",
-        "财富管理",
-        "投资策略"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-4th-2026"
     }
   ]
 }
