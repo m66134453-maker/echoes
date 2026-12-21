@@ -1,6 +1,144 @@
 {
-  "updated_at": "2026-12-21 09:59",
+  "updated_at": "2026-12-21 19:43",
   "items": [
+    {
+      "id": "a16z-show-1797850800",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "From Xbox to Roblox: The New Rules of Consumer AI",
+      "title_zh": "从Xbox到Roblox：AI时代消费级产品的全新打造法则",
+      "guest_name": "Manuel Bronstein",
+      "guest_background": "资深产品领袖，曾任职于Xbox、Zynga、YouTube、Google Assistant和Roblox等知名科技与游戏平台。",
+      "summary_points": [
+        "当创造内容的成本大幅下降时，过去平台技术转型的经验可以为AI时代的消费级产品构建提供重要借鉴。",
+        "游戏与社区正在加速融合，AI技术的爆发有望将内容创作本身直接转化为一种全新的娱乐形式。",
+        "在团队几乎可以构建任何东西的AI时代，产品审美品味与关键判断力变得比以往更加重要。"
+      ],
+      "tags": [
+        "消费级AI",
+        "产品经理",
+        "AI代理"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze"
+    },
+    {
+      "id": "capital-allocators-1797843600",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "Year In Review 2026 (EP.533)",
+      "title_zh": "2026年度回顾与投资趋势总结",
+      "guest_name": "Hank 与 Ted",
+      "guest_background": "Capital Allocators 播客的主持人及资产配置领域的研究团队。",
+      "summary_points": [
+        "全面回顾了2026年度各场峰会及播客节目中的核心投资趋势与亮点。",
+        "正式启动2026年度最受欢迎播客单集的倒计时盘点活动。",
+        "在节日期间为听众送上假期祝福，并回顾了过去一年行业的关键发展。"
+      ],
+      "tags": [
+        "年度回顾",
+        "投资趋势",
+        "资产配置"
+      ],
+      "link": "https://tedseides.libsyn.com/year-in-review-2026-ep533"
+    },
+    {
+      "id": "capital-allocators-1797843000",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "Top 5 of 2026: #4: Kieran Goodwin",
+      "title_zh": "2026年度最佳播客回顾（四）：警惕私募信贷市场的重大风险",
+      "guest_name": "Kieran Goodwin",
+      "guest_background": "Saba Capital 投资专家，在节目中深入探讨了私募信贷市场及间隔基金赎回潮中的潜在危机。",
+      "summary_points": [
+        "本期节目回顾了2026年度最受关注的播客内容第四名，聚焦Saba Capital的Kieran Goodwin的深度访谈。",
+        "Kieran Goodwin在访谈中公开警告，随着间隔基金出现赎回潮，私募信贷市场正积聚着显著的潜在风险。",
+        "尽管目前其预测的市场剧烈动荡尚未完全兑现，但其对另类资产流动性和市场隐患的剖析依然极具启发意义。"
+      ],
+      "tags": [
+        "私募信贷",
+        "风险投资",
+        "基金管理"
+      ],
+      "link": "https://tedseides.libsyn.com/top-5-of-2026-4-kieran-goodwin"
+    },
+    {
+      "id": "capital-allocators-1797842400",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "Top 5 of 2026: #5: Scott Kleinman",
+      "title_zh": "2026年度最佳播客精选（五）：阿波罗全球管理的Scott Kleinman",
+      "guest_name": "Scott Kleinman",
+      "guest_background": "阿波罗全球管理公司（Apollo Global Management）的联合总裁，作为公司的第13名员工，见证并推动了公司三十年来的跨越式发展。",
+      "summary_points": [
+        "回溯了阿波罗全球管理公司从早期初创阶段到如今行业巨头的三十年发展历程。",
+        "探讨了Scott Kleinman作为公司早期核心员工对另类资产管理行业的深刻洞察与实战经验。",
+        "分析了大型私募股权机构在长期发展过程中的战略决策与规模化管理之道。"
+      ],
+      "tags": [
+        "私募股权",
+        "另类资产",
+        "投资巨头"
+      ],
+      "link": "https://tedseides.libsyn.com/top-5-of-2026-5-scott-kleinman"
+    },
+    {
+      "id": "odd-lots-1797843600",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "title_zh": "亚当·图兹谈《毁灭的代价》出版二十周年：纳粹经济学与AI时代的写作变革",
+      "guest_name": "Adam Tooze",
+      "guest_background": "知名经济史学家、哥伦比亚大学教授，著有关于纳粹德国经济史的经典著作《毁灭的代价》。",
+      "summary_points": [
+        "探讨了经典著作《毁灭的代价》在出版二十周年之际的影响力，亚当·图兹分享了该书的写作历程以及二十年来他对纳粹经济学看法的演变。",
+        "分析了搜索引擎、社交媒体和大型语言模型等不同技术如何深刻改变了他的图书写作方式与学术研究过程。",
+        "探讨了人工智能技术的迅猛发展正在如何重新定义大学教授的角色与高等教育的未来含义。"
+      ],
+      "tags": [
+        "经济史",
+        "人工智能",
+        "纳粹经济学"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction"
+    },
+    {
+      "id": "a16z-show-1797794623",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-20",
+      "title_en": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
+      "title_zh": "通往AGI之路必经企业应用：OpenAI首席经济学家解析AI如何重塑商业生产力",
+      "guest_name": "Ronnie Chatterji",
+      "guest_background": "OpenAI首席经济学家，曾任白宫经济顾问委员会成员及学者，长期研究创新、企业战略与经济政策。",
+      "summary_points": [
+        "通往AGI的核心路径在于企业级市场的深度渗透，通过分析实际数据发现不同组织在AI应用中捕获价值的能力存在显著差异。",
+        "探讨了AI在经济学上的根本定位：究竟应将其视为资本、劳动力，还是生产过程中的一种全新投入要素。",
+        "深入剖析了企业的组织变革、Token预算分配、通用与专用模型的选择，以及人机协作带来的边际收益变化。"
+      ],
+      "tags": [
+        "AGI",
+        "企业AI应用",
+        "人工智能经济学"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m"
+    },
     {
       "id": "lex-fridman-1797806485",
       "source_id": "lex-fridman",
@@ -2674,147 +2812,6 @@
         "资产配置"
       ],
       "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4686768190.mp3"
-    },
-    {
-      "id": "20vc-1796484240",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-05",
-      "title_en": "20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated | Why Foundation Model Companies Are a Race to the Bottom | How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive",
-      "title_zh": "20VC深度访谈：对话理查德·索歇尔，探讨大模型红海竞争、错失Cursor的百亿遗憾与AI世界的底层迷思",
-      "guest_name": "Richard Socher",
-      "guest_background": "Recursive Superintelligence联合创始人兼CEO，曾任Salesforce首席科学家、You.com创始人，也是Hugging Face和Perplexity的早期投资人。",
-      "summary_points": [
-        "基础模型领域正陷入利润微薄的恶性竞争，开源AI在中国的推动下取得了显著领先地位，专有数据的护城河效应可能被高估。",
-        "AI代理和智能工具的爆发将重塑商业格局，企业在AI代理上的支出未来甚至可能超过真人员工，同时引发对传统电商巨头商业模式的颠覆。",
-        "算力短缺在短期内仍将是行业发展的巨大瓶颈，且由于竞争壁垒极高，投资英伟达的潜在竞争对手存在巨大风险。",
-        "由于未能及时投资Cursor等现象级AI编程工具，错失了数十亿美元的巨大商机，成为早期投资生涯中的深刻遗憾。"
-      ],
-      "tags": [
-        "人工智能",
-        "创业投资",
-        "大模型"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive"
-    },
-    {
-      "id": "a16z-show-1796468400",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-05",
-      "title_en": "Who Decides Which AI Model Is Best? | Arena",
-      "title_zh": "谁来决定哪个AI模型最好？揭秘Arena的盲测与盲投机制",
-      "guest_name": "Anastasios Angelopoulos",
-      "guest_background": "Arena的联合创始人兼首席执行官，致力于通过真实用户的盲测来评估和衡量AI模型的前沿表现。",
-      "summary_points": [
-        "Arena通过数百万次真实用户的匿名盲测和头部对比，能够揭示传统静态基准测试无法捕捉的AI模型真实表现。",
-        "前沿AI实验室纷纷将未发布的模型放到该平台进行测试，依靠大众的真实反馈来实时勾勒AI发展的最新前沿图景。",
-        "平台坚持向用户提供免费访问权限，并通过独特的商业模式与生态闭环，持续推动AI评估方式的演进。",
-        "面对未来能够长时间运行的AI智能体（Agents），评估其能力将需要完全创新的测量方法和标准。"
-      ],
-      "tags": [
-        "人工智能",
-        "模型评估",
-        "科技创新"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c"
-    },
-    {
-      "id": "bloomberg-surveillance-1796464800",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-05",
-      "title_en": "Bloomberg Money: All-Night Trading Set to Start; Spending on Vices & Remembering Warren Buffett",
-      "title_zh": "彭博金融：全天候交易即将启动、恶习消费趋势与缅怀沃伦·巴菲特",
-      "guest_name": "Romi Savova 与 Michelle Meyer",
-      "guest_background": "PensionBee 首席执行官 Romi Savova 和万事达卡经济研究所首席经济学家 Michelle Meyer。",
-      "summary_points": [
-        "全球金融市场正迎来重大变革，全天候交易机制即将正式启动，这将对投资者的交易策略和流动性管理产生深远影响。",
-        "最新消费数据揭示了人们在各类“恶习”相关商品和服务上的支出变化，反映出当前宏观经济环境下的消费者行为偏好。",
-        "节目共同回顾与缅怀了投资巨擘沃伦·巴菲特的传奇投资生涯及其对现代金融与价值投资理念的不朽贡献。"
-      ],
-      "tags": [
-        "金融市场",
-        "消费趋势",
-        "投资巨擘"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-money/all-night-trading-set-to-start-spending-on-vices-remembering-warren-buffett"
-    },
-    {
-      "id": "all-in-1796430240",
-      "source_id": "all-in",
-      "source_name": "All-In Podcast",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-05",
-      "title_en": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
-      "title_zh": "全员播客：英伟达与黄仁勋风波、加密恐慌及沃伦·巴菲特的传奇投资遗产",
-      "guest_name": "All-In Podcast 主持人团队",
-      "guest_background": "硅谷知名投资人与企业家组成的播客主讲团队，包括 Chamath Palihapitiya、Jason Calacanis、David Sacks 和 David Friedberg。",
-      "summary_points": [
-        "探讨了投资界传奇人物沃伦·巴菲特的生平遗产与核心投资教训，回顾其对几代投资者的深远影响。",
-        "深入分析了英伟达及黄仁勋近期面临的国会听证会风波、间谍指控叙事转变及国家控制AI的趋势。",
-        "评估了市场对英伟达新战略的反应、开源AI的影响以及真实芯片政策背后的地缘政治博弈。",
-        "讨论了人工智能技术快速发展是否会彻底打破现代密码学体系，引发行业对加密安全的深度恐慌。"
-      ],
-      "tags": [
-        "人工智能",
-        "英伟达",
-        "加密安全"
-      ],
-      "link": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy"
-    },
-    {
-      "id": "latent-space-1796413736",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-04",
-      "title_en": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "title_zh": "解密Ode与Anthropic的15亿美元AI服务巨额押注",
-      "guest_name": "Eddie Siegel & Hugh Wimberly",
-      "guest_background": "Eddie Siegel为Ode联合创始人兼CTO，Hugh Wimberly为该公司资深软件工程师。",
-      "summary_points": [
-        "Ode获得来自Anthropic、Blackstone等机构的15亿美元融资，旨在构建万亿美元级别的AI服务商业帝国。",
-        "公司通过极度精简的资深工程团队替代传统外包咨询，依靠Anthropic的Claude等前沿模型直接为大企业解决高价值痛点。",
-        "传统外包服务按小时计费模式面临严峻挑战，Ode通过深度介入业务、以超预期交付和灵活方案重塑了AI落地服务形态。"
-      ],
-      "tags": [
-        "人工智能",
-        "技术投资",
-        "企业服务"
-      ],
-      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
-    },
-    {
-      "id": "latent-space-1796408682",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-04",
-      "title_en": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "title_zh": "解密Artificial Analysis v5：AI模型排行榜如何完成重构",
-      "guest_name": "Micah Hill-Smith 与 George Cameron",
-      "guest_background": "Artificial Analysis 的联合创始人，致力于打造工程师群体广泛使用的 AI 模型性能与成本评测天梯榜。",
-      "summary_points": [
-        "Artificial Analysis 发布了全新的 Intelligence Index v5，其中 60% 的权重来自私有测试集或保留答案，有效防止实验室过度拟合公开测试集。",
-        "探讨了 AI 代理在构建投资委员会演示文稿等复杂任务中的实际表现，指出模型评估不仅要看单次推理成本，还要关注轮次、上下文复用及最终成果质量。",
-        "介绍了开源 Token 路由器与网关 Tokedex，用户可以根据基准测试分数设定质量底线，自动将请求路由至成本最低的合规模型。"
-      ],
-      "tags": [
-        "AI模型评测",
-        "基准测试",
-        "大模型成本"
-      ],
-      "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
     }
   ]
 }

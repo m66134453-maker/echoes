@@ -33,9 +33,9 @@
     "id": "a16z-show",
     "name": "The a16z Show",
     "category": "tech",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 17 篇/期",
+    "indexed_count": 17,
     "site_url": "https://a16z.com/podcasts/",
     "description": "硅谷顶级风投视角，追踪 AI、基础设施与科技趋势。"
   },
@@ -84,8 +84,8 @@
     "name": "Capital Allocators",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 3 篇/期",
-    "indexed_count": 3,
+    "message": "已接入 · 已索引 6 篇/期",
+    "indexed_count": 6,
     "site_url": "https://www.capitalallocators.com/",
     "description": "Ted Seides 主持，对话全球顶级机构投资者与资产配置者。"
   },
@@ -134,8 +134,8 @@
     "name": "Odd Lots",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 7 篇/期",
-    "indexed_count": 7,
+    "message": "已接入 · 已索引 8 篇/期",
+    "indexed_count": 8,
     "site_url": "https://www.bloomberg.com/oddlots",
     "description": "Bloomberg 财经播客，探讨金融市场、供应链与宏观微观结构。"
   },
@@ -474,8 +474,8 @@
     "name": "Bloomberg Surveillance",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 27 篇/期",
-    "indexed_count": 27,
+    "message": "已接入 · 已索引 26 篇/期",
+    "indexed_count": 26,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }
