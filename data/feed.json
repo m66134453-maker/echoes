@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-22 11:51",
+  "updated_at": "2026-12-22 19:27",
   "items": [
+    {
+      "id": "20vc-1797923220",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback & Biggest Surprise of the Year",
+      "title_zh": "2026年度初创企业大奖：最佳创始人、最佳投资人及年度最大惊喜",
+      "guest_name": "20VC 团队",
+      "guest_background": "知名科技与风险投资播客 20VC 主持人及研究团队，专注于全球初创企业与创投圈动态。",
+      "summary_points": [
+        "盘点并颁发了2026年度最佳创始人与最具爆发力的黑马创始人奖项，表彰卓越的创业领导力。",
+        "回顾了年度最佳翻盘案例以及在创业生态中发挥关键作用的最佳“黄金配角”。",
+        "评选出年度最佳投资人与最具潜力的后起之秀投资人，洞察资本风向标。",
+        "揭晓了年度最佳产品、最具突破性的交易大单以及年度最大惊喜与特别道歉奖。"
+      ],
+      "tags": [
+        "风险投资",
+        "初创企业",
+        "年度盘点"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year"
+    },
+    {
+      "id": "goldman-exchanges-1797915600",
+      "source_id": "goldman-exchanges",
+      "source_name": "Goldman Sachs Exchanges",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "What Rising Rates and AI Mean for US Banks and Asset Managers in 2027",
+      "title_zh": "高盛分析：利率上升与人工智能将如何重塑2027年美国银行与资产管理行业",
+      "guest_name": "Richard Ramsden 与 Alex Blostein",
+      "guest_background": "高盛研究部的资深金融行业分析师，专注于银行与资产管理领域的市场研究。",
+      "summary_points": [
+        "适度加息利好银行净息差，但市场担忧美联储政策过紧可能抑制信贷需求并拖累经济。",
+        "私募市场资产管理公司对2027年前景保持谨慎乐观，基础设施、私募信贷和份额转让基金持续吸引资金。",
+        "银行与另类资产管理公司正通过参与人工智能芯片、数据中心及能源项目的投融资获得相关资本市场费用。",
+        "人工智能有望增强消费者比价能力，加剧金融机构之间的竞争，但AI支出的大幅回调也可能对整体信贷需求产生压力。"
+      ],
+      "tags": [
+        "银行",
+        "资产管理",
+        "人工智能"
+      ],
+      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9097459451.mp3"
+    },
+    {
+      "id": "bloomberg-surveillance-1797933867",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "Bloomberg Surveillance TV: December 21st, 2026",
+      "title_zh": "彭博监察：2026年12月21日市场与宏观经济前瞻",
+      "guest_name": "David Lebovitz, Claudia Sahm, Rumman Chowdhury",
+      "guest_background": "汇聚了摩根资产管理另类投资策略主管、新世纪顾问公司首席经济学家以及前美国AI科学特使。",
+      "summary_points": [
+        "探讨了2026年底宏观经济走向，重点分析了另类投资在当前市场环境下的配置策略与潜在机遇。",
+        "由顶尖经济学家深入剖析了最新的通胀、就业及货币政策走向，为投资者提供前瞻性的宏观指引。",
+        "前美国AI科学特使就人工智能技术的最新监管、发展趋势及其对全球经济的影响发表了专业见解。"
+      ],
+      "tags": [
+        "宏观经济",
+        "另类投资",
+        "人工智能"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-21st-2026"
+    },
     {
       "id": "latent-space-1797868800",
       "source_id": "latent-space",
@@ -2743,77 +2814,6 @@
         "科技投资"
       ],
       "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-7th-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1796654246",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "2027 Market Outlook",
-      "title_zh": "彭博监测：2027年市场展望与宏观经济策略",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance 栏目资深主持人，长期追踪全球金融、经济与投资动态。",
-      "summary_points": [
-        "Vontobel联席CEO Christel Rendu de Lint分享了最新的市场展望以及对2027年美国宏观经济的预测。",
-        "法国巴黎银行美国策略与经济主管Calvin Tse探讨了美联储12月会议的预期及长期的利率走势判断。",
-        "渣打银行全球G10外汇研究主管Steve Englander分析了当前的外汇交易机会和美联储政策动向。",
-        "Parametric高级资深投资经理Nisha Patel剖析了债券市场的投资机遇及近期的避险资金流向。"
-      ],
-      "tags": [
-        "宏观经济",
-        "市场展望",
-        "美联储政策"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/2027-market-outlook"
-    },
-    {
-      "id": "acquired-1796612988",
-      "source_id": "acquired",
-      "source_name": "Acquired",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "LEGO",
-      "title_zh": "乐高：构建百亿玩具帝国的商业系统与传奇复苏史",
-      "guest_name": "Acquired 播客团队",
-      "guest_background": "知名商业历史与投资播客 Acquired 的主讲团队，专注于深度剖析全球标志性企业的崛起历程与商业模式。",
-      "summary_points": [
-        "乐高成功的核心不在于单一玩具产品，而在于构建了一个具有无限延展性的游乐系统，使其成为艺术家的画布与顶级全球IP的体验平台。",
-        "在经历二十年前由于盲目多元化导致的几乎破产危机后，乐高通过回归核心积木颗粒并精简业务实现了戏剧性的绝地反击。",
-        "通过与星球大战、哈利波特等超级IP深度绑定以及推出面向成年人的高端产品线，乐高成功转型为全球最具标志性的文化品牌之一。"
-      ],
-      "tags": [
-        "乐高",
-        "商业史",
-        "品牌复苏"
-      ],
-      "link": "https://www.acquired.fm/episodes/lego"
-    },
-    {
-      "id": "latent-space-1796535421",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-06",
-      "title_en": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "title_zh": "NeurIPS 2026 前瞻：alphaXiv 盘点 2026 年度百篇顶级 AI 论文",
-      "guest_name": "Rehaan Ahmad, Daniel Kim, Lino Le Van",
-      "guest_background": "alphaXiv 团队核心成员，致力于优化 AI 学术论文的发现过程与代码复现体验。",
-      "summary_points": [
-        "alphaXiv 团队结合阅读数据与研究者反馈，精选出 2026 年度最具代表性的百篇 AI 论文，涵盖智能体、推理、架构与机器人等前沿领域。",
-        "递归语言模型（Recursive Language Models）等技术通过将长提示词拆分并动态分配计算资源，有效提升了模型处理长文本的能力。",
-        "在推理与架构方面，探讨了通过扩散机制加速 Token 生成的 DFlash 以及循环 Transformer 架构的最优停止策略。",
-        "开源模型与具身智能进展显著，如 DeepSeek-V4.1-Flash 的架构优化，以及利用视频辅助训练提升机器人世界模型的迁移能力。"
-      ],
-      "tags": [
-        "NeurIPS 2026",
-        "AI论文精选",
-        "alphaXiv"
-      ],
-      "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"
     }
   ]
 }
