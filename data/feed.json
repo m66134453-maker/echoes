@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-21 19:43",
+  "updated_at": "2026-12-22 11:51",
   "items": [
+    {
+      "id": "latent-space-1797868800",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "title_zh": "Y Combinator如何为AI时代自我重塑",
+      "guest_name": "Jared Friedman",
+      "guest_background": "Y Combinator合伙人，拥有丰富的早期创业投资与技术研发经验。",
+      "summary_points": [
+        "YC内部通过AI编程实现代码库大幅增长，多数合伙人重新开始编写代码，推动内部软件与Bookface的全面重塑。",
+        "YC不仅向初创企业提供GPU等算力支持，更成为自己孵化项目的早期客户，帮助其快速验证产品并实现爆发式增长。",
+        "在AI时代，创业者在单个YC批次中实现从零到两百万美元ARR变得更加容易，并且可以进行多次高效的业务转型。",
+        "硬件科技和深科技在YC初创企业中的比重正在显著上升，展示出AI与前沿科技结合的广阔前景。"
+      ],
+      "tags": [
+        "Y Combinator",
+        "人工智能",
+        "创业投资"
+      ],
+      "link": "https://latent.space/p/yc-ai/"
+    },
+    {
+      "id": "knowledge-project-1797854400",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "1065: GPT 6.3 Astra should not be trusted",
+      "title_zh": "GPT 6.3 Astra 深度测评：强大剪辑能力与代码监管需求",
+      "guest_name": "Wes, Scott, and CJ",
+      "guest_background": "Syntax 播客主讲人与技术研究团队",
+      "summary_points": [
+        "深入测试 GPT 6.3 Astra，发现其在短视频剪辑领域表现惊艳，但在编写代码时仍需人工严格监管与纠错。",
+        "密码学研究人员公开要求 Anthropic 和 OpenAI 开放模型访问权限，引发行业对AI安全与透明度的高度关注。",
+        "探讨 Nano Banana 3 的图层编辑与 SVG 输出能力，以及 MOSS-Live 1.1 等实时语音交互模型的最新进展。"
+      ],
+      "tags": [
+        "人工智能",
+        "GPT 6.3 Astra",
+        "技术测评"
+      ],
+      "link": "https://syntax.fm/1065"
+    },
+    {
+      "id": "exponential-view-1797854764",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "📈 How long would last year take today?",
+      "title_zh": "测试指数级直觉：技术迭代的速度到底有多快？",
+      "guest_name": "Exponential View",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "通过八道趣味问答题挑战听众的指数级直觉，直观展示近年来前沿科技呈指数级爆发的惊人速度。",
+        "无人机物流公司Zipline业务飞速增长，目前在全球范围内每15秒就能完成一次配送，大幅提升医疗救援效率。",
+        "北京机器人半马拉松冠军的成绩大幅刷新，展现了人形机器人在硬件与算法迭代上的飞跃式进步。",
+        "OpenRouter平台的数据表明，处理一整年的AI Token总量从过去的一年缩短至仅需短短三天半，且AI代理占比显著飙升。"
+      ],
+      "tags": [
+        "指数增长",
+        "人工智能",
+        "科技趋势"
+      ],
+      "link": "https://www.exponentialview.co/p/monday-data-exponential-quiz"
+    },
+    {
+      "id": "bloomberg-surveillance-1797862225",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-21",
+      "title_en": "US Spending and the 2027 Eco Outlook",
+      "title_zh": "美国消费支出与2027年经济展望",
+      "guest_name": "Tom Keene 与 Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目常驻主持人，长期追踪全球金融、宏观经济与投资市场动态。",
+      "summary_points": [
+        "花旗美国经济学家 Veronica Clark 探讨了2027年美国通胀走势与整体经济的宏观前景。",
+        "耶鲁预算实验室执行董事 Martha Gimbel 分析了政府支出、K型经济的分化现象及人工智能对市场的深远影响。",
+        "战略资源集团董事总经理 Burt Flickinger 评估了圣诞节前的零售业现状，并探讨其如何印证K型经济的现实。",
+        "阿波罗财富管理公司首席投资官 Eric Sterner 解释了科技股抛售潮为何将趋于平稳，并重申对市场的长期看涨态度。"
+      ],
+      "tags": [
+        "宏观经济",
+        "美国消费",
+        "投资展望"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/us-spending-and-the-2027-eco-outlook"
+    },
     {
       "id": "a16z-show-1797850800",
       "source_id": "a16z-show",
@@ -2719,99 +2814,6 @@
         "alphaXiv"
       ],
       "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"
-    },
-    {
-      "id": "latent-space-1796535421",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-06",
-      "title_en": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
-      "title_zh": "2026年AI百大论文前瞻：alphaXiv团队精选与NeurIPS聚焦",
-      "guest_name": "Rehaan Ahmad, Daniel Kim, Lino Le Van",
-      "guest_background": "alphaXiv团队成员，致力于利用数据分析和开源工具帮助研究人员发现、阅读和复现前沿AI论文。",
-      "summary_points": [
-        "结合alphaXiv平台的数据洞察与人工筛选，盘点2026年最具阅读价值的AI论文，涵盖智能体、后训练、推理优化等多个核心领域。",
-        "嘉宾们重点推荐了多篇突破性论文，包括利用代码检查超长输入的递归语言模型（RLM）以及探索监督微调极限的Finetuning with Sampling。",
-        "深入探讨了当前AI前沿趋势，如循环Transformer的推理终止机制、DeepSeek-V4.1-Flash的架构创新以及AI可解释性方法的有效性验证。"
-      ],
-      "tags": [
-        "NeurIPS",
-        "AI论文",
-        "alphaXiv"
-      ],
-      "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/"
-    },
-    {
-      "id": "a16z-show-1796554800",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-06",
-      "title_en": "Sam Altman: “We’re on the Eve of the Singularity”",
-      "title_zh": "萨姆·奥尔特曼：我们正处于奇点的前夜",
-      "guest_name": "Sam Altman",
-      "guest_background": "OpenAI 联合创始人兼首席执行官，引领全球人工智能技术发展的核心人物。",
-      "summary_points": [
-        "人工智能有望将原本需要一千年的发明压缩至短短一年内完成，人类正处于技术奇点爆发的前夜。",
-        "数学能力的迅猛提升改变了对密码学和递归自我改进的认知，未来可能需要限制AI超越人类的智能上限。",
-        "探讨了数千个智能体集群、科学发现及机器人技术的发展，认为即将到来的变革更像是一场全新的文艺复兴。"
-      ],
-      "tags": [
-        "人工智能",
-        "技术奇点",
-        "Sam Altman"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm"
-    },
-    {
-      "id": "exponential-view-1796550901",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-06",
-      "title_en": "🔮 The internet under attack; the first month above 2°C & human-robot love++",
-      "title_zh": "互联网遭遇安全与文化危机、全球升温突破2度，以及人工智能的前沿进展",
-      "guest_name": "Exponential View 团队",
-      "guest_background": "单人主讲 / 机构研究团队",
-      "summary_points": [
-        "互联网和人工智能正在改变文化产业，创作者未来需与粉丝建立更直接的联系以摆脱传统出版的安全性束缚。",
-        "网络安全面临量子计算与AI带来的严峻挑战，美国国安局等机构正加紧推进后量子密码学过渡以应对潜在威胁。",
-        "全球气候变暖创下新纪录，刚刚过去的11月成为有记录以来首个平均气温超过2摄氏度的月份。",
-        "AI应用延伸至多个领域，包括MIT将抗癌药物转化为抗生素、人形机器人情感陪伴引发监管关注等。"
-      ],
-      "tags": [
-        "人工智能",
-        "网络安全",
-        "气候变化"
-      ],
-      "link": "https://www.exponentialview.co/p/ev-613"
-    },
-    {
-      "id": "richer-wiser-happier-1796518800",
-      "source_id": "richer-wiser-happier",
-      "source_name": "Richer, Wiser, Happier",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-06",
-      "title_en": "TIP867: Are You the Biggest Risk in Your Portfolio? w/ David Fagan",
-      "title_zh": "你在投资组合中是最大的风险吗？对话大卫·法根",
-      "guest_name": "David Fagan",
-      "guest_background": "资深投资者、企业管理者及财税专业人士，长期专注于股票投资哲学与简约投资策略的研究与实践。",
-      "summary_points": [
-        "投资者的个人性格与情绪最终会融入投资策略中，因此充分了解自我、建立防范自身偏见的护城河至关重要。",
-        "面对金融危机时，相同的投资组合和顾问在不同投资者身上可能带来截然不同的结果，关键在于应对心态。",
-        "利用指数基金和严格的投资检查清单作为纪律约束，可以有效抵御自身决策过程中的盲目与偏见。"
-      ],
-      "tags": [
-        "投资心理学",
-        "风险管理",
-        "资产配置"
-      ],
-      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4686768190.mp3"
     }
   ]
 }
