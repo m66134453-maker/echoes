@@ -1,6 +1,124 @@
 {
-  "updated_at": "2026-12-22 19:27",
+  "updated_at": "2026-12-23 11:16",
   "items": [
+    {
+      "id": "dwarkesh-1797959826",
+      "source_id": "dwarkesh",
+      "source_name": "Dwarkesh Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "title_zh": "通用机器人能在2027年实现吗？对话Sergey Levine",
+      "guest_name": "Sergey Levine",
+      "guest_background": "加州大学伯克利分校教授、Physical Intelligence联合创始人，深度强化学习领域的全球顶尖专家。",
+      "summary_points": [
+        "虽然AI仿真与计算机使用模型发展迅速，但Sergey认为机器人最终仍需在真实世界中通过实际行动进行学习和反馈。",
+        "由于缺乏现成的互联网机器人数据集，已部署机器人的真实交互经验将成为提升下一代模型性能的最丰富来源。",
+        "机器人技术在商业化早期将更聚焦于高价值场景（如数据中心布线），而非直接普及到普通消费者的家庭生活中。",
+        "未来的机器人形态可能更像是广泛嵌入生活各处的单臂微型控制器，例如冰箱里专门负责分拣食物的机械臂。"
+      ],
+      "tags": [
+        "机器人技术",
+        "强化学习",
+        "人工智能"
+      ],
+      "link": "https://www.dwarkesh.com/p/sergey-levine-2"
+    },
+    {
+      "id": "a16z-show-1797937200",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "title_zh": "Gemini跻身前沿：AI模型进入产品与生态的残酷竞速赛",
+      "guest_name": "Logan Kilpatrick & Melvin Johnson",
+      "guest_background": "Google DeepMind的核心技术专家与研发团队代表，长期从事AI模型迭代与产品落地工作。",
+      "summary_points": [
+        "Google DeepMind专家与a16z投资人深入探讨了模型迭代速度的加快，以及模型研发速度与真实产品落地速度之间存在的差距。",
+        "分析了如何让AI智能体（Agents）具备足够的信任度来代替人类执行复杂任务，并探讨了通用智能体与垂直专业智能体的演进方向。",
+        "强调了Google独特的全栈优势对AI发展的赋能，并指出未来的顶级AI产品不应仅仅追求纯粹的生产力，更需要优化整体用户体验。"
+      ],
+      "tags": [
+        "人工智能",
+        "大模型",
+        "AI Agent"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g"
+    },
+    {
+      "id": "invest-like-the-best-1797944400",
+      "source_id": "invest-like-the-best",
+      "source_name": "Invest Like the Best",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
+      "title_zh": "Jeremy Stern：在AI时代阴影下探讨艺术、文化与政治",
+      "guest_name": "Jeremy Stern",
+      "guest_background": "Colossus的杂志主编，长期致力于研究人类卓越精神与深度人物特写。",
+      "summary_points": [
+        "节目探讨了人类卓越的本质，通过德州拆弹专家的故事展现了对精湛技艺和纯粹奉献的追求。",
+        "高质量的人物特写不仅仅是关于传主，更是读者与写作者之间的灵魂对话。",
+        "在AI能够生成文本的时代，人类作者留下的独特视角和情感印记显得尤为珍贵且无可替代。",
+        "探讨了独立媒体的崛起、权力心理学以及艺术与政治之间的深层联系。"
+      ],
+      "tags": [
+        "人工智能",
+        "人物特写",
+        "人类卓越"
+      ],
+      "link": "https://colossus.com/episode/human-watermarks/"
+    },
+    {
+      "id": "exponential-view-1797957634",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "🔮🔒 Six things to do before the next cyberattack",
+      "title_zh": "面对下一次网络攻击：普通人需要提前做好的六件事",
+      "guest_name": "Azeem Azhar",
+      "guest_background": "Exponential View 创始人兼科技趋势分析师",
+      "summary_points": [
+        "保护核心邮箱是网络安全的第一道防线，必须为邮箱设置独立且高强度的密码，并开启两步验证以防万一。",
+        "警惕基于人工智能技术的全新诈骗手段，建议家庭内部提前约定秘密暗号，用于防范伪造亲友声音的勒索诈骗。",
+        "保持手机、电脑及路由器的系统更新，及时清理不必要的软件授权，并打印重要的纸质备份与关键生活物资。"
+      ],
+      "tags": [
+        "网络安全",
+        "人工智能",
+        "个人防护"
+      ],
+      "link": "https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks"
+    },
+    {
+      "id": "bloomberg-surveillance-1797948646",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "Prospects of Year End Rally",
+      "title_zh": "年终反弹前景与2027宏观经济展望",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 资深节目主持人，每日为您带来全球金融、经济与投资领域的最新深度剖析。",
+      "summary_points": [
+        " Federated Hermes 首席股票策略师 Phil Orlando 探讨了当前的股票观点以及年底市场出现反弹的潜力。",
+        " South Street Securities 宏观策略主管 Greg Faranello 分析了更广泛的宏观经济形势，并探讨美联储如何在2027年锚定通胀。",
+        " Sensor Tower 洞察副总裁 Seema Shah 讨论了 Meta Muse 的增长以及消费者和企业对智能体AI的应用。",
+        " Principal Asset Management 全球房地产策略与研究主管 Rich Hill 探讨了在高利率环境下房地产领域的投资机会。"
+      ],
+      "tags": [
+        "宏观经济",
+        "投资策略",
+        "美联储"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/prospects-of-year-end-rally"
+    },
     {
       "id": "20vc-1797923220",
       "source_id": "20vc",
@@ -2699,121 +2817,6 @@
         "特斯拉与SpaceX"
       ],
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson"
-    },
-    {
-      "id": "capital-allocators-1796634000",
-      "source_id": "capital-allocators",
-      "source_name": "Capital Allocators",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "Powering the Future at LS Power - Darpan Kapadia (EP.531)",
-      "title_zh": "对话LS Power运营长Darpan Kapadia：投资美国电力基础设施与未来能源",
-      "guest_name": "Darpan Kapadia",
-      "guest_background": "LS Power首席运营官（COO），该公司是北美领先的电力生成、输电和能源基础设施开发、投资与运营机构。",
-      "summary_points": [
-        "深入探讨了当前美国市场电力需求的激增现象，分析了持续扩充电力供应所面临的现实挑战与瓶颈。",
-        "LS Power在私募股权领域已筹集200亿美元资产，成功运营14GW的多元化发电项目以及大规模的高压输电线路。",
-        "剖析了能源行业转型与监管、技术复杂性交织所孕育出的长期投资机遇，展现了基础设施投资的巨大潜力。"
-      ],
-      "tags": [
-        "能源投资",
-        "电力基础设施",
-        "私募股权"
-      ],
-      "link": "https://tedseides.libsyn.com/powering-the-future-at-ls-power-darpan-kapadia-ep531"
-    },
-    {
-      "id": "odd-lots-1796634000",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
-      "title_zh": "为什么每个人都在为后量子密码学敲响警钟？",
-      "guest_name": "Gorjan Alagic",
-      "guest_background": "计算机科学家，长期研究密码学机制及其在量子计算与人工智能时代的安全性。",
-      "summary_points": [
-        "人工智能与量子计算的快速发展对现有互联网底层的密码学系统构成了严重威胁，引发了各界对网络安全的广泛担忧。",
-        "美国国家安全局（NSA）近期发布报告并建议各界积极准备后量子密码学，获得了亚马逊、苹果、微软、OpenAI等科技巨头的罕见联合背书。",
-        "专家深入解析了支撑互联网安全的基础密码学机制，探讨了AI与量子计算带来的巨大风险，并评估了加密货币未来是否依然安全。"
-      ],
-      "tags": [
-        "网络安全",
-        "后量子密码学",
-        "人工智能"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography"
-    },
-    {
-      "id": "knowledge-project-1796644800",
-      "source_id": "knowledge-project",
-      "source_name": "The Knowledge Project",
-      "category": "voices",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "1061: Did AI break ALL Crypto?",
-      "title_zh": "人工智能是否彻底颠覆了密码学与加密货币？",
-      "guest_name": "Scott 与 CJ",
-      "guest_background": "Syntax 播客的主持人，长期关注并探讨前沿科技、Web开发及技术趋势。",
-      "summary_points": [
-        "探讨了近期因 Anthropic 在密码分析上的突破以及 VP 不等于 VNP 证明等进展，引发了 AI 是否彻底颠覆传统密码学与加密货币的安全性质疑。",
-        "盘点了近期开发者圈热点，包括 Unkernel 的持续迭代、Android 16 在其上的运行进展，以及 Google 账号因相关操作被封禁的事件。",
-        "关注了前端开发领域的最新动态，涵盖 Foldkit 更名为 Effect UI、Svelte 自定义渲染器的应用，以及 GTA 6 PC 移植版遭遇 DMCA 版权打击等行业新闻。"
-      ],
-      "tags": [
-        "人工智能",
-        "密码学",
-        "软件开发"
-      ],
-      "link": "https://syntax.fm/1061"
-    },
-    {
-      "id": "exponential-view-1796658004",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "📈 Monday data: AI revenue hits $372 billion",
-      "title_zh": "人工智能产业最新数据：年化收入达3720亿美元",
-      "guest_name": "Exponential View 团队",
-      "guest_background": "知名科技与商业趋势研究机构，专注于人工智能等前沿科技对经济与社会的影响。",
-      "summary_points": [
-        "人工智能经济在过去十二个月内创造了2120亿美元的收入，截至11月的年化运行率已达3720亿美元，较去年同期增长四倍。",
-        "人工智能行业收入呈现高速增长态势，规模每六个月翻一番，Anthropic与OpenAI等头部实验室保持强劲的增长速度。",
-        "通过对十大AI实验室招聘岗位的分析发现，11月份的大多数招聘需求集中在市场开拓（GTM）岗位，表明当前阶段AI普及与商业化落地至关重要。"
-      ],
-      "tags": [
-        "人工智能",
-        "产业收入",
-        "商业化落地"
-      ],
-      "link": "https://www.exponentialview.co/p/monday-data-7-dec-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1796663004",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "Bloomberg Surveillance TV: December 7th, 2026",
-      "title_zh": "彭博监控：宏观策略、全球贸易与科技股展望",
-      "guest_name": "Kevin Gordon / Kate Kalutkiewicz / Ted Mortonson",
-      "guest_background": "汇丰、嘉信理财、McLarty Associates与Baird的多位宏观、贸易与科技领域资深策略专家与研究主管。",
-      "summary_points": [
-        "嘉信理财宏观研究主管Kevin Gordon深入剖析当前宏观经济走势与市场策略布局。",
-        "McLarty Associates高级常务董事Kate Kalutkiewicz评估最新全球贸易实践与政策走向。",
-        "Baird董事总经理兼科技策略师Ted Mortonson探讨科技板块的投资机遇与前沿趋势。"
-      ],
-      "tags": [
-        "宏观策略",
-        "全球贸易",
-        "科技投资"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-7th-2026"
     }
   ]
 }
