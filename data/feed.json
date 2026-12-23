@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-23 11:16",
+  "updated_at": "2026-12-23 19:24",
   "items": [
+    {
+      "id": "a16z-show-1798023600",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-23",
+      "title_en": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "title_zh": "尼尔·斯蒂芬森谈元宇宙、人工智能与未来科技演进",
+      "guest_name": "Neal Stephenson",
+      "guest_background": "著名科幻作家，在其1992年小说《雪崩》中首次创造了“元宇宙”一词，并曾参与构建区块链项目Lamina1。",
+      "summary_points": [
+        "探讨了真正意义上的元宇宙所必需的基础设施，包括游戏、增强现实与虚拟现实技术的核心角色。",
+        "深入分析了数字资产所有权、跨平台互操作性以及激励机制在构建未来虚拟世界中的关键作用。",
+        "结合人工智能的发展，评估了如何将科幻小说中的宏大构想转化为现实世界的可行技术。"
+      ],
+      "tags": [
+        "元宇宙",
+        "人工智能",
+        "科技趋势"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea"
+    },
+    {
+      "id": "nbim-in-good-company-1797998400",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-23",
+      "title_en": "Masayoshi Son: Superintelligence, Open-Source Risks and Lessons from the Dot-Com Era",
+      "title_zh": "孙正义对话：超级人工智能、开源风险与互联网泡沫的历史教训",
+      "guest_name": "孙正义 (Masayoshi Son)",
+      "guest_background": "软银集团（SoftBank）创始人兼首席执行官，全球科技投资领域的标志性人物。",
+      "summary_points": [
+        "孙正义认为超级人工智能将呈指数级增长，其带来的巨大变革要求我们深入思考它是人类的最强工具还是最大风险。",
+        "他指出开源AI模型在无人承担责任的情况下可能带来潜在危险，并警示开源技术的无序发展。",
+        "通过将当下的AI热潮与互联网泡沫时代进行对比，探讨了投资者在宏大技术周期中应当汲取的历史经验与教训。"
+      ],
+      "tags": [
+        "人工智能",
+        "软银",
+        "科技投资"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/masayoshi-son-superintelligence-open-source-risks-and-lesson"
+    },
     {
       "id": "dwarkesh-1797959826",
       "source_id": "dwarkesh",
@@ -2771,52 +2817,6 @@
         "生物制造"
       ],
       "link": "https://latent.space/p/multiply/"
-    },
-    {
-      "id": "a16z-show-1796642154",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
-      "title_zh": "Databricks CEO Ali Ghodsi：当AI不仅协助员工，甚至开始管理公司",
-      "guest_name": "Ali Ghodsi",
-      "guest_background": "Databricks联合创始人兼首席执行官，长期致力于大数据与人工智能技术的企业级应用创新。",
-      "summary_points": [
-        "Databricks内部的AI系统已深入参与公司运营，能够准备会议、分析业务甚至协助决策，让CEO直言‘AI在某种程度上管理着我’。",
-        "企业级AI的最大瓶颈并非大模型的智能水平，而是缺乏组织上下文；如果智能体无法访问公司的会议记录、数据与权限，模型再聪明也无法解决实际问题。",
-        "大企业全面普及AI应用可能还需要5到10年的时间，递归自我改进虽然被过度炒作，但智能体作为全行业生产力增长的核心来源却被严重低估。"
-      ],
-      "tags": [
-        "人工智能",
-        "企业服务",
-        "Databricks"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W"
-    },
-    {
-      "id": "20vc-1796660220",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "20VC: Why OpenAI May Not Survive | Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Bull Case & Bear Case for Data Centres in Space | Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson",
-      "title_zh": "对话资深投资人Steve Jurvetson：OpenAI为何难存活、SpaceX幕后故事与AI时代的终极抉择",
-      "guest_name": "Steve Jurvetson",
-      "guest_background": "知名早期风险投资人，特斯拉与SpaceX的早期投资者，曾长期担任特斯拉和SpaceX董事会成员，也是马斯克的密友之一。",
-      "summary_points": [
-        "探讨了超级智能AI控制的不可行性及AI对齐可能带来的复杂后果，同时分析了中美在AI算力与能源基建上的竞争格局。",
-        "深度剖析了OpenAI未来的生存危机，并对Meta的人才吸引力、Waymo的技术路线以及谷歌在AI领域的反超潜力发表了独特见解。",
-        "结合自身投资经历，评估了太空数据中心的牛市与熊市逻辑，并分享了对埃隆·马斯克真实性格与商业决策的长期观察。"
-      ],
-      "tags": [
-        "人工智能",
-        "风险投资",
-        "特斯拉与SpaceX"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson"
     }
   ]
 }

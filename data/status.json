@@ -34,8 +34,8 @@
     "name": "The a16z Show",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 16 篇/期",
-    "indexed_count": 16,
+    "message": "已接入 · 已索引 17 篇/期",
+    "indexed_count": 17,
     "site_url": "https://a16z.com/podcasts/",
     "description": "硅谷顶级风投视角，追踪 AI、基础设施与科技趋势。"
   },
@@ -84,8 +84,8 @@
     "name": "Capital Allocators",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 6 篇/期",
-    "indexed_count": 6,
+    "message": "已接入 · 已索引 5 篇/期",
+    "indexed_count": 5,
     "site_url": "https://www.capitalallocators.com/",
     "description": "Ted Seides 主持，对话全球顶级机构投资者与资产配置者。"
   },
@@ -134,8 +134,8 @@
     "name": "Odd Lots",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 8 篇/期",
-    "indexed_count": 8,
+    "message": "已接入 · 已索引 7 篇/期",
+    "indexed_count": 7,
     "site_url": "https://www.bloomberg.com/oddlots",
     "description": "Bloomberg 财经播客，探讨金融市场、供应链与宏观微观结构。"
   },
@@ -154,8 +154,8 @@
     "name": "NBIM · In Good Company",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 4 篇/期",
-    "indexed_count": 4,
+    "message": "已接入 · 已索引 5 篇/期",
+    "indexed_count": 5,
     "site_url": "https://www.nbim.no/en/in-good-company/",
     "description": "Nicolai Tangen 主持，完整版与 Highlights 自动去重。"
   },
@@ -274,8 +274,8 @@
     "name": "The Knowledge Project",
     "category": "voices",
     "status": "ok",
-    "message": "已接入 · 已索引 5 篇/期",
-    "indexed_count": 5,
+    "message": "已接入 · 已索引 4 篇/期",
+    "indexed_count": 4,
     "site_url": "https://fs.blog/knowledge-project-podcast/",
     "description": "Shane Parrish 主持，探讨心智模型、决策与长期成长。"
   },
@@ -454,8 +454,8 @@
     "name": "Exponential View",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 10 篇/期",
-    "indexed_count": 10,
+    "message": "已接入 · 已索引 9 篇/期",
+    "indexed_count": 9,
     "site_url": "https://www.exponentialview.co/",
     "description": "Azeem Azhar 主持，探讨 AI 与指数级技术对经济与社会的影响。"
   },
@@ -474,8 +474,8 @@
     "name": "Bloomberg Surveillance",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 27 篇/期",
-    "indexed_count": 27,
+    "message": "已接入 · 已索引 26 篇/期",
+    "indexed_count": 26,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }
