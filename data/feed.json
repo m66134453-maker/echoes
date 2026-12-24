@@ -1,6 +1,146 @@
 {
-  "updated_at": "2026-12-23 19:24",
+  "updated_at": "2026-12-24 11:11",
   "items": [
+    {
+      "id": "richer-wiser-happier-1798074000",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "TIP871: Berkshire Hathaway (BRK.B): Built to Outlive Its Founder w/ Kyle Grieve & Shawn O’Malley",
+      "title_zh": "伯克希尔哈撒韦：在巴菲特之后与格雷格·阿贝尔时代的长期价值审视",
+      "guest_name": "Kyle Grieve & Shawn O’Malley",
+      "guest_background": "知名投资播客“Richer, Wiser, Happier”及“The Intrinsic Value”的主讲人与研究员，长期追踪深度价值投资策略。",
+      "summary_points": [
+        "节目重新审视了沃伦·巴菲特离任及格雷格·阿贝尔接任CEO第一年后的伯克希尔哈撒韦，评估了原有投资逻辑的有效性。",
+        "深入剖析了保险浮存金如何作为巨额低成本资金杠杆，持续为伯克希尔的整体投资布局提供强大动力。",
+        "探讨了拥有约3500亿美元巨额现金储备的伯克希尔，在当前体量下是否还能保持足够快的资本复合增长率。",
+        "对伯克希尔的业务护城河演变、GEICO的发展趋势以及当前的内在价值和估值水平进行了全面讨论。"
+      ],
+      "tags": [
+        "伯克希尔哈撒韦",
+        "价值投资",
+        "巴菲特"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC2322221810.mp3"
+    },
+    {
+      "id": "pragmatic-engineer-1798030961",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-23",
+      "title_en": "The Pragmatic Engineer in 2026",
+      "title_zh": "2026年科技与软件工程行业盘点：AI Agent爆发、软件工厂崛起与行业变革",
+      "guest_name": "The Pragmatic Engineer 团队",
+      "guest_background": "单人主讲 / 机构研究团队",
+      "summary_points": [
+        "2026年AI Agent展现出远超预期的能力，深刻改变了软件工程实践，AI写代码成为常态并引发行业对工程价值的新思考。",
+        "科技巨头在AI转型中经历阵痛，如Meta重组工程团队引发的组织动荡与人才流失，反映出传统基础设施与AI投入的冲突。",
+        "软件工厂（Software Factory）和推理工程（Inference Engineering）成为年度核心概念，重新定义了开发者的工具栈与工作流程。"
+      ],
+      "tags": [
+        "人工智能",
+        "软件工程",
+        "科技趋势"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026"
+    },
+    {
+      "id": "knowledge-project-1798027200",
+      "source_id": "knowledge-project",
+      "source_name": "The Knowledge Project",
+      "category": "voices",
+      "type": "podcast",
+      "published_at": "2026-12-23",
+      "title_en": "1066: What Happened to Deno? Ryan Dahl Explains",
+      "title_zh": "Deno经历了什么？Ryan Dahl详解Deno加入Cloudflare与未来愿景",
+      "guest_name": "Ryan Dahl",
+      "guest_background": "Deno创造者、Node.js创始人，现致力于推动JavaScript运行时的创新与开源技术发展。",
+      "summary_points": [
+        "深入探讨了Deno加入Cloudflare背后的战略考量，以及这对运行时的未来愿景和发展方向产生的影响。",
+        "详细剖析了Durable Objects核心原语、workerd集群模式以及如何实现自托管的分布式架构应用。",
+        "探讨了与Oracle的JavaScript商标之争，以及利用TLA+和模糊测试来确保AI编写代码安全可靠的方法。",
+        "分析了AI时代的编程工作流转变，展望了WebAssembly、Rust以及AI原生语言在全栈开发中的应用潜力。"
+      ],
+      "tags": [
+        "Deno",
+        "Cloudflare",
+        "JavaScript"
+      ],
+      "link": "https://syntax.fm/1066"
+    },
+    {
+      "id": "exponential-view-1798064318",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-23",
+      "title_en": "🔮 The exponential gap in 2027",
+      "title_zh": "2027年的指数级鸿沟：技术、市场与政治的终极对决",
+      "guest_name": "Azeem Azhar",
+      "guest_background": "Exponential View创始人，拥有30年科技行业经验，投资过50多家科技公司并创办过3家科技企业的资深科技史学家。",
+      "summary_points": [
+        "指数级鸿沟是指技术呈指数级高速发展，而社会机构、政治和学校等则以线性速度缓慢发展，两者之间的巨大落差产生了当前的社会焦虑与紧张关系。",
+        "人工智能技术正以快于以往任何技术10到100倍的速度演进，且能在几分钟内普及到任何人手中，这使其具有空前的颠覆性。",
+        "人工智能在数学领域的突破速度惊人，从几年前的中学水平迅速跃升至国际数学奥林匹克冠军水平，并开始与人类数学家合作攻克千年数学难题。"
+      ],
+      "tags": [
+        "人工智能",
+        "指数级鸿沟",
+        "科技与社会"
+      ],
+      "link": "https://www.exponentialview.co/p/the-exponential-gap-in-2027"
+    },
+    {
+      "id": "bloomberg-surveillance-1798041433",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-23",
+      "title_en": "Bloomberg Surveillance TV: December 23rd, 2026",
+      "title_zh": "彭博监控：2026年12月23日宏观展望与资产配置策略",
+      "guest_name": "Raphael Bostic, Max Kettner, Kelsey Berro",
+      "guest_background": "汇聚前亚特兰大联储行长、汇丰全球多资产首席策略师及摩根大通固定收益投资经理，共同剖析美联储政策与全球市场走势。",
+      "summary_points": [
+        "前亚特兰大联储行长Raphael Bostic深入解析货币政策走向与美国经济的最新宏观基本面变化。",
+        "汇丰首席策略师Max Kettner从多资产视角出发，探讨当前环境下的全球投资布局与风险规避策略。",
+        "摩根大通固定收益投资经理Kelsey Berro评估债券市场的收益率潜力及投资组合的优化方向。"
+      ],
+      "tags": [
+        "宏观经济",
+        "资产配置",
+        "美联储"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-23rd-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1798037450",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-23",
+      "title_en": "PCE Inflation Affirms Outlook for Fed Hikes",
+      "title_zh": "PCE通胀数据印证美联储加息预期",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "彭博社 Surveillance 节目资深主持人，长期追踪全球金融、宏观经济与投资市场动态。",
+      "summary_points": [
+        "最新发布的PCE通胀数据表现关键，进一步强化了市场对于美联储未来继续推进加息周期的政策预期。",
+        "花旗美国股票交易策略主管Stuart Kaiser探讨了美股市场的最新交易策略与通胀数据带来的资产定价反应。",
+        "PNC经济分析主管Brian LeBlanc与Baringa Partners能源专家Ellen Fraser分别就宏观经济走势及能源市场格局深度剖析。"
+      ],
+      "tags": [
+        "美联储加息",
+        "PCE通胀",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/pce-inflation-affirms-outlook-for-fed-hikes"
+    },
     {
       "id": "a16z-show-1798023600",
       "source_id": "a16z-show",
@@ -46,6 +186,30 @@
         "科技投资"
       ],
       "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/masayoshi-son-superintelligence-open-source-risks-and-lesson"
+    },
+    {
+      "id": "pragmatic-engineer-1797953703",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-22",
+      "title_en": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "title_zh": "《The Pragmatic Engineer》AI征文大赛第二部分：软件工厂、组织变革与资深工程师的反思",
+      "guest_name": "The Pragmatic Engineer 编辑团队",
+      "guest_background": "知名软件工程通讯与播客，专注于分享实用、深度的技术行业洞察。",
+      "summary_points": [
+        "本次AI征文大赛收到近百篇高质量文章，重点展示了软件工厂、组织内部变革以及资深工程师对AI时代的反思三大类别的获胜者。",
+        "Twill CTO Cate Huston探讨了如何通过构建自动化软件工厂来摆脱无代码平台，并指出约三分之一的产出应用于安全防护栏是合理且必要的。",
+        "文章指出AI显著提升了代码生成量，但真正的挑战在于如何将高产出转化为实际商业价值，并有效防范AI不断重复的同类错误。",
+        "入选文章还包括工程师Brittany Ellich分享的从GitHub到Bluesky的AI工作流变革，以及CodeScene创始人Adam Tornhill的资深视角反思。"
+      ],
+      "tags": [
+        "软件工程",
+        "人工智能",
+        "开发工具"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2"
     },
     {
       "id": "dwarkesh-1797959826",
@@ -2652,171 +2816,6 @@
         "并购投资"
       ],
       "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9234847782.mp3"
-    },
-    {
-      "id": "latent-space-1796745600",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-08",
-      "title_en": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "title_zh": "Agentic Commerce 的现状：AI 智能体如何自主购买 API 与工具服务",
-      "guest_name": "Jan Čurn",
-      "guest_background": "Apify 联合创始人兼 CEO，致力于为开发者构建网络抓取与自动化工具的双边市场。",
-      "summary_points": [
-        "探讨了 AI 智能体如何自主进行商业交易，包括智能体使用钱包为抓取工具和 API 支付费用的实际案例。",
-        "Apify 平台生态增长迅速，10月份向开发者支付超 200 万美元，展现出面向智能体的工具市场的巨大潜力。",
-        "分析了 x402 与机器支付协议在解决智能体动态付费、API 调用成本不确定性等方面的技术应用。",
-        "探讨了类似 OpenRouter 的工具分发模式，以及如何通过 MCP 协议和明文设计更好地服务智能体时代。"
-      ],
-      "tags": [
-        "Agentic Commerce",
-        "AI 智能体",
-        "Apify"
-      ],
-      "link": "https://latent.space/p/apify/"
-    },
-    {
-      "id": "pragmatic-engineer-1796749168",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-08",
-      "title_en": "What’s a “software factory” anyway?",
-      "title_zh": "到底什么是“软件工厂”？从历史演变到AI时代的实践审视",
-      "guest_name": "The Pragmatic Engineer 团队",
-      "guest_background": "单人主讲 / 机构研究团队",
-      "summary_points": [
-        "“软件工厂”一词最早可追溯到1968年，当时旨在通过标准化工具和可复用模块来提升开发效率与质量，但早期受限于技术未能普及。",
-        "进入2026年后，随着AI代理成为熟练的编码员，OpenAI、Stripe等顶尖科技公司纷纷构建并分享了各自融入AI系统的“软件工厂”。",
-        "目前市场上已有众多厂商开始出售定制化的“软件工厂”组件，但也有专家认为团队更应关注工程严谨性而非单纯追求“工厂”概念。",
-        "构建自动化的有效途径可能是引入“暗循环”来生成漏洞修复等任务，而忽略虚浮的“工厂”概念回归良好工程实践或许才是长久之计。"
-      ],
-      "tags": [
-        "软件工程",
-        "AI编程",
-        "技术趋势"
-      ],
-      "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
-    },
-    {
-      "id": "bloomberg-surveillance-1796752117",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-08",
-      "title_en": "Bloomberg Surveillance TV: December 8th, 2026",
-      "title_zh": "彭博观察：欧洲股市策略、科技投资趋势与雪佛龙未来展望",
-      "guest_name": "Beata Manthey、Dan Ives、Michael Wirth",
-      "guest_background": "汇丰欧洲股票策略主管、Yorkville Ives & Co.高级董事总经理兼合伙人、雪佛龙董事长兼CEO。",
-      "summary_points": [
-        "汇丰欧洲股票策略主管Beata Manthey分析了当前欧洲市场的资金流向与投资机会，评估了宏观经济对欧股的影响。",
-        "科技行业资深专家Dan Ives探讨了全球科技股的最新估值、人工智能发展带来的投资机遇以及市场风险。",
-        "雪佛龙CEO Michael Wirth分享了传统能源巨头在能源转型背景下的战略布局、资本开支计划及对全球油气市场的研判。"
-      ],
-      "tags": [
-        "全球股市",
-        "科技投资",
-        "能源转型"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-8th-2026"
-    },
-    {
-      "id": "a16z-show-1796727600",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-08",
-      "title_en": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
-      "title_zh": "好莱坞传奇杰弗瑞·卡森伯格：人工智能正迎来属于电影行业的“皮克斯时刻”",
-      "guest_name": "杰弗瑞·卡森伯格",
-      "guest_background": "好莱坞传奇制片人、梦工厂动画联合创始人及WndrCo创始人，曾见证并推动了数字动画时代的崛起。",
-      "summary_points": [
-        "杰弗瑞·卡森伯格认为当前人工智能在影视行业的变革类似于当年皮克斯动画诞生时引发的震撼，AI将成为拓展创作者想象力的全新媒介工具。",
-        "好莱坞对AI的抗拒遵循了历史规律，正如当年《玩具总动员》面临的内部阻力一样，新技术的核心价值在于大幅降低创作门槛并赋能艺术家。",
-        "硅谷与好莱坞必须建立紧密的合作关系，AI企业需要解决好叙事沟通问题，并在新创意时代中切实保障版权、所有权与创作者报酬。"
-      ],
-      "tags": [
-        "人工智能",
-        "好莱坞",
-        "数字创作"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS"
-    },
-    {
-      "id": "bloomberg-surveillance-1796740669",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-08",
-      "title_en": "Markets and Taxes",
-      "title_zh": "彭博监控：市场动态与税收提案展望",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance 节目长期主持人，每日为您带来全球金融、经济与投资领域的深度解析。",
-      "summary_points": [
-        "Veda Partners联合创始人Henrietta Treyz深度剖析了Mamdani、Hochul以及Schumer等政要提出的最新税收方案。",
-        "Counterpoint Global联席研究主管Michael Mauboussin携其新书《投资思维》亮相，并分享了对全球市场的独到见解。",
-        "洛杉矶港执行董事Gene Seroka回顾了港口创纪录的下半年表现，并评估了美国消费者韧性与关税成本的影响。",
-        "Stifel首席经济学家Lindsey Piegza前瞻并预测了本周举行的美联储货币政策会议走向。"
-      ],
-      "tags": [
-        "宏观经济",
-        "全球市场",
-        "美联储"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-and-taxes"
-    },
-    {
-      "id": "blackstone-1796713200",
-      "source_id": "blackstone",
-      "source_name": "Blackstone · 黑石",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-08",
-      "title_en": "Uber President and COO Andrew Macdonald on the Future of Driverless Cars",
-      "title_zh": "黑石专访Uber总裁Andrew Macdonald：无人驾驶汽车将如何重塑未来出行与城市形态",
-      "guest_name": "Andrew Macdonald",
-      "guest_background": "Uber总裁兼首席运营官，是Uber资历最深的员工之一，自2012年起加入公司并一路见证并推动了各项核心业务的发展。",
-      "summary_points": [
-        "Uber总裁Andrew Macdonald分享了他在Uber超过十年的任职经历中，关于企业构建与持续增长的心得体会。",
-        "探讨了企业如何在应对创新者窘境的同时不断押注新增长点，并让早期实验成功演变为优化本地商业的外卖业务。",
-        "结合Uber庞大的平台数据，深入剖析了当前美国消费者的行为特征与宏观经济表现。",
-        "展望了无人驾驶汽车的未来发展，探讨其将如何深刻重塑人们的日常生活、出行方式以及城市本身的面貌。"
-      ],
-      "tags": [
-        "Uber",
-        "无人驾驶",
-        "商业创新"
-      ],
-      "link": "https://insideblackstone.podbean.com/e/uber-president-and-coo-andrew-macdonald-on-the-future-of-driverless-cars/"
-    },
-    {
-      "id": "latent-space-1796683443",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-07",
-      "title_en": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-      "title_zh": "用机器人技术实现个性化细胞疗法：访 Multiply Labs 创始人 Fred Parietti",
-      "guest_name": "Fred Parietti",
-      "guest_background": "MIT 机器人学博士，Multiply Labs 联合创始人兼 CEO，致力于通过机器人自动化技术革新个性化药物与细胞疗法的生产经济学。",
-      "summary_points": [
-        "个性化细胞疗法的批次规模为一，Multiply Labs 通过自动化机器人技术，旨在将原本极其昂贵的定制化药物成本大幅降低。",
-        "在机器人 AI 的应用上，大部分工作可通过手动编码完成，仅靠物理 AI 和模仿学习来解决最后 5% 到 10% 的复杂任务。",
-        "采用基于使用量的收费模式，与客户利益深度绑定，最终目标是将高昂的细胞疗法费用降至普通汽车的价格水平。"
-      ],
-      "tags": [
-        "机器人技术",
-        "细胞疗法",
-        "生物制造"
-      ],
-      "link": "https://latent.space/p/multiply/"
     }
   ]
 }
