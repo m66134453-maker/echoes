@@ -1,6 +1,124 @@
 {
-  "updated_at": "2026-12-24 11:11",
+  "updated_at": "2026-12-24 19:24",
   "items": [
+    {
+      "id": "a16z-show-1798110000",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "title_zh": "从零到一的创业之旅：从Mosaic到Netscape的传奇故事",
+      "guest_name": "Marc Andreessen",
+      "guest_background": "著名的科技投资人与连续创业者，曾参与开发早期的Mosaic网页浏览器，并联合创立了Netscape（网景公司）。",
+      "summary_points": [
+        "回顾了从伊利诺伊大学的大学浏览器项目Mosaic走向商业化创业的完整心路历程。",
+        "探讨了在互联网市场几乎尚不存在的萌芽期，创业者如何顶住压力构建产品并推向市场。",
+        "深入分享了创业团队在寻找产品与市场契合点（Product-Market Fit）过程中的宝贵经验与挑战。"
+      ],
+      "tags": [
+        "创业史",
+        "互联网历史",
+        "产品市场契合"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66"
+    },
+    {
+      "id": "business-breakdowns-1798102800",
+      "source_id": "business-breakdowns",
+      "source_name": "Business Breakdowns",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "Nubank: Coming to America - [Business Breakdowns, EP.250]",
+      "title_zh": "深度解析拉美数字银行巨头Nubank：颠覆传统银行与进军美国市场",
+      "guest_name": "David Vélez",
+      "guest_background": "Nubank的创始人兼首席执行官，引领该数字银行成为拉丁美洲规模最大、服务超1.4亿用户的金融科技巨头。",
+      "summary_points": [
+        "传统银行仍处于类似百视达的落后时代，约90%的万亿美元级金融行业利润仍通过实体网点运转，数字银行拥有巨大的颠覆空间。",
+        "Nubank的服务成本仅为传统银行的3%左右，通过极致的成本优势和极低门槛的信用额度为数千万无银行账户的人群提供首张信用卡。",
+        "公司业务已拓展至墨西哥、哥伦比亚以及美国市场，并积极探索稳定币等前沿金融技术，持续拓宽全球化增长边界。",
+        "最新财报显示其营收与净利润屡创新高，管理层预计未来在巴西的利润仍有翻倍潜力，长期ROE目标指向40%以上。"
+      ],
+      "tags": [
+        "金融科技",
+        "数字银行",
+        "商业分析"
+      ],
+      "link": "https://colossus.com/episode/david-v-goliath/"
+    },
+    {
+      "id": "odd-lots-1798102800",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "How Pablo Torre Transformed Sports Media",
+      "title_zh": "帕布罗·托雷如何重塑体育媒体与调查性新闻",
+      "guest_name": "Pablo Torre",
+      "guest_background": "知名视频播客《Pablo Torre Finds Out》的主持人，曾因深入调查洛杉矶快船队财务违规行为而获得普利策奖。",
+      "summary_points": [
+        "帕布罗·托雷的播客通过将严肃的调查性报道转化为趣味盎然的互动事件，彻底革新了传统体育新闻的呈现方式。",
+        "节目的创作灵感部分来源于网络上的开箱视频，这种独特的视觉与叙事手法让复杂的独家调查变得引人入胜。",
+        "深度调查不仅需要长期的资金与资源投入，还在无意中拓展了记者在私募信贷和保险等金融领域的专业认知。"
+      ],
+      "tags": [
+        "体育媒体",
+        "调查性报道",
+        "内容商业化"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media"
+    },
+    {
+      "id": "macro-voices-1798110000",
+      "source_id": "macro-voices",
+      "source_name": "Macro Voices",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "MacroVoices #564 Nat Bullard: Energy Markets 2027 Outlook",
+      "title_zh": "宏观之声：娜特·布拉德展望2027年全球能源市场与AI电力需求",
+      "guest_name": "Nat Bullard",
+      "guest_background": "Halcyon机构的研究专家，长期专注全球能源转型、清洁技术与宏观市场趋势研究。",
+      "summary_points": [
+        "尽管中东地缘政治和霍尔木兹海峡局势紧张，但市场更看重实际供应量而非极端价格预期，油价并未飙升至每桶200美元。",
+        "随着AI大模型快速发展，预计到2028年数据中心电力需求将飙升至360吉瓦左右，正推动电力成本上升和气电厂建设。",
+        "太阳能与电池储能的结合已占据全球能源需求增长的主导份额，同时光伏供应链对中国的依赖及变压器价格仍是市场焦点。",
+        "未来长期的核心投资主题将围绕降低能源成本、确保稳定电力供应以及国家能源安全展开，涉及电池制造、美国本土光伏和固态变压器等领域。"
+      ],
+      "tags": [
+        "能源市场",
+        "人工智能",
+        "清洁能源"
+      ],
+      "link": "https://macrovoices.podbean.com/e/macrovoices-564-nat-bullard-why-the-iran-war-didnt-bring-200-oil/"
+    },
+    {
+      "id": "rational-reminder-1798104600",
+      "source_id": "rational-reminder",
+      "source_name": "Rational Reminder",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "The Retirement Risks Canadians Aren't Planning For (Pierre-Carl Michaud) | #441",
+      "title_zh": "加拿大人未曾规划的退休风险：健康、养老金与资产提取",
+      "guest_name": "Pierre-Carl Michaud",
+      "guest_background": "蒙特利尔高等商学院应用经济学教授、CIRANO总裁兼首席执行官，专注于研究家庭如何应对老龄化带来的金融风险。",
+      "summary_points": [
+        "随着公共和雇主养老金保障的逐渐消失，退休人员越来越依赖个人储蓄，这使得资产提取阶段的规划变得比财富积累期更加复杂且充满不确定性。",
+        "推迟领取加拿大养老金（CPP、QPP和OAS）相当于购买了一份高价值且抗通胀的年金，是规避长寿风险的有效策略。",
+        "退休阶段携带债务、过度依赖房屋净值以及长期护理费用的巨大缺口，构成了现代家庭不可忽视的财务风险隐患。",
+        "金融顾问和人工智能可以作为个人财务素养的补充，但无法完全替代家庭在资产提取、税务筹划及长寿预期管理上的自主决策。"
+      ],
+      "tags": [
+        "退休规划",
+        "个人理财",
+        "经济政策"
+      ],
+      "link": "https://rationalreminder.libsyn.com/the-retirement-risks-canadians-arent-planning-for-pierre-carl-michaud-441"
+    },
     {
       "id": "richer-wiser-happier-1798074000",
       "source_id": "richer-wiser-happier",
@@ -2699,123 +2817,6 @@
         "科技监管"
       ],
       "link": "https://omny.fm/shows/odd-lots/the-humongous-ramifications-of-the-jensen-hearings-in-dc"
-    },
-    {
-      "id": "knowledge-project-1796817600",
-      "source_id": "knowledge-project",
-      "source_name": "The Knowledge Project",
-      "category": "voices",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "1062: Is Googling Dead? We Answer Your AI Engineering Questions",
-      "title_zh": "谷歌搜索已死？探讨AI工程化与智能体的实践挑战",
-      "guest_name": "Scott 与 CJ",
-      "guest_background": "Syntax播客的主持人，长期关注前端开发、全栈工程与前沿技术趋势。",
-      "summary_points": [
-        "随着AI回答成为默认选项，传统搜索正在失去主导地位，开发者亟需思考搜索引擎与品牌未来的演变方向。",
-        "在AI代理自主运行的过程中，团队必须通过确定性代码检查器和对抗性AI代码审查来保持代理不偏离轨道。",
-        "面对AI时代泛滥的克隆应用与极易被抄袭的创意，构建产品与公开展示的价值正在经历全面重估。",
-        "AI时代非计算机专业的开发者需要培养独特的领域专长，从而在技术浪潮中保持不可替代的竞争力。"
-      ],
-      "tags": [
-        "人工智能",
-        "软件工程",
-        "AI代理"
-      ],
-      "link": "https://syntax.fm/1062"
-    },
-    {
-      "id": "bloomberg-surveillance-1796838592",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "Bloomberg Surveillance TV: December 9th, 2026",
-      "title_zh": "彭博监控：聚焦市场策略、宏观经济与政治局势",
-      "guest_name": "Sarah Hunt 等",
-      "guest_background": "Alpine Saxon Woods合伙人兼首席市场策略师Sarah Hunt、前美国副总统迈克·彭斯及前费城联储主席Patrick Harker博士。",
-      "summary_points": [
-        "Alpine Saxon Woods合伙人Sarah Hunt深入剖析当前市场策略与资产配置方向。",
-        "前美国副总统迈克·彭斯就政经局势与宏观政策走向发表重要见解与回顾。",
-        "前费城联储主席Patrick Harker博士探讨美国货币政策前景及经济形势。"
-      ],
-      "tags": [
-        "宏观经济",
-        "市场策略",
-        "货币政策"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-9th-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1796827311",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "Fed Preview, Export Controls, and Housing",
-      "title_zh": "美联储决议前瞻、出口管制与房地产市场展望",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance 资深节目主持人，每日为您带来最新的金融、经济与投资深度剖析。",
-      "summary_points": [
-        "Veda Partners联创Henrietta Treyz深入探讨了出口管制、关税政策、国会动态以及潜在的政府关门风险。",
-        "Huringa首席执行官Melody Wright对未来几年的房地产市场走势持看空态度并分析了背后原因。",
-        "Yacktman Asset Management合伙人Molly Pieroni分享了在近期回撤与股市持续波动背景下的价值投资选股策略。",
-        "MacroPolicy Perspectives总裁Julia Crononado对当天的美联储会议进行了全面前瞻分析。"
-      ],
-      "tags": [
-        "美联储",
-        "宏观经济",
-        "投资策略"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/fed-preview-export-controls-and-housing"
-    },
-    {
-      "id": "nbim-in-good-company-1796788800",
-      "source_id": "nbim-in-good-company",
-      "source_name": "NBIM · In Good Company",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "EIB President: Funding Europe’s Future in Tech, Energy and Defence",
-      "title_zh": "欧洲投资银行行长娜迪亚·卡尔维尼奥：如何为欧洲的科技、能源与国防未来提供资金支持",
-      "guest_name": "Nadia Calviño",
-      "guest_background": "欧洲投资银行（EIB）行长，曾任西班牙副首相兼经济大臣，在应对疫情危机和推动欧洲经济政策方面拥有丰富经验。",
-      "summary_points": [
-        "欧洲每年面临数千亿欧元的额外投资缺口，欧洲投资银行正致力于动员资本以弥补技术资金差距并资助人工智能超级工厂。",
-        "讨论了确保欧洲能源安全、推进绿色转型的发展路径，以及如何扩大对国防和乌克兰的信贷支持力度。",
-        "娜迪亚·卡尔维尼奥分享了其在疫情期间担任西班牙副首相兼经济大臣的人性化管理经验，强调了好奇心在领导力中的重要作用。"
-      ],
-      "tags": [
-        "欧洲投资银行",
-        "科技金融",
-        "绿色转型"
-      ],
-      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/eib-president-funding-europes-future-in-tech-energy-and-defe"
-    },
-    {
-      "id": "goldman-exchanges-1796792400",
-      "source_id": "goldman-exchanges",
-      "source_name": "Goldman Sachs Exchanges",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "Why Scale Matters More in an Uncertain Economy",
-      "title_zh": "为什么在不确定经济环境中，规模至关重要",
-      "guest_name": "Tim Ingrassia",
-      "guest_background": "高盛全球银行业与市场部全球并购联席主席，拥有丰富的企业并购与资本运作经验。",
-      "summary_points": [
-        "规模带来更多抗风险手段：大公司在应对高成本、供应链限制和资本获取方面更具优势，市值超过2000亿美元的企业盈利预期持续上调，而中小企业面临更大压力。",
-        "长期增长潜力影响估值：投资者对公司五年后前景的展望对估值有决定性影响，企业需证明资本支出和收购能够转化为持久的业务增长。",
-        "中小企业并购意愿上升：股价大幅下跌的小企业独立运营受限，其被收购的概率显著增加，买家更愿意为未来增长潜力进行战略投资。"
-      ],
-      "tags": [
-        "宏观经济",
-        "企业规模",
-        "并购投资"
-      ],
-      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD9234847782.mp3"
     }
   ]
 }
