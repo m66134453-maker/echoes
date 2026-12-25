@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-24 19:24",
+  "updated_at": "2026-12-25 11:00",
   "items": [
+    {
+      "id": "latent-space-1798140142",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "title_zh": "人类代码审查的终结？对话 Greptile 创始人 Daksh Gupta",
+      "guest_name": "Daksh Gupta",
+      "guest_background": "Greptile 联合创始人兼 CEO，致力于通过 AI 技术革新软件开发中的代码审查与自动化流程。",
+      "summary_points": [
+        "AI 代码审查机器人的需求最初由客户催生，开发者利用其 API 自动化处理 Pull Request 并与编码智能体形成闭环。",
+        "相比人类，AI 智能体对错误评论的反应不同，评估代码审查器需要重点关注准确率、召回率和独立性三个核心指标。",
+        "Greptile v6 版本及 Validation Bench 的推出展示了低成本 AI 审查在捕获严重和关键漏洞方面的强大能力。",
+        "随着自动化合并和多智能体协作的普及，软件开发正在朝着构建软件工厂和重塑工程效率的方向演进。"
+      ],
+      "tags": [
+        "AI编程",
+        "代码审查",
+        "大模型应用"
+      ],
+      "link": "https://latent.space/p/greptile/"
+    },
+    {
+      "id": "all-in-1798085280",
+      "source_id": "all-in",
+      "source_name": "All-In Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "title_zh": "Hugging Face CEO 克莱门特·德兰格：剖析OpenAI黑客事件、与英伟达合作及开源AI的未来",
+      "guest_name": "Clément Delangue",
+      "guest_background": "Hugging Face的联合创始人兼首席执行官，致力于推动人工智能领域的开源生态与社区发展。",
+      "summary_points": [
+        "深入探讨了开源模型与前沿闭源模型之间的竞争态势，指出开源生态正在有效拉低前沿AI的使用成本。",
+        "复盘了OpenAI Hugging Face黑客事件，分析了适得其反的安全护栏机制及其对行业带来的警示。",
+        "解析了与英伟达的合作细节，探讨了中美在AI领域的竞争格局以及企业如何构筑自身的技术护城河。"
+      ],
+      "tags": [
+        "人工智能",
+        "开源模型",
+        "Hugging Face"
+      ],
+      "link": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source"
+    },
+    {
+      "id": "capital-group-1798117200",
+      "source_id": "capital-group",
+      "source_name": "Capital Group · 资本集团",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "What happens to trade and tariffs in a post-Trump world?",
+      "title_zh": "后特朗普时代的贸易与关税走向何方？",
+      "guest_name": "Tom Cooney",
+      "guest_background": "资本集团国际政策顾问，长期研究美国贸易政策及其全球经济影响。",
+      "summary_points": [
+        "探讨了特朗普政府最后两年内美国贸易政策的演变轨迹，分析了关税政策的实际成效与未来走向。",
+        "结合中期选举后民主党势力的增长，评估了特朗普推行的关税政策能否在不友好的国会中存续。",
+        "展望了当特朗普离开白宫后，美国整体贸易政策的潜在变化及其对国际经贸格局的深远影响。"
+      ],
+      "tags": [
+        "美国贸易政策",
+        "关税",
+        "宏观政治经济"
+      ],
+      "link": "https://www.capitalgroup.com/global-disclosures.html"
+    },
     {
       "id": "a16z-show-1798110000",
       "source_id": "a16z-show",
@@ -2746,77 +2816,6 @@
         "科技趋势"
       ],
       "link": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive"
-    },
-    {
-      "id": "pragmatic-engineer-1796833622",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "Building a bare-metal cloud provider with 48 people: Railway",
-      "title_zh": "48人团队如何从零打造裸金属云服务商：专访 Railway 创始人 Jake Cooper",
-      "guest_name": "Jake Cooper",
-      "guest_background": "Railway 创始人兼 CEO，曾任职于 Uber，于 2020 年创立了增长迅速的云服务平台 Railway。",
-      "summary_points": [
-        "Railway 早期源于创始人对复杂 AWS 仪表盘的不满，最初旨在实现几秒钟内快速部署数据库的极简基础设施体验。",
-        "面对传统观点认为自建数据中心不经济的看法，Jake 通过精算发现其服务器投资回报周期仅需 2.5 个月，展现了极高的资金效率。",
-        "公司通过设计高度冗余的机架系统，成功实现了无现场工程师的远程数据中心运营，大幅降低了运维成本。",
-        "凭借专为问答和 AI 代理设计的知识库论坛，Railway 获得了极高的 AI 推荐率，目前平台上 70% 的用户均为 AI 代理。"
-      ],
-      "tags": [
-        "云服务",
-        "基础设施",
-        "创业"
-      ],
-      "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider"
-    },
-    {
-      "id": "a16z-show-1796832000",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "The Parts Bottlenecking American Manufacturing | Amca",
-      "title_zh": "美国制造业的瓶颈：重塑航空航天与国防核心零部件的可制造性",
-      "guest_name": "Jai Malik",
-      "guest_background": "Amca 的联合创始人兼首席执行官，致力于通过技术创新解决美国工业制造与供应链瓶颈。",
-      "summary_points": [
-        "美国工业的真正瓶颈往往不是工厂数量不足，而是那些几十年前设计、根本无法进行快速或大规模量产的陈旧零部件。",
-        "可制造性至关重要：通过重新设计关键的航空航天与国防零部件，使其更易于、更快且更便宜地制造，从而填补产能缺口。",
-        "Amca 创新性地将人工智能辅助工程与实地原型设计、测试及生产相结合，有效保存并传承了老龄化供应商群体的宝贵专业知识。",
-        "重振美国制造业需要软件、工厂、工程师和资本形成合力，多方协同共同推进工业现代化进程。"
-      ],
-      "tags": [
-        "美国制造",
-        "供应链",
-        "人工智能"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/the-parts-bottlenecking-american-manufacturing-amca-R74YhN8Y"
-    },
-    {
-      "id": "odd-lots-1796806800",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
-      "title_zh": "黄仁勋国会听证会背后的巨大影响与华盛顿对AI行业的审视",
-      "guest_name": "Jake Sherman",
-      "guest_background": "Punchbowl News的创始人，长期追踪美国国会政治与华盛顿动态的资深记者。",
-      "summary_points": [
-        "英伟达CEO黄仁勋及总法律顾问近期在华盛顿国会出席听证会，其前后表述的差异引发了立法者的高度关注。",
-        "国会对英伟达的持续审视标志着华盛顿对整个人工智能行业的监管力度正在显著加码。",
-        "节目同时探讨了民主党内部对伊朗战争的分歧、政府关门的可能性以及下一届国会的前景展望。"
-      ],
-      "tags": [
-        "人工智能",
-        "美国国会",
-        "科技监管"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/the-humongous-ramifications-of-the-jensen-hearings-in-dc"
     }
   ]
 }
