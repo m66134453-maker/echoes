@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-25 11:00",
+  "updated_at": "2026-12-25 19:28",
   "items": [
+    {
+      "id": "a16z-show-1798196400",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-25",
+      "title_en": "REPLAY: Inside Apple Software Design [2019]",
+      "title_zh": "苹果软件设计的幕后故事：早期iPhone团队如何攻克触屏键盘",
+      "guest_name": "Ken Kocienda",
+      "guest_background": "前苹果公司软件工程师，曾参与早期Safari及第一代iPhone的研发工作。",
+      "summary_points": [
+        "探讨了苹果团队如何通过精心设计，让在玻璃屏幕上打字的感觉变得自然流畅。",
+        "回顾了史蒂ブ·乔布斯领导下苹果软件开发的组织架构、工作习惯以及严苛的演示流程。",
+        "揭示了苹果高度保密的文化如何塑造了工程师之间的协作方式及产品设计决策。"
+      ],
+      "tags": [
+        "苹果",
+        "软件设计",
+        "产品创新"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM"
+    },
+    {
+      "id": "nbim-in-good-company-1798171200",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-25",
+      "title_en": "Henry Kravis: Building KKR, Lessons from Failed Deals and What Keeps Him Humble",
+      "title_zh": "对话KKR联合创始人Henry Kravis：私募股权的崛起、失败教训与长线投资哲学",
+      "guest_name": "Henry Kravis",
+      "guest_background": "全球顶尖私募股权巨头KKR的联合创始人兼联席执行主席，拥有五十年行业经验，见证并塑造了现代全球金融格局。",
+      "summary_points": [
+        "Henry Kravis回顾了KKR从三人创业到管理资产达8000亿美元的发展历程，强调了所有权文化和好奇心的重要性。",
+        "坦诚复盘了职业生涯中那些令人后悔的失败交易，探讨了如何从错误中汲取教训并保持长期的谦逊。",
+        "深入剖析了短期市场的诱惑与局限性，并前瞻性地探讨了人工智能（AI）对未来宏观经济的深远影响。"
+      ],
+      "tags": [
+        "私募股权",
+        "KKR",
+        "投资哲学"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/henry-kravis-building-kkr-lessons-from-failed-deals-and-what"
+    },
+    {
+      "id": "bloomberg-surveillance-1798129114",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "Bloomberg Surveillance TV: December 24th, 2026",
+      "title_zh": "彭博监控：2026年12月24日市场观察与财富管理前瞻",
+      "guest_name": "Cameron Dawson, Dan Skelly, Sarah Hunt",
+      "guest_background": "汇集了来自NewEdge Wealth、摩根士丹利财富管理以及Alpine Saxon Woods的顶尖投资策略与研究专家。",
+      "summary_points": [
+        "汇聚华尔街顶级投行与财富管理机构的高管，深入分析年末前后的全球金融市场走势。",
+        "探讨宏观经济基本面变化对资产配置的最新影响，为投资者提供专业的财富管理建议。",
+        "评估当前市场估值与潜在风险点，前瞻未来一段时间内大类资产的投资机会。"
+      ],
+      "tags": [
+        "宏观经济",
+        "财富管理",
+        "资产配置"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-24th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1798124143",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-24",
+      "title_en": "Markets Gain on AI Recovery; Santa Rally Momentum",
+      "title_zh": "市场因人工智能复苏而上涨，圣诞反弹行情持续发力",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 的资深节目主持人，长期追踪全球金融、经济与投资市场动态。",
+      "summary_points": [
+        "美股市场近期受到人工智能板块强劲复苏的带动而实现上涨，整体投资情绪向好。",
+        "分析师们探讨了当前的经济基本面与投资策略，并评估了年底“圣诞老人反弹”行情的持续动力。",
+        "多位来自华尔街顶级机构的策略师与投资专家共同做客节目，解析最新的宏观资产配置方向。"
+      ],
+      "tags": [
+        "人工智能",
+        "美股市场",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-gain-on-ai-recovery-santa-rally-momentum"
+    },
     {
       "id": "latent-space-1798140142",
       "source_id": "latent-space",
@@ -2721,101 +2813,6 @@
         "宏观经济"
       ],
       "link": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation"
-    },
-    {
-      "id": "richer-wiser-happier-1796864400",
-      "source_id": "richer-wiser-happier",
-      "source_name": "Richer, Wiser, Happier",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "TIP868: Nubank (NU): Mispriced Compounder or Credit Cycle Casualty? w/ Kyle Grieve & Shawn O'Malley",
-      "title_zh": "深度复盘巴西数字银行Nubank：是被低估的复利机器还是信贷周期的受害者？",
-      "guest_name": "Kyle Grieve 与 Shawn O'Malley",
-      "guest_background": "长期价值投资者，专注于企业深度基本面研究与投资组合管理。",
-      "summary_points": [
-        "Nubank在过去一年半中每股收益接近翻倍并新增超2000万客户，但股价表现停滞不前，引发投资者对其实际价值与增长潜力的重新审视。",
-        "节目深入剖析了Nubank的信贷质量、资金浮存金以及资本效率，探讨了巴西降息周期对其利润来源构成的潜在挑战与影响。",
-        "通过分析圣保罗普通用户的消费行为，评估了该银行长期盈利能力的护城河，并讨论了政府支付系统对其竞争地位带来的机遇或威胁。",
-        "两位嘉宾在公司治理问题上存在分歧，最终结合最新的估值模型对该股票做出了独立且严谨的投资组合决策评估。"
-      ],
-      "tags": [
-        "数字银行",
-        "美股投资",
-        "基本面研究"
-      ],
-      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5837724005.mp3"
-    },
-    {
-      "id": "bloomberg-surveillance-1796851922",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "Instant Reaction: Kevin Warsh on Fed Policy",
-      "title_zh": "美联储政策即时反应：凯文·沃尔什谈美联储货币政策与通胀",
-      "guest_name": "Kevin Warsh",
-      "guest_background": "美联储主席，前美联储理事及金融政策专家。",
-      "summary_points": [
-        "美联储主席凯文·沃尔什在最新政策决定后的新闻发布会上，将美国经济描述为“强劲且持久”的状态。",
-        "沃尔什强调通胀是美国家庭具有腐蚀性的负担，不仅在宏观经济层面有害，更严重侵蚀了民众的幸福感。",
-        "他进一步澄清并缓和了对通胀恶化的担忧，指出当前的通胀问题在于绝对水平过高，而非局势正在进一步恶化。"
-      ],
-      "tags": [
-        "美联储",
-        "货币政策",
-        "通胀"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/instant-reaction-kevin-warsh-on-fed-policy"
-    },
-    {
-      "id": "bloomberg-surveillance-1796845849",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "The Fed Decides: Fed Raises Rates & Projects More Hikes in 2027",
-      "title_zh": "美联储宣布加息并预计未来将继续收紧政策",
-      "guest_name": "Bloomberg Surveillance",
-      "guest_background": "彭博社旗下深度追踪全球宏观经济与金融市场的知名播客栏目。",
-      "summary_points": [
-        "美联储官员一致投票决定将基准联邦基金利率上调25个基点，目标区间升至4%至4.25%。",
-        "尽管面临总统唐纳德·特朗普关于降低借贷成本的要求，美联储仍选择加息以持续对抗顽固通胀。",
-        "最新声明显示，官员们坚信当前的政策行动将有助于推动通胀率按时回归至2%的目标水平。",
-        "点阵图与会后信号表明，为了应对通货膨胀压力，未来一年内可能还会有进一步的加息举措。"
-      ],
-      "tags": [
-        "美联储",
-        "加息",
-        "宏观经济"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/the-fed-decides-fed-raises-rates-projects-more-hikes-in-2027"
-    },
-    {
-      "id": "exponential-view-1796840091",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-09",
-      "title_en": "🔮 What would it take for orbital data centers to compete with Earth?",
-      "title_zh": "太空数据中心：能否与地球数据中心竞争，代价又是什么？",
-      "guest_name": "Exponential View",
-      "guest_background": "单人主讲 / 机构研究团队",
-      "summary_points": [
-        "随着AI算力需求暴涨及地面电网连接瓶颈加剧，太空数据中心凭借近乎无限的太阳能供给，正从科幻走向经济可行性探讨。",
-        "在黎明-黄昏轨道上，太空太阳能面板的发电效率可达地面同等设备的5到6倍，且无需支付高昂电费和等待数年的电网接入。",
-        "随着发射规模扩大和卫星数量达到百万级，规模效应将大幅拉低太空数据中心的部署成本，使其能够高效承载AI批处理等非实时任务。",
-        "尽管太空计算前景广阔，但也带来了卫星拥挤、轨道空间竞争以及上层大气中烧蚀铝污染等不可忽视的外部负面效应。"
-      ],
-      "tags": [
-        "太空数据中心",
-        "人工智能",
-        "科技趋势"
-      ],
-      "link": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive"
     }
   ]
 }

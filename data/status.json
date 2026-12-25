@@ -24,8 +24,8 @@
     "name": "The Pragmatic Engineer",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 7 篇/期",
-    "indexed_count": 7,
+    "message": "已接入 · 已索引 6 篇/期",
+    "indexed_count": 6,
     "site_url": "https://newsletter.pragmaticengineer.com/",
     "description": "从公司故事走向工程现场，理解团队如何把产品做出来。"
   },
@@ -133,9 +133,9 @@
     "id": "odd-lots",
     "name": "Odd Lots",
     "category": "investing",
-    "status": "ok",
-    "message": "已接入 · 已索引 8 篇/期",
-    "indexed_count": 8,
+    "status": "error",
+    "message": "已配置 · 本次连接失败",
+    "indexed_count": 0,
     "site_url": "https://www.bloomberg.com/oddlots",
     "description": "Bloomberg 财经播客，探讨金融市场、供应链与宏观微观结构。"
   },
@@ -154,8 +154,8 @@
     "name": "NBIM · In Good Company",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 4 篇/期",
-    "indexed_count": 4,
+    "message": "已接入 · 已索引 5 篇/期",
+    "indexed_count": 5,
     "site_url": "https://www.nbim.no/en/in-good-company/",
     "description": "Nicolai Tangen 主持，完整版与 Highlights 自动去重。"
   },
@@ -473,9 +473,9 @@
     "id": "bloomberg-surveillance",
     "name": "Bloomberg Surveillance",
     "category": "investing",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 26 篇/期",
+    "indexed_count": 26,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }
