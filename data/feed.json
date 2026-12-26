@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-25 19:28",
+  "updated_at": "2026-12-26 10:55",
   "items": [
+    {
+      "id": "odd-lots-1798189200",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-25",
+      "title_en": "Danny Meyer on What It Takes to Scale a Restaurant",
+      "title_zh": "餐饮传奇Danny Meyer谈如何打造与规模化持久的餐饮文化",
+      "guest_name": "Danny Meyer",
+      "guest_background": "知名餐饮人，Union Square Cafe与Shake Shack创始人，拥有四十年餐饮业运营与管理经验。",
+      "summary_points": [
+        "回顾了长达四十年的餐饮创业生涯，剖析了包括成功品牌Shake Shack与前瞻性餐厅Tabla在内的成败经验。",
+        "深入探讨了餐饮企业如何在纽约市这样竞争激烈的市场中生存并实现蓬勃发展。",
+        "分析了大萧条时期对纽约餐饮业产生的深远影响，并分享了Shake Shack国际化过程中的食材供应链管理经验。",
+        "分享了其在招聘员工时用以筛选优秀人才的核心面试问题与企业文化建设标准。"
+      ],
+      "tags": [
+        "餐饮创业",
+        "企业文化",
+        "商业规模化"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/danny-meyer-on-what-it-takes-to-scale-a-restaurant"
+    },
     {
       "id": "a16z-show-1798196400",
       "source_id": "a16z-show",
@@ -2790,29 +2814,6 @@
         "通胀数据"
       ],
       "link": "https://omny.fm/shows/bloomberg-surveillance/nvidia-warns-of-material-fines-inflation-data-in-focus"
-    },
-    {
-      "id": "odd-lots-1796893200",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
-      "title_zh": "彭博经济学如何打造追踪通胀的全新指数",
-      "guest_name": "Anna Wong",
-      "guest_background": "彭博社首席美国经济学家，领导团队开发了追踪美国通胀的“彭博价格项目（BPP）”。",
-      "summary_points": [
-        "彭博经济学团队推出了全新的通胀追踪指数——彭博价格项目（BPP），利用另类数据描绘出极为详细的经济价格趋势图谱。",
-        "BPP指数通过采集农业部调查、汽车交易、房屋租赁、软硬件采购等多元数据，能够精准识别经济中哪些板块过热或冷却。",
-        "节目探讨了BPP数据与官方CPI读数的差异、Hedonics（享乐质量调整）的奥秘，以及美国劳工统计局的当前现状。"
-      ],
-      "tags": [
-        "通胀追踪",
-        "另类数据",
-        "宏观经济"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation"
     }
   ]
 }

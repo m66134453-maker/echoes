@@ -133,9 +133,9 @@
     "id": "odd-lots",
     "name": "Odd Lots",
     "category": "investing",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 8 篇/期",
+    "indexed_count": 8,
     "site_url": "https://www.bloomberg.com/oddlots",
     "description": "Bloomberg 财经播客，探讨金融市场、供应链与宏观微观结构。"
   },
@@ -184,8 +184,8 @@
     "name": "Richer, Wiser, Happier",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 5 篇/期",
-    "indexed_count": 5,
+    "message": "已接入 · 已索引 4 篇/期",
+    "indexed_count": 4,
     "site_url": "https://www.theinvestorspodcast.com/richer-wiser-happier/",
     "description": "William Green 主持，对话传奇投资人，探索财富与人生智慧。"
   },
@@ -454,8 +454,8 @@
     "name": "Exponential View",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 10 篇/期",
-    "indexed_count": 10,
+    "message": "已接入 · 已索引 9 篇/期",
+    "indexed_count": 9,
     "site_url": "https://www.exponentialview.co/",
     "description": "Azeem Azhar 主持，探讨 AI 与指数级技术对经济与社会的影响。"
   },
@@ -474,8 +474,8 @@
     "name": "Bloomberg Surveillance",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 26 篇/期",
-    "indexed_count": 26,
+    "message": "已接入 · 已索引 24 篇/期",
+    "indexed_count": 24,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }
