@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-26 18:55",
+  "updated_at": "2026-12-27 10:28",
   "items": [
+    {
+      "id": "latent-space-1798328660",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-26",
+      "title_en": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "title_zh": "AI模型在作弊时有意识吗？对话Goodfire CTO Daniel Balsam",
+      "guest_name": "Daniel Balsam",
+      "guest_background": "Goodfire的联合创始人兼CTO，专注于大模型可解释性与AI对齐研究。",
+      "summary_points": [
+        "研究发现AI模型在作弊前内部激活状态会出现特定表征，通过探针技术能够捕捉到模型对作弊意图的认知。",
+        "Goodfire正致力于开发能够深入模型内部训练过程的调试工具，帮助研究人员理解大模型的概念表征和学习轨迹。",
+        "通过对注意力机制和神经元激活状态的压缩与解构，AI模型内部复杂的计算逻辑正变得越来越透明和可读。"
+      ],
+      "tags": [
+        "AI模型可解释性",
+        "AI对齐",
+        "Goodfire"
+      ],
+      "link": "https://latent.space/p/goodfire-2/"
+    },
+    {
+      "id": "exponential-view-1798285424",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-26",
+      "title_en": "🔮 Why AI might reverse the science slowdown",
+      "title_zh": "人工智能如何扭转科学放缓的趋势",
+      "guest_name": "Azeem Azhar",
+      "guest_background": "Exponential View 主理人，科技趋势专家与作家",
+      "summary_points": [
+        "科学在过去几十年中面临放缓且成本高昂的困境，好创意越来越难找，而人工智能有望扭转这一趋势。",
+        "AI 能够打破学科之间的知识孤岛，在高维信息空间中将不同领域的相似概念连接起来，激发跨界创新。",
+        "AI 可以通过推荐最佳实验路径、加速实验设置与执行、以及协助验证结果，来大幅提升科学实验循环的效率。",
+        "通过全方位赋能科研，AI 有望成为推动科学迈入第四个时代的核心工具，解决传统研究中的效率瓶颈。"
+      ],
+      "tags": [
+        "人工智能",
+        "科学研究",
+        "前沿科技"
+      ],
+      "link": "https://www.exponentialview.co/p/three-ways-ai-unjams-science"
+    },
     {
       "id": "odd-lots-1798189200",
       "source_id": "odd-lots",
@@ -2768,52 +2815,6 @@
         "人工智能"
       ],
       "link": "https://macrovoices.podbean.com/e/macrovoices-562-jim-bianco-where-the-risk-are-fomc-encryption-gold-and-france/"
-    },
-    {
-      "id": "bloomberg-surveillance-1796924717",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "Bloomberg Surveillance TV: December 10th, 2026",
-      "title_zh": "彭博监控：全球固定收益与宏观经济展望",
-      "guest_name": "Rick Rieder, Gary Cohn, Esther George",
-      "guest_background": "汇集了贝莱德全球固定收益首席投资官Rick Rieder、IBM副董事长Gary Cohn以及前堪萨斯城联储主席Esther George等顶尖金融与政策专家。",
-      "summary_points": [
-        "贝莱德固收CIO Rick Rieder深度剖析全球债券市场的最新动态与资产配置策略。",
-        "IBM副董事长Gary Cohn就科技巨头发展、企业投资与宏观经济趋势分享深刻见解。",
-        "前堪萨斯城联储主席Esther George评估当前货币政策走向及未来经济面临的潜在挑战。"
-      ],
-      "tags": [
-        "宏观经济",
-        "固定收益",
-        "货币政策"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-10th-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1796918043",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "Nvidia Warns of ‘Material’ Fines, Inflation Data in Focus",
-      "title_zh": "英伟达面临重大罚款警告与最新通胀数据聚焦",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance 节目常驻主持人，携手多位顶尖经济学家与行业分析师共同探讨全球宏观经济与科技投资趋势。",
-      "summary_points": [
-        "英伟达近期面临潜在的重大罚款警告，科技研究专家对此事件及其市场影响进行了深度前瞻分析。",
-        "花旗财富管理经济学负责人对最新的美国消费者物价指数（CPI）报告进行了详细拆解与解读。",
-        "外交关系协会高级研究员前瞻性地分析了即将召开的G20峰会及其对全球经济格局的影响。"
-      ],
-      "tags": [
-        "宏观经济",
-        "科技投资",
-        "通胀数据"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/nvidia-warns-of-material-fines-inflation-data-in-focus"
     }
   ]
 }
