@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-27 10:28",
+  "updated_at": "2026-12-27 19:05",
   "items": [
+    {
+      "id": "richer-wiser-happier-1798333200",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-27",
+      "title_en": "TIP872: Zoetis (ZTS): The World's Biggest Pet Drugmaker At 13 Times Earnings: Broken Moat Or Bargain? w/ Daniel Mahncke & Shawn O'Malley",
+      "title_zh": "深度解析全球最大宠物药企Zoetis：市盈率降至13倍，是护城河破碎还是价值投资良机？",
+      "guest_name": "Shawn O'Malley 与 Daniel Mahncke",
+      "guest_background": "《Richer, Wiser, Happier》播客节目常驻主讲人与投资研究团队。",
+      "summary_points": [
+        "动物保健行业成功避开了人类医药复杂且沉重的保险商和中间商环节，使其商业模式更具吸引力且更易于分析评估。",
+        "Zoetis面临多重打击，包括2026年竞争对手推出多款仿制药和同类替代品、关节炎注射液安全风波以及宠物主减少兽医访问。",
+        "尽管短期业绩受挫且估值大幅回调，但其在宠物肾病、癌症和心脏病等领域的研发管线依然构成了未来增长的重要潜力。",
+        "结合巴菲特和芒格的投资视角，探讨了当一家质地优良的企业市盈率跌至13倍时，它是否真正具备长期的投资价值。"
+      ],
+      "tags": [
+        "美股投资",
+        "宠物经济",
+        "价值投资"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6399746819.mp3"
+    },
+    {
+      "id": "exponential-view-1798355668",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-27",
+      "title_en": "🔮 The reads that shaped our 2026",
+      "title_zh": "塑造2026年的关键阅读：超级智能的本质、实验室的青春期与技术代价",
+      "guest_name": "Exponential View 团队",
+      "guest_background": "由知名科技作家 Azeem Azhar 领导的前沿科技与商业趋势研究机构。单人主讲 / 机构研究团队",
+      "summary_points": [
+        "回顾2026年的核心阅读与趋势，发现行业讨论重心已从年初的AGI转向更深层的超级智能形态及其带来的社会影响。",
+        "超级智能更可能是一种生态系统而非单一实体，表现为由多种专业模型、工具及人类互动构成的群体智能或共生智能。",
+        "随着AI技术进入青春期，头部AI实验室也正经历成长的阵痛，面临权力与制度成熟度脱节的严峻挑战。"
+      ],
+      "tags": [
+        "人工智能",
+        "超级智能",
+        "技术趋势"
+      ],
+      "link": "https://www.exponentialview.co/p/key-reads-2026"
+    },
     {
       "id": "latent-space-1798328660",
       "source_id": "latent-space",
@@ -2768,53 +2815,6 @@
         "创业投资"
       ],
       "link": "https://traffic.megaphone.fm/FRCH3127282474.mp3"
-    },
-    {
-      "id": "invest-like-the-best-1796907600",
-      "source_id": "invest-like-the-best",
-      "source_name": "Invest Like the Best",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
-      "title_zh": "深入AI前沿实验室：探寻如何教导模型像人类一样学习",
-      "guest_name": "Ben & Asher Spector",
-      "guest_background": "Flapping Airplanes创始人，兄弟二人带领23人团队致力于研究大幅提升AI模型数据效率的新方法。",
-      "summary_points": [
-        "Flapping Airplanes团队反对单纯依赖算力堆砌的 Scaling Law，认为当前AI模型的数据效率比人类低成千上万倍。",
-        "通过缩小模型与人类学习效率的差距，有望彻底解锁价值高达10万亿美元的机器人市场及相关产业应用。",
-        "节目深入探讨了他们如何利用megakernels技术榨取每一块GPU的极致算力，并围绕底层硬件来重新设计模型架构。",
-        "从麻省理工学院的学生孵化经历到创立前沿实验室，他们分享了如何通过聚集顶尖人才来押注AI的下一场技术革命。"
-      ],
-      "tags": [
-        "人工智能",
-        "技术创新",
-        "创业投资"
-      ],
-      "link": "https://colossus.com/episode/the-efficiency-frontier/"
-    },
-    {
-      "id": "macro-voices-1796926538",
-      "source_id": "macro-voices",
-      "source_name": "Macro Voices",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "MacroVoices #562 Jim Bianco: Where The Risk Are: FOMC, Encryption, Gold and France",
-      "title_zh": "MacroVoices第562期：Jim Bianco解析美联储降息预期、AI资本开支及全球地缘与债务风险",
-      "guest_name": "Jim Bianco",
-      "guest_background": "知名宏观经济分析师、Bianco Research创始人，长期致力于金融市场与宏观经济研究。",
-      "summary_points": [
-        "深入探讨美联储的利率前景与政策走向，分析当前宏观环境下的市场风险点与资产配置逻辑。",
-        "评估人工智能（AI）领域的巨额资本开支能否得到实际需求的支撑，剖析科技股投资的可持续性。",
-        "分析网络安全风险以及法国债务危机对全球金融市场与投资者信心的潜在冲击。"
-      ],
-      "tags": [
-        "宏观经济",
-        "美联储",
-        "人工智能"
-      ],
-      "link": "https://macrovoices.podbean.com/e/macrovoices-562-jim-bianco-where-the-risk-are-fomc-encryption-gold-and-france/"
     }
   ]
 }
