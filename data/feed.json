@@ -1,6 +1,122 @@
 {
-  "updated_at": "2026-12-28 10:46",
+  "updated_at": "2026-12-28 20:58",
   "items": [
+    {
+      "id": "a16z-show-1798455600",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-28",
+      "title_en": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+      "title_zh": "Mellody Hobson 与 Ben Horowitz 对谈：投资生涯与星球大战的智慧",
+      "guest_name": "Mellody Hobson",
+      "guest_background": "知名投资人，同时也是 Lucasfilm 创始人乔治·卢卡斯的配偶。",
+      "summary_points": [
+        "Mellody Hobson 在对谈中分享了她进入金融与投资领域的成长心路历程与早期职业发展路径。",
+        "结合当时的时代背景，探讨了她对宏观市场的独到观察以及作为投资人的思维方式演变。",
+        "从乔治·卢卡斯配偶的独特视角出发，延伸探讨了关于星球大战的相关文化话题。"
+      ],
+      "tags": [
+        "投资生涯",
+        "风险投资",
+        "星战文化"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU"
+    },
+    {
+      "id": "capital-allocators-1798448400",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-28",
+      "title_en": "Top 5 of 2026: #3: Paul Enright",
+      "title_zh": "2026年度最佳播客精选：Paul Enright谈股票投资框架与AI变革",
+      "guest_name": "Paul Enright",
+      "guest_background": "曾长期任职于著名对冲基金Viking，后担任Jain Global基本面股票董事长，在传统基本面机构和多经理人合伙制平台均有丰富投资经验。",
+      "summary_points": [
+        "Paul Enright基于在Viking和Jain Global的长期投资生涯，深入剖析了基本面投资与多经理人平台运作的核心逻辑。",
+        "探讨了顶尖股票投资人在不同机构模式下的决策框架，以及买方研究团队如何应对行业机制的变化。",
+        "详细分析了人工智能技术如何重塑股票研究流程，并对未来投研领域的人机协作趋势提出了独特见解。"
+      ],
+      "tags": [
+        "股票投资",
+        "对冲基金",
+        "人工智能与投研"
+      ],
+      "link": "https://tedseides.libsyn.com/top-5-of-2026-3-paul-enright"
+    },
+    {
+      "id": "odd-lots-1798448400",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-28",
+      "title_en": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+      "title_zh": "我们为何仍在向佩里·默林学习：纪念这位重塑货币观的经济学家",
+      "guest_name": "Odd Lots 主持人与特邀嘉宾",
+      "guest_background": "本期节目由 Odd Lots 主持人发起，邀请了 Iñaki Aldasoro、Brendan Greeley 和 Nathan Tankus 三位与佩里·默林深有渊源的学者与记者共同追忆。",
+      "summary_points": [
+        "深切悼念于十月意外离世的经济学家、历史学家与教授佩里·默林，回顾其生前对货币经济学界的深远影响。",
+        "默林生前曾多次做客 Odd Lots 节目，其独特的“货币视图”彻底改变了学术界和华尔街对货币本质的认知。",
+        "节目邀请了三位曾受其教导或与其共事的嘉宾，共同探讨默林留下的宝贵思想遗产及其在当代的现实意义。"
+      ],
+      "tags": [
+        "经济学",
+        "货币金融",
+        "人物纪念"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/why-were-still-learning-from-perry-mehrling-1959-2026"
+    },
+    {
+      "id": "exponential-view-1798457067",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-28",
+      "title_en": "🔮 Solar after sunset",
+      "title_zh": "太阳能日落之后：电池技术的超级周期与储能未来",
+      "guest_name": "Exponential View 团队",
+      "guest_background": "由 Azeem Azhar 领导的前沿科技与商业趋势研究机构，专注于人工智能、能源转型等宏观变革。",
+      "summary_points": [
+        "电池技术的成本下降曲线并非单一形态，六种主流储能技术由于化学性质和制造工艺的不同，其学习曲线和成本下降速度均不及太阳能。",
+        "不同电池技术在能量密度、循环寿命和转换效率之间存在权衡，例如铁空气电池适合长时储能但效率较低，而LFP电池则广泛应用于电网和电动车。",
+        "电网连接滞后和定制化变压器短缺是当前储能发展的显著人为瓶颈，而分布式光伏和电池系统的兴起正在绕过传统集中式电网的限制。",
+        "研究团队借助谷歌 Gemini 模型构建了全新的交互式电池模型，深入剖析不同储能技术的成本、市场适用性以及人工智能在其中的赋能作用。"
+      ],
+      "tags": [
+        "新能源",
+        "储能技术",
+        "人工智能"
+      ],
+      "link": "https://www.exponentialview.co/p/solar-after-sunset"
+    },
+    {
+      "id": "bloomberg-surveillance-1798455539",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-28",
+      "title_en": "BREAKING: Trump Strikes Cuba in Dramatic Escalation",
+      "title_zh": "突发：特朗普空袭古巴海军造船厂，地缘政治局势急剧升级",
+      "guest_name": "Jill Disis",
+      "guest_background": "彭博社执行主编（Managing Editor），长期关注并报道全球重大地缘政治与经济新闻。",
+      "summary_points": [
+        "美国对古巴哈瓦那的一处海军造船厂发动空袭，该设施被美方指控生产可威胁美国的空中和海上攻击无人机。",
+        "美国总统特朗普在社交媒体上证实了此次袭击，并警告古巴若采取反制措施将面临更猛烈的打击。",
+        "此次军事行动标志着特朗普第二任期内更加激进的外交政策进一步升级，引发了国内民主党议员的强烈警告与担忧。"
+      ],
+      "tags": [
+        "地缘政治",
+        "美古关系",
+        "特朗普外交"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/breaking-trump-strikes-cuba-in-dramatic-escalation"
+    },
     {
       "id": "richer-wiser-happier-1798333200",
       "source_id": "richer-wiser-happier",
@@ -2696,125 +2812,6 @@
         "风险管理"
       ],
       "link": "https://pscrb.fm/rss/p/rss.art19.com/episodes/501835f4-6244-4a7d-9856-0ac3595fd418.mp3?rss_browser=BAhJIgtTYWZhcmkGOgZFVA%3D%3D--e8daa48e4e049c2293a0ad1663b4a762c475e386"
-    },
-    {
-      "id": "capital-group-1796907600",
-      "source_id": "capital-group",
-      "source_name": "Capital Group · 资本集团",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "From rockets to data centers: The new economics of space",
-      "title_zh": "从火箭到数据中心：太空经济的全新投资逻辑",
-      "guest_name": "Andrei Muresianu",
-      "guest_background": "资本集团（Capital Group）股票分析师，专注于太空经济与近地技术领域的投资研究。",
-      "summary_points": [
-        "近地技术的快速发展推动了新一轮太空竞赛，蓬勃发展的太空经济正吸引着全球投资者的广泛关注。",
-        "太空基础设施的商业化应用正在加速，从轨道数据中心到卫星无线网络，催生了全新的经济形态与商业模式。",
-        "随着技术成熟与成本下降，太空不再只是科研探索的前沿，而是具备巨大商业价值与投资回报的新兴市场。"
-      ],
-      "tags": [
-        "太空经济",
-        "科技投资",
-        "轨道数据中心"
-      ],
-      "link": "https://www.capitalgroup.com/global-disclosures.html"
-    },
-    {
-      "id": "pragmatic-engineer-1796924176",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
-      "title_zh": "科技脉搏：Anthropic与微软联手遏制开源大模型？及后量子密码学与AI编码洞察",
-      "guest_name": "The Pragmatic Engineer 团队",
-      "guest_background": "专注于大型科技公司与初创企业趋势的深度研究与技术媒体团队。",
-      "summary_points": [
-        "Anthropic与微软正推动相关监管政策，试图通过立法限制开源AI大模型的发展，最终目标可能是彻底禁止开源模型，美国已起草相关的TRACE法案。",
-        "读者对“软件工厂”概念热烈讨论，普遍认为其形态多变，坚实的基础设施比以往任何时候都更容易构建且至关重要。",
-        "由于有报告称Anthropic和OpenAI取得了可能破解椭圆曲线密码学的重大突破，业界正面临向后量子密码学迁移的急迫需求。",
-        "《我的世界》创始人Notch在亲自体验AI辅助编程后，对AI的态度发生了转变，开始意识到其在编码上的能力与局限性。"
-      ],
-      "tags": [
-        "人工智能",
-        "开源模型",
-        "科技监管"
-      ],
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"
-    },
-    {
-      "id": "a16z-show-1796911500",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
-      "title_zh": "零人生物医药：AI如何彻底变革药物研发",
-      "guest_name": "Nicole Fitzgerald",
-      "guest_background": "Tacit Labs 联合创始人兼首席执行官，致力于探索利用人工智能实现端到端自主药物研发的前沿创新。",
-      "summary_points": [
-        "科学研究被认为是继语言、编程和数学之后，AI模型能力拓展的下一个重大前沿阵地。",
-        "实现全自动药物研发的关键不仅在于构建更好的生物学模型，更在于捕获科学家实际工作方式的数据，如设计实验和处理噪声证据。",
-        "Tacit Labs与OpenAI合作开发了LifeSciBench，正积极推动通往长周期科学智能代理的发展。",
-        "未来有望实现“零人生物医药”，使药物研发过程实现高度自主化并大幅降低成本。"
-      ],
-      "tags": [
-        "人工智能",
-        "生物医药",
-        "药物研发"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj"
-    },
-    {
-      "id": "20vc-1796886420",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "20VC: Jensen Huang Grilled By Senate: Can He Come Back? | OpenAI Spends $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Reportedly Off | Cyber Chaos Causes Bitcoin Meltdown",
-      "title_zh": "20VC周报：黄仁勋遭参议院质询、OpenAI支出达450亿美元及科技投资热点洞察",
-      "guest_name": "20VC",
-      "guest_background": "单人主讲 / 机构研究团队",
-      "summary_points": [
-        "黄仁勋近期遭到美国参议院质询，引发市场对英伟达未来监管风险与应对策略的广泛讨论与评估。",
-        "OpenAI在营收保持平稳的同时支出高达450亿美元，巨额资金消耗引发行业对其财务可持续性的严格审视。",
-        "Cognition以780亿美元估值完成30亿美元融资，显示出顶尖AI初创企业在资本市场仍受高度追捧。",
-        "Salesforce停止报告Agentforce的年度经常性收入后股价大跌10%，凸显投资者对SaaS巨头AI转型数据的高度敏感。"
-      ],
-      "tags": [
-        "人工智能",
-        "风险投资",
-        "科技财经"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown"
-    },
-    {
-      "id": "in-depth-first-round-1796927700",
-      "source_id": "in-depth-first-round",
-      "source_name": "In Depth · First Round",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "Disrupting the services model behind AI data | Tomer Cohen (Co-founder, CEO of David AI)",
-      "title_zh": "颠覆AI数据服务模式：David AI创始人Tomer Cohen谈语音AI与创业洞察",
-      "guest_name": "Tomer Cohen",
-      "guest_background": "David AI联合创始人兼CEO，曾任Scale AI幕僚长。",
-      "summary_points": [
-        "David AI选择标准化数据集而非定制服务模式，通过高性价比的产品避开红海定制服务的劳务陷阱。",
-        "Tomer认为当前涌现的大量AI数据初创公司多属于短期套利行为，难以构建长期持续的商业壁垒。",
-        "语音交互是AI触及全球数十亿用户的关键路径，而解决当前技术瓶颈将是实现大规模普及的核心。",
-        "在团队招聘和高管筛选上，David AI强调独特的“电梯测试”标准，并在激烈竞争中保持专注力。"
-      ],
-      "tags": [
-        "人工智能",
-        "语音AI",
-        "创业投资"
-      ],
-      "link": "https://traffic.megaphone.fm/FRCH3127282474.mp3"
     }
   ]
 }
