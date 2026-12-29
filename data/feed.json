@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-28 20:58",
+  "updated_at": "2026-12-29 12:37",
   "items": [
+    {
+      "id": "20vc-1798441620",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-28",
+      "title_en": "20VC: 2027 Predictions: Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Mag 7 Stock To Buy vs Short | Which Major Tech CEO Will Lose Their Job in 2027",
+      "title_zh": "20VC 聚焦：2027年科技与投资市场大预测",
+      "guest_name": "20VC 主持人",
+      "guest_background": "知名科技与风险投资播客 20VC 的主讲人，长期追踪全球科技巨头与初创企业发展趋势。",
+      "summary_points": [
+        "深入预测2027年科技领域的最大并购案、AI公司的估值涨跌以及可能离职的科技巨头CEO。",
+        "探讨IPO市场是否会在2027年迎来解冻期，以及科技股和七大巨头（Mag 7）的投资与做空选择。",
+        "分析AI Agent革命对传统SaaS行业的毁灭性冲击，以及人工智能对未来科技就业岗位的具体影响。"
+      ],
+      "tags": [
+        "科技预测",
+        "人工智能",
+        "风险投资"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027"
+    },
     {
       "id": "a16z-show-1798455600",
       "source_id": "a16z-show",
@@ -2789,29 +2812,6 @@
         "资产配置"
       ],
       "link": "https://rationalreminder.libsyn.com/how-fidelity-builds-its-factor-etfs-bobby-barnes-439"
-    },
-    {
-      "id": "ms-hard-lessons-1796878800",
-      "source_id": "ms-hard-lessons",
-      "source_name": "Morgan Stanley · Hard Lessons",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "Hard Lessons: Mike Arougheti",
-      "title_zh": "残酷的教训：迈克·阿鲁盖蒂谈逆势投资的艺术",
-      "guest_name": "Mike Arougheti",
-      "guest_background": "Ares Management的联合创始人兼首席执行官，曾在全球金融危机期间完成了私募信贷史上最具变革性的收购之一。",
-      "summary_points": [
-        "在做出逆势投资决策之前，必须做好充分的准备工作，这是应对市场不确定性和风险的基础保障。",
-        "回顾全球金融危机期间的颠覆性收购经验，阐述了如何在充满动荡的环境中精准把握投资时机。",
-        "深入探讨了机构投资者应如何在投资过程中坚定核心信念，以及在何种情况下应当果断选择退出。"
-      ],
-      "tags": [
-        "私募信贷",
-        "逆势投资",
-        "风险管理"
-      ],
-      "link": "https://pscrb.fm/rss/p/rss.art19.com/episodes/501835f4-6244-4a7d-9856-0ac3595fd418.mp3?rss_browser=BAhJIgtTYWZhcmkGOgZFVA%3D%3D--e8daa48e4e049c2293a0ad1663b4a762c475e386"
     }
   ]
 }
