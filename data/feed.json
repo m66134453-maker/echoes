@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-29 12:37",
+  "updated_at": "2026-12-29 20:23",
   "items": [
+    {
+      "id": "a16z-show-1798542000",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-29",
+      "title_en": "REPLAY: Designing a Culture of Reinvention [2020]",
+      "title_zh": "Netflix如何打造重塑自我的企业文化与管理哲学",
+      "guest_name": "Reed Hastings 与 Ben Horowitz",
+      "guest_background": "Reed Hastings 为 Netflix 联合创始人兼《No Rules Rules》作者；Ben Horowitz 为 a16z 联合创始人兼知名投资人。",
+      "summary_points": [
+        "Netflix 从邮寄 DVD 转型为流媒体及自制内容，展现了企业持续重塑自我的强大能力。",
+        "避免因每次犯错就增加新规则的管理陷阱，防止短期内提高效率却导致长期市场适应力下降。",
+        "高度重视员工自由、坦诚沟通与人才密度，构建能够在市场逼迫前主动变革的组织文化。"
+      ],
+      "tags": [
+        "企业文化",
+        "管理哲学",
+        "Netflix"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-designing-a-culture-of-reinvention-2020-bZn_U6zv"
+    },
+    {
+      "id": "capital-allocators-1798534800",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-29",
+      "title_en": "Top 5 of 2026: #2: Gavin Baker",
+      "title_zh": "2026年度最佳播客精选（二）：Gavin Baker谈投资研究与跨界基金管理",
+      "guest_name": "Gavin Baker",
+      "guest_background": "Atreides管理合伙人，长期深耕于科技与热门投资领域的顶尖投资人。",
+      "summary_points": [
+        "本次访谈跳过了对人工智能行业的泛泛而谈，将焦点完全集中在Gavin Baker的个人成长背景上。",
+        "深入探讨了其独特严谨的研究流程以及在实战中打磨出的投资组合构建策略。",
+        "详细剖析了管理一家跨界（Crossover）投资机构的实操经验与管理哲学。"
+      ],
+      "tags": [
+        "投资研究",
+        "资产配置",
+        "基金管理"
+      ],
+      "link": "https://tedseides.libsyn.com/top-5-of-2026-2-gavin-baker"
+    },
+    {
+      "id": "bloomberg-surveillance-1798464479",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-28",
+      "title_en": "Markets React to Cuba and Geopolitical Tensions",
+      "title_zh": "彭博监控：市场对古巴局势及地缘政治紧张局势的反应",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目主持人，长期追踪全球宏观经济、金融市场与地缘政治动态。",
+      "summary_points": [
+        "探讨了美国对古巴精准打击事件的最新进展，分析了地缘政治紧张局势对全球金融市场的直接冲击与长期影响。",
+        "Veda Partners联创Henrietta Treyz深入剖析了古巴冲突、美国芯片出口法案及美国外交政策的趋紧态势。",
+        "Infrastructure Capital Management首席执行官Jay Hatfield评估了美国宏观经济前景及美联储未来的货币政策走向。",
+        "Bullhorn劳动力研究负责人Lia Taniguchi分享了关于人工智能与美国劳动力市场交叉影响的最新调研发现。"
+      ],
+      "tags": [
+        "地缘政治",
+        "宏观经济",
+        "人工智能与劳动力"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-react-to-cuba-and-geopolitical-tensions"
+    },
     {
       "id": "20vc-1798441620",
       "source_id": "20vc",
@@ -2741,77 +2811,6 @@
         "地缘政治"
       ],
       "link": "https://omny.fm/shows/odd-lots/how-expropriation-is-creating-a-new-age-of-state-capitalism"
-    },
-    {
-      "id": "nbim-in-good-company-1796961600",
-      "source_id": "nbim-in-good-company",
-      "source_name": "NBIM · In Good Company",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-11",
-      "title_en": "Friday Wrap-Up: Europe's Strengths and Succession Planning",
-      "title_zh": "周五复盘：欧洲企业的优势、赴美发展及接班人规划",
-      "guest_name": "Nicolai Tangen 与 Marthe Skaar",
-      "guest_background": "Nicolai Tangen 为挪威央行投资管理公司（NBIM）CEO，Marthe Skaar 为该机构通信与外部关系负责人。",
-      "summary_points": [
-        "探讨了为何众多欧洲本土企业倾向于选择美国作为业务增长的主战场，并剖析了欧洲在全球市场中真正的核心优势所在。",
-        "结合本周的市场动态，深入分析了当前网络安全风险对资本市场和企业运营带来的潜在影响与挑战。",
-        "分享了基金内部的管理动态，重点聚焦于团队建设、人才发展以及高管的接班人规划等组织核心议题。",
-        "节目最后由主持人分享了个人夏季阅读的书单推荐，为听众提供轻松的跨界启发与阅读指引。"
-      ],
-      "tags": [
-        "欧洲经济",
-        "企业管理",
-        "风险投资"
-      ],
-      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/friday-wrap-up-europes-strengths-and-succession-planning"
-    },
-    {
-      "id": "latent-space-1796939510",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "title_zh": "深入 Lovable：百亿美金“氛围编程”机器背后的工程实践",
-      "guest_name": "Fabian Hedin",
-      "guest_background": "Lovable 联合创始人兼 CTO，致力于探索 AI 驱动的软件开发与“氛围编程”的工程落地。",
-      "summary_points": [
-        "探讨了为什么 Lovable 的第一个多智能体系统反而让产品变得更糟，以及团队如何在多智能体协作与代码质量评估中找到平衡。",
-        "介绍了产品中的 Drafts 功能如何允许用户同时尝试多个开发方向，并通过技术创新显著降低了预览和运行时的内存开销。",
-        "剖析了目前 AI 生成应用容易千篇一律的痛点，并展望了未来 AI 智能体自主完成公司注册等更复杂的业务流程。"
-      ],
-      "tags": [
-        "AI编程",
-        "软件工程",
-        "大模型应用"
-      ],
-      "link": "https://latent.space/p/lovable/"
-    },
-    {
-      "id": "rational-reminder-1796898600",
-      "source_id": "rational-reminder",
-      "source_name": "Rational Reminder",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-10",
-      "title_en": "How Fidelity Builds its Factor ETFs (Bobby Barnes) | #439",
-      "title_zh": "富达投资是如何构建因子ETF的？",
-      "guest_name": "Bobby Barnes",
-      "guest_background": "曾任美国宇航局（NASA）电气工程师，现任富达投资（Fidelity Investments）量化指数解决方案主管。",
-      "summary_points": [
-        "量化投资与基本面投资并非对立，而是高度互补的，结合两者的优势能够实现世界级的资产管理。",
-        "因子表现的底层驱动力并非传统的风险溢价，而是企业的盈利惊喜和预测修正带来的基本面变化。",
-        "通过多维度指标科学衡量价值，并将量化模型与行业基本面研究深度结合，从而有效避免投资组合中的隐性风险。",
-        "在构建策略时，资产配置者应当清晰了解自己所承担的实际风险敞口，并在单因子与多因子策略之间进行权衡。"
-      ],
-      "tags": [
-        "量化投资",
-        "因子策略",
-        "资产配置"
-      ],
-      "link": "https://rationalreminder.libsyn.com/how-fidelity-builds-its-factor-etfs-bobby-barnes-439"
     }
   ]
 }
