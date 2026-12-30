@@ -1,6 +1,122 @@
 {
-  "updated_at": "2026-12-30 11:28",
+  "updated_at": "2026-12-30 19:47",
   "items": [
+    {
+      "id": "a16z-show-1798628400",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "REPLAY: Straight Outta Compton, The Interview [2015]",
+      "title_zh": "直面康普顿：N.W.A.传奇乐队与电影背后的创作故事",
+      "guest_name": "Ben Horowitz 与 Ice Cube 等主创团队",
+      "guest_background": "Ben Horowitz 为 a16z 联合创始人，本期对话传奇说唱组合 N.W.A. 成员 Ice Cube、导演 F. Gary Gray 及核心演员。",
+      "summary_points": [
+        "深入探讨了将传奇说唱组合 N.W.A. 的真实故事搬上大银幕的幕后创作过程与心路历程。",
+        "回顾了塑造了该音乐组合的洛杉矶本土文化背景以及深厚的时代印记。",
+        "展现了这群改变流行音乐与文化的艺术家们背后的执着追求与强大驱动力。"
+      ],
+      "tags": [
+        "流行文化",
+        "电影创作",
+        "音乐历史"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-straight-outta-compton-the-interview-2015-xCz5OZFo"
+    },
+    {
+      "id": "business-breakdowns-1798628400",
+      "source_id": "business-breakdowns",
+      "source_name": "Business Breakdowns",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "Rogo: Investing Superintelligence - [Business Breakdowns, EP.251]",
+      "title_zh": "解密Rogo：投资银行业如何实现人工智能超级智能",
+      "guest_name": "Gabe Stengel",
+      "guest_background": "Rogo的联合创始人兼首席执行官，致力于为投资银行和投资机构构建能够替代初级银行家日常工作的AI模型。",
+      "summary_points": [
+        "Rogo专注于服务大型银行的交易撮合者，通过构建数据房间和合规系统等大模型实验室不涉足的领域来实现差异化竞争。",
+        "垂直领域AI的关键在于底层架构和系统对接而非单纯的模型智能，审计合规性比绝对准确性更为重要。",
+        "公司计划从传统的按坐席收费模式转型为基于实际业务成果的定价模式，并应对模型计算成本带来的短期负毛利率挑战。"
+      ],
+      "tags": [
+        "人工智能",
+        "投资银行",
+        "垂直AI"
+      ],
+      "link": "https://colossus.com/episode/building-investing-superintelligence/"
+    },
+    {
+      "id": "nbim-in-good-company-1798603200",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "Verizon CEO: The Turnaround, Going AI-Native and the Cowboy Work Ethic",
+      "title_zh": "Verizon首席执行官：公司转型、AI原生战略与牛仔工作伦理",
+      "guest_name": "Dan Schulman",
+      "guest_background": "Verizon现任首席执行官，长期担任公司董事会成员，拥有丰富的高管领导经验与行业洞察。",
+      "summary_points": [
+        "Verizon在经历长达五年的市场份额流失后，通过深入改变缓慢的企业文化，由长期担任董事的Dan Schulman接任CEO并推动业务全面转向。",
+        "公司确立了全面拥抱AI的战略目标，不仅致力于成为AI原生企业，还将人工智能深度应用于网络安全防御等核心业务场景。",
+        "探讨了应对SpaceX等强大竞争对手的战略考量，并分享了其注重胜利的领导力方法、从以色列格斗术中领悟到的谦逊以及牛仔工作伦理。",
+        "向年轻人提出了不要过度规划职业生涯的诚恳建议，强调顺应变化与保持实干的重要性。"
+      ],
+      "tags": [
+        "Verizon",
+        "人工智能",
+        "企业转型"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/verizon-ceo-the-turnaround-going-ai-native-and-the-cowboy-wo"
+    },
+    {
+      "id": "exponential-view-1798619453",
+      "source_id": "exponential-view",
+      "source_name": "Exponential View",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "🔮 What to watch in the AI economy in 2027",
+      "title_zh": "2027年人工智能经济发展趋势预测",
+      "guest_name": "Exponential View",
+      "guest_background": "专注于科技与未来趋势研究的知名科技播客与媒体机构。",
+      "summary_points": [
+        "展望2027年人工智能经济的核心演变，分析未来几年技术发展对商业模式和产业格局产生的深远影响。",
+        "探讨AI基础设施、算力需求以及大模型在各垂直行业落地时可能面临的瓶颈与突破机遇。",
+        "前瞻未来劳动力市场、生产力变革以及伴随人工智能深度普及而产生的新兴经济形态。"
+      ],
+      "tags": [
+        "人工智能",
+        "未来经济",
+        "科技趋势"
+      ],
+      "link": "https://www.exponentialview.co/p/ai-economy-2027"
+    },
+    {
+      "id": "latent-space-1798581426",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-29",
+      "title_en": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "title_zh": "计算的未来是一场对话：Kwindla Hultman Kramer谈语音AI与实时交互",
+      "guest_name": "Kwindla Hultman Kramer",
+      "guest_background": "Daily联合创始人兼Deepgram开源负责人，长期专注于实时音视频通信与语音AI技术开发。",
+      "summary_points": [
+        "实时语音AI的核心挑战在于延迟，目标是将首个答案Token的响应时间控制在1.5秒以内，这对现有的大多数高精度模型提出了极大的性能考验。",
+        "语音交互与文本编码代理不同，无法通过暂停来压缩上下文，因此必须在架构设计上完美应对实时对话中的各种突发中断与噪声干扰。",
+        "构建优秀的语音对话系统不仅需要突破语音转语音与传统管道架构的限制，还要综合考虑全球网络基础设施及终端用户的真实听觉体验。"
+      ],
+      "tags": [
+        "人工智能",
+        "语音交互",
+        "软件工程"
+      ],
+      "link": "https://latent.space/p/dailygram/"
+    },
     {
       "id": "invest-like-the-best-1798549200",
       "source_id": "invest-like-the-best",
@@ -2694,122 +2810,6 @@
         "宏观经济"
       ],
       "link": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk"
-    },
-    {
-      "id": "20vc-1797059220",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-12",
-      "title_en": "20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook | How to Close Bigger Deals & Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory",
-      "title_zh": "如何在不到12个月内实现1亿美元ARR：Factory的顶级企业销售策略与高绩效团队打造指南",
-      "guest_name": "Marcello Gallo",
-      "guest_background": "Factory的首席营收官（CRO），曾任Sigma和Moveworks的CRO，拥有卓越的企业级AI公司销售增长操盘经验。",
-      "summary_points": [
-        "Factory在短短11个月内凭借为全球大型企业提供AI编程助手实现1亿美元ARR，其核心在于极具侵略性且高效的企业销售策略。",
-        "销售管理的核心逻辑包括：取消佣金上限以激励大单交易、避免迷信虚假流水（Raw Pipeline）、以及如何通过深度客户对话重塑预测模型。",
-        "顶尖企业销售代表往往能通过精细化运营单一大客户实现数百万美元营收，而严苛的销售训练营和独特的面试问题是筛选与培养精英的关键。"
-      ],
-      "tags": [
-        "企业级销售",
-        "AI初创公司",
-        "营收增长"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory"
-    },
-    {
-      "id": "exponential-view-1797052467",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-12",
-      "title_en": "🔥 The bad news years of artificial intelligence",
-      "title_zh": "人工智能的“坏消息年份”：为什么AI的危害会先于红利到达",
-      "guest_name": "Azeem Azhar",
-      "guest_background": "Exponential View 创始人、《Exponential》一书作者，长期专注科技趋势与社会变革研究。",
-      "summary_points": [
-        "人工智能带来的负面冲击比预期更快，网络攻击、就业挤压和系统性风险等危害将在技术红利全面兑现之前集中爆发。",
-        "由于技术演进速度远超社会制度的适应能力，“指数鸿沟”将引发严重的恐惧风险，即对潜在伤害的担忧本身就会造成社会机能的损耗。",
-        "AI带来的经济收益在初期往往分配不均，普通企业疲于应对安全威胁，普通民众也可能在技术重组期经历类似“恩格斯暂停”的工资停滞阶段。",
-        "通过动态模型推演显示，如果不加干预，普通家庭可能需要等待数十年才能感受到收益大于危害，因此政策引导和风险控制至关重要。"
-      ],
-      "tags": [
-        "人工智能",
-        "科技趋势",
-        "社会风险"
-      ],
-      "link": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
-    },
-    {
-      "id": "bloomberg-surveillance-1797069600",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-12",
-      "title_en": "Chanos Warns of 'AI-Victims' Amid Nvidia Fallout; Private Credit's 'Reckoning'",
-      "title_zh": "吉姆·查诺斯警告人工智能受害者风险与私募信贷的清算时刻",
-      "guest_name": "Jim Chanos 与 Alexis Crow",
-      "guest_background": "Jim Chanos 为知名空头投资者、Chanos & Company 创始人；Alexis Crow 为普华永道美国合伙人兼首席经济学家。",
-      "summary_points": [
-        "传奇空头投资者吉姆·查诺斯指出，在英伟达引发的市场波动背后，已经开始浮现出一批‘人工智能受害者’。",
-        "节目深入探讨了私募信贷市场当前面临的潜在风险与即将到来的‘清算时刻’，引发对宏观经济信贷周期的担忧。",
-        "结合普华永道首席经济学家Alexis Crow的洞察，全面评估了当前全球宏观经济环境下的金融市场脉搏。"
-      ],
-      "tags": [
-        "人工智能",
-        "私募信贷",
-        "宏观经济"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-money/chanos-warns-of-ai-victims-amid-nvidia-fallout-private-credits-reckoning"
-    },
-    {
-      "id": "bloomberg-surveillance-1797008687",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-11",
-      "title_en": "Bloomberg Surveillance TV: December 11th, 2026",
-      "title_zh": "彭博监测：多资产策略、宏观经济与高盛零售分析",
-      "guest_name": "Barbara Reinhard 等",
-      "guest_background": "汇亚投资管理多资产策略与解决方案首席投资官 Barbara Reinhard、ADP 首席经济学家 Nela Richardson 及高盛分析师 Brooke Roach。",
-      "summary_points": [
-        "汇亚投资管理的 Barbara Reinhard 探讨了当前复杂市场环境下的多资产投资策略与资产配置方案。",
-        "ADP 首席经济学家 Nela Richardson 分析了最新的宏观经济走势以及 ESG 领域的关键指标。",
-        "高盛分析师 Brooke Roach 就零售与消费行业的发展趋势及投资机会带来了专业解读。"
-      ],
-      "tags": [
-        "宏观经济",
-        "资产配置",
-        "行业分析"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-11th-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1797002296",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-11",
-      "title_en": "Stocks Halt AI-Led Rout; Oil Plunge Sinks Yields",
-      "title_zh": "美股暂缓由人工智能引发的抛售，油价暴跌拉低美债收益率",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance 节目常驻主持人，长期追踪全球金融、宏观经济与投资市场动态。",
-      "summary_points": [
-        "美股市场暂停了近期由人工智能板块主导的抛售潮，市场情绪出现阶段性缓和。",
-        "原油价格的大幅下挫带动了全球债券收益率走低，通胀预期与宏观经济走势受关注。",
-        "多位行业专家与投资人就英伟达最新动态、国际权益市场波动及G20与印度增长发表见解。"
-      ],
-      "tags": [
-        "美股市场",
-        "宏观经济",
-        "人工智能"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/stocks-halt-ai-led-rout-oil-plunge-sinks-yields"
     }
   ]
 }
