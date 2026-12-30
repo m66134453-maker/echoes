@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-29 20:23",
+  "updated_at": "2026-12-30 11:28",
   "items": [
+    {
+      "id": "invest-like-the-best-1798549200",
+      "source_id": "invest-like-the-best",
+      "source_name": "Invest Like the Best",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-29",
+      "title_en": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+      "title_zh": "对话Max Levchin：PayPal黑帮传奇、Affirm的创业哲学与人工智能的盲点",
+      "guest_name": "Max Levchin",
+      "guest_background": "Affirm创始人兼首席执行官，曾联合创立PayPal并被誉为硅谷“PayPal黑帮”核心成员之一。",
+      "summary_points": [
+        "Affirm在运营十五年后已发放约两千亿美元贷款且坚持不收滞纳金，旨在打破传统信贷行业靠惩罚客户盈利的弊端。",
+        "公司内部设立了被称作海军陆战队的志愿者工程师小团队，专门攻克那些对其他人而言过于高风险或诡异创新项目。",
+        "探讨了PayPal当年乐于招聘那些准备离职创业的人才的文化，并分析了阻碍潜在创业者的因素以及AI可能带来的改变。"
+      ],
+      "tags": [
+        "金融科技",
+        "创业哲学",
+        "人工智能"
+      ],
+      "link": "https://colossus.com/episode/return-on-ideas/"
+    },
+    {
+      "id": "bloomberg-surveillance-1798563600",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-29",
+      "title_en": "Bloomberg Surveillance TV: December 29th, 2026",
+      "title_zh": "彭博监测：年末全球宏观经济、拉丁美洲市场展望与能源情报分析",
+      "guest_name": "Drew Pettit, Rafael Ch, Dr. Amrita Sen",
+      "guest_background": "汇聚了Roundhill Financial首席投资策略师、Signum Global Advisors高级分析师及Energy Aspects市场情报总监等多位专业领域的权威专家。",
+      "summary_points": [
+        "节目邀请了多位顶级金融与能源机构的专家，深入剖析了年末全球宏观经济走势与未来投资机遇。",
+        "Roundhill Financial首席投资策略师Drew Pettit分享了关于当前美股市场与资产配置的核心投资策略。",
+        "Signum Global Advisors高级分析师Rafael Ch重点解读了拉丁美洲及新兴市场的政治经济风险与机遇。",
+        "Energy Aspects市场情报总监Dr. Amrita Sen评估了全球能源市场的最新供需动态及地缘政治影响。"
+      ],
+      "tags": [
+        "宏观经济",
+        "投资策略",
+        "能源市场"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-29th-2026"
+    },
     {
       "id": "a16z-show-1798542000",
       "source_id": "a16z-show",
@@ -2763,54 +2810,6 @@
         "人工智能"
       ],
       "link": "https://omny.fm/shows/bloomberg-surveillance/stocks-halt-ai-led-rout-oil-plunge-sinks-yields"
-    },
-    {
-      "id": "a16z-show-1796986800",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-11",
-      "title_en": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
-      "title_zh": "AI模型与实际工作之间的缺失层：访Benedict Evans与Steven Sinofsky",
-      "guest_name": "Benedict Evans 与 Steven Sinofsky",
-      "guest_background": "Benedict Evans为知名科技分析师，Steven Sinofsky为前微软高管及风投合伙人，两人长期深入洞察科技与AI行业发展趋势。",
-      "summary_points": [
-        "当前AI模型虽然发展迅猛，但大众使用仍停留在表面且频率较低，广泛但浅层的应用之间存在巨大差距。",
-        "基础大模型有演变为商品化基础设施的趋势，仅仅给每位员工分发一个聊天机器人并不能改变企业的工作方式。",
-        "下一代伟大公司的机遇可能就隐藏在填补AI模型与实际落地工作之间的“缺失层”之中。",
-        "讨论涵盖了智能代理编程、AI资本支出、就业变革以及从自动化现有工作流转向发明全新工作方式的趋势。"
-      ],
-      "tags": [
-        "人工智能",
-        "科技投资",
-        "企业转型"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ"
-    },
-    {
-      "id": "odd-lots-1796979600",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-11",
-      "title_en": "How Expropriation Is Creating a New Age of State Capitalism",
-      "title_zh": "资产没收与新时代国家资本主义：专访历史学家Nicholas Mulder",
-      "guest_name": "Nicholas Mulder",
-      "guest_background": "历史学家，著有《The Age of Confiscation: Making and Taking Property in the Creation of the Modern World》。",
-      "summary_points": [
-        "荷兰政府以保护关键技术为由接管中国所有的半导体公司Nexperia，凸显了当前地缘政治下国家对资产的所有权干预。",
-        "历史学家Nicholas Mulder指出，没收和征用资产一直是国家建设和经济发展中不可或缺的长期国策工具。",
-        "现代地缘政治竞争加速了没收主义的蔓延，不仅针对地缘对手，也常用于本国公民的资产处置。",
-        "当资产没收能够促进资本的重新分配与有效配置时，它在历史上并不总是一个完全负面的经济现象。"
-      ],
-      "tags": [
-        "国家资本主义",
-        "资产没收",
-        "地缘政治"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/how-expropriation-is-creating-a-new-age-of-state-capitalism"
     }
   ]
 }

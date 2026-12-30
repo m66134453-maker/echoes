@@ -13,9 +13,9 @@
     "id": "latent-space",
     "name": "Latent Space",
     "category": "tech",
-    "status": "ok",
-    "message": "已接入 · 已索引 8 篇/期",
-    "indexed_count": 8,
+    "status": "error",
+    "message": "已配置 · 本次连接失败",
+    "indexed_count": 0,
     "site_url": "https://www.latent.space/",
     "description": "从模型能力到真实产品，关注构建、部署与使用中的问题。"
   },
@@ -94,8 +94,8 @@
     "name": "Invest Like the Best",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 2 篇/期",
-    "indexed_count": 2,
+    "message": "已接入 · 已索引 3 篇/期",
+    "indexed_count": 3,
     "site_url": "https://www.colossus.com/",
     "description": "Colossus 官方栏目，拆解顶级投资人与商业领袖的思维框架。"
   },
@@ -154,8 +154,8 @@
     "name": "NBIM · In Good Company",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 5 篇/期",
-    "indexed_count": 5,
+    "message": "已接入 · 已索引 4 篇/期",
+    "indexed_count": 4,
     "site_url": "https://www.nbim.no/en/in-good-company/",
     "description": "Nicolai Tangen 主持，完整版与 Highlights 自动去重。"
   },
@@ -164,8 +164,8 @@
     "name": "Rational Reminder",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 3 篇/期",
-    "indexed_count": 3,
+    "message": "已接入 · 已索引 2 篇/期",
+    "indexed_count": 2,
     "site_url": "https://rationalreminder.ca/",
     "description": "Ben Felix 与 Cameron Passmore 主持，基于学术证据的理性投资。"
   },
@@ -473,9 +473,9 @@
     "id": "bloomberg-surveillance",
     "name": "Bloomberg Surveillance",
     "category": "investing",
-    "status": "ok",
-    "message": "已接入 · 已索引 24 篇/期",
-    "indexed_count": 24,
+    "status": "error",
+    "message": "已配置 · 本次连接失败",
+    "indexed_count": 0,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }
