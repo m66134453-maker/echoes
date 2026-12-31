@@ -1,6 +1,99 @@
 {
-  "updated_at": "2026-12-31 11:39",
+  "updated_at": "2026-12-31 20:11",
   "items": [
+    {
+      "id": "a16z-show-1798714800",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]",
+      "title_zh": "塑造文化与影响力：传奇设计师 Dapper Dan 的时尚传奇",
+      "guest_name": "Dapper Dan",
+      "guest_background": "哈雷姆传奇时尚设计师，以将奢侈品标志融入定制街头服饰闻名，并最终与 Gucci 达成官方合作。",
+      "summary_points": [
+        "Dapper Dan 深入洞察哈雷姆社区顾客的个性化着货需求，通过重构奢侈品 Logo 开创了高街时尚的先河。",
+        "他在对话中分享了敏锐捕捉市场趋势、在遭遇挫折后重建商业帝国的宝贵经验。",
+        "从最初的地下定制品牌到最终获得主流奢侈品牌 Gucci 的认可并展开官方合作，完成了独特的商业蜕变。"
+      ],
+      "tags": [
+        "时尚设计",
+        "街头文化",
+        "商业复兴"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-making-culture-making-influence-dapper-dan-2019-PdLaX77N"
+    },
+    {
+      "id": "odd-lots-1798707600",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+      "title_zh": "传奇美联储观察家Lou Crandall的44年职业生涯回顾与洞察",
+      "guest_name": "Lou Crandall",
+      "guest_background": "Wrightson ICAP首席经济学家，长期出版极具影响力的周报《Money Market Observer》，拥有44年货币市场研究经验。",
+      "summary_points": [
+        "Lou Crandall回顾了其长达44年的货币市场研究生涯，分享了他在美联储观察领域的传奇经历与深刻见解。",
+        "探讨了20世纪80年代保罗·沃尔克主政时期美联储的发展历程，以及中央银行制度的演变过程。",
+        "分析了几十年间货币市场运作方式的巨大变革，并回顾了其职业生涯中经历过的最惊险时刻。"
+      ],
+      "tags": [
+        "美联储",
+        "货币市场",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career"
+    },
+    {
+      "id": "macro-voices-1798714800",
+      "source_id": "macro-voices",
+      "source_name": "Macro Voices",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "MacroVoices #565 Vincent Deluard: French Debt Crisis--Existential Threat to the EU?",
+      "title_zh": "宏观之声第565期：法国债务危机与欧盟生存威胁",
+      "guest_name": "Vincent Deluard",
+      "guest_background": "StoneX机构研究员，资深宏观经济学家，长期关注全球债务周期与地缘政治风险。",
+      "summary_points": [
+        "美国经济增长预计将在2027年因财政刺激消退和股市财富效应逆转而放缓，且市场缺乏美联储兜底预期。",
+        "法国债务危机构成了欧盟的潜在生存威胁，核心风险集中在利息成本超过经济增速以及2027年总统大选的不确定性。",
+        "法德两国可能达成某种大妥协，即通过养老金改革来换取欧元走弱，以缓解欧洲经济与能源层面的压力。",
+        "在投资布局上，建议增持美债、现金与医疗健康板块，并采取做空欧元、做多日元及韩元等亚洲货币的交易策略。"
+      ],
+      "tags": [
+        "宏观经济",
+        "欧洲债务危机",
+        "全球资产配置"
+      ],
+      "link": "https://macrovoices.podbean.com/e/macrovoices-565-vincent-deluard-french-debt-crisis-existential-threat-to-the-eu/"
+    },
+    {
+      "id": "rational-reminder-1798713000",
+      "source_id": "rational-reminder",
+      "source_name": "Rational Reminder",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "Saving and Spending for a Better Life | #442",
+      "title_zh": "为了美好生活而储蓄与消费：打破传统理财的迷思",
+      "guest_name": "Ben Felix, Cameron Passmore, Dan Bortolotti",
+      "guest_background": "Ben Felix 为 Rational Reminder 主持人，携手 PWL Capital 首席执行官 Cameron Passmore 及投资组合经理 Dan Bortolotti 共同探讨个人财务规划。",
+      "summary_points": [
+        "挑战传统的固定10%-15%储蓄率规则，结合诺贝尔奖得主的生活周期假说，探讨如何在人生不同阶段平衡储蓄与消费。",
+        "指出年轻时将资金投入体验、教育和基础安全比单纯过早强制储蓄更符合学术理论与真实心理学。",
+        "基于实证研究分析如何将金钱从自动驾驶式的状态消费转向购买时间、体验以及对亲友和慈善的馈赠，从而真正提升幸福感。"
+      ],
+      "tags": [
+        "个人理财",
+        "生活周期模型",
+        "幸福感与消费"
+      ],
+      "link": "https://rationalreminder.libsyn.com/saving-and-spending-for-a-better-life-442"
+    },
     {
       "id": "richer-wiser-happier-1798678800",
       "source_id": "richer-wiser-happier",
@@ -24,6 +117,30 @@
         "企业估值"
       ],
       "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8748269319.mp3"
+    },
+    {
+      "id": "pragmatic-engineer-1798647097",
+      "source_id": "pragmatic-engineer",
+      "source_name": "The Pragmatic Engineer",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "Creating your own luck in the tech industry with swyx",
+      "title_zh": "如何在科技行业创造个人运气：swyx 的职业成长与“工程化”好运指南",
+      "guest_name": "Shawn “swyx” Wang",
+      "guest_background": "知名科技播客主持人、AI Engineer 联合创始人，曾通过“公开学习”成功转型为软件工程师。",
+      "summary_points": [
+        "科技行业的运气并非完全随机，可以通过建立特定的习惯和思维模型来主动“工程化”并扩大个人的“运气表面积”。",
+        "坚持“公开学习”（Learn in Public），通过撰写博客、做演讲和输出学习废气等方式，能让你的努力被行业内的关键人物看到。",
+        "采用“齿轮”理论看待学习阶段，在不同的认知深度灵活切换角色，从探索者最终成长为深入挖掘的专家。",
+        "主动出击去“捡起大咖们放下的话题”，积极跟进并拓展新技术与新动态，这是获得行业英雄关注的最简途径之一。"
+      ],
+      "tags": [
+        "职业发展",
+        "人工智能",
+        "个人成长"
+      ],
+      "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech"
     },
     {
       "id": "latent-space-1798670731",
@@ -235,6 +352,30 @@
         "科技趋势"
       ],
       "link": "https://www.exponentialview.co/p/ai-economy-2027"
+    },
+    {
+      "id": "bloomberg-surveillance-1798550916",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-29",
+      "title_en": "Market Fallout from Cuba Strike",
+      "title_zh": "古巴军事行动的市场余波与2027年投资展望",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance栏目资深主持人，长期追踪全球宏观经济、金融市场与地缘政治动态。",
+      "summary_points": [
+        "美国对古巴的军事打击引发市场震动，专家分析其可能产生的次生风险与对全球供应链的深远影响。",
+        "尽管地缘政治冲突对金融市场造成扰动，但实体经济表现出较强韧性，受到的直接经济冲击或相对有限。",
+        "多位投资专家前瞻2027年资产配置，评估了在军事行动背景下股票市场的走势以及风险资产的应对策略。",
+        "VC风险投资机构负责人分享了对2027年风险投资行业的展望，探讨在动荡宏观环境下的创新机遇。"
+      ],
+      "tags": [
+        "地缘政治",
+        "市场展望",
+        "宏观经济"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/market-fallout-from-cuba-strike"
     },
     {
       "id": "latent-space-1798581426",
@@ -2669,146 +2810,6 @@
         "独立游戏开发"
       ],
       "link": "https://syntax.fm/1063"
-    },
-    {
-      "id": "exponential-view-1797255715",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "📈 Monday data: How is AI changing who gets a first interview?",
-      "title_zh": "周一数据：人工智能是如何改变初次面试机会获取的？",
-      "guest_name": "Exponential View",
-      "guest_background": "单人主讲 / 机构研究团队",
-      "summary_points": [
-        "自2023年以来，入门级岗位的求职难度显著增加，初级求职者面临更激烈的竞争。",
-        "最新研究表明，人工智能技术的大规模应用是导致这一现象的重要原因之一。",
-        "求职者利用人工智能自动化生成求职申请文件，导致招聘端收到大量同质化材料。"
-      ],
-      "tags": [
-        "人工智能",
-        "就业市场",
-        "职场趋势"
-      ],
-      "link": "https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who"
-    },
-    {
-      "id": "bloomberg-surveillance-1797269286",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "Bloomberg Surveillance TV: December 14th, 2026",
-      "title_zh": "彭博监控：美股策略、科技政策与芬兰地缘政治展望",
-      "guest_name": "Abigail Yoder 等",
-      "guest_background": "汇丰证券美股策略师、卡托研究所高级科技政策研究员及芬兰总统等多位嘉宾共同探讨热点议题。",
-      "summary_points": [
-        "摩根大通美国股票策略师Abigail Yoder深入解析了当前美股市场的策略布局与未来走势预测。",
-        "卡托研究所高级科技政策研究员Jennifer Huddleston探讨了前沿科技政策的发展方向与监管挑战。",
-        "芬兰总统亚历山大·斯图布就地缘政治局势及国际外交关系发表了重要看法。"
-      ],
-      "tags": [
-        "美股策略",
-        "科技政策",
-        "地缘政治"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-14th-2026"
-    },
-    {
-      "id": "bloomberg-surveillance-1797260360",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "G20 and Markets",
-      "title_zh": "G20峰会前瞻与市场回调分析：复苏、圣诞行情及2027年经济展望",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance栏目资深主持人，长期追踪全球金融、宏观经济与投资市场动态。",
-      "summary_points": [
-        "Federated Hermes全球股票首席投资官Steve Chiavarone探讨了近期市场回撤行情，并评估了圣诞节前后出现反弹行情的可能性。",
-        "野村证券美国财富业务负责人Milissa Hutchinson复盘了近期的市场抛售潮，并总结了投资者从中获得的核心经验。",
-        "摩根士丹利高级经济学家Sarah Wolfe分享了2027年宏观经济展望，并指出千禧一代的实际财富状况可能超出了他们的预期。"
-      ],
-      "tags": [
-        "宏观经济",
-        "全球市场",
-        "投资策略"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/g20-and-markets"
-    },
-    {
-      "id": "20vc-1797232020",
-      "source_id": "20vc",
-      "source_name": "20VC",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund | Why Tripling Revenue Is No Longer Enough | Why Tranched Rounds are a Ponzi Scheme | Are Moats Dead in AI & Is Kingmaking Real with Peter Specht",
-      "title_zh": "深入欧洲顶级VC Creandum：AI时代的护城河、分阶段融资骗局与SaaS的未来",
-      "guest_name": "Peter Specht",
-      "guest_background": "欧洲知名早期风投机构Creandum的合伙人，曾投资Spotify、Bolt、Black Forest Labs等知名企业，拥有Google与贝恩咨询背景。",
-      "summary_points": [
-        "在当前的风险投资市场中，企业每年营收实现三倍增长已不再足够，VC对创业公司的预期标准正在发生显著变化。",
-        "分阶段融资轮次（Tranched Rounds）被指责为风险投资领域最大的庞氏骗局，反映了早期估值机制的某种异化。",
-        "AI时代传统的商业护城河是否已经失效，以及风投机构在激烈竞争中如何争夺并赢得最优质的创业标的。",
-        "面对2021年密集投资的大量SaaS公司，整个行业正在集体思考未来的出路与资产退出策略。"
-      ],
-      "tags": [
-        "风险投资",
-        "人工智能",
-        "初创企业"
-      ],
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht"
-    },
-    {
-      "id": "capital-allocators-1797238800",
-      "source_id": "capital-allocators",
-      "source_name": "Capital Allocators",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "Both Sides of the LP-GP Relationship – Dan Rasmussen & Lisa Murray (EP.532)",
-      "title_zh": "LP与GP关系的双向视角：对话Dan Rasmussen与Lisa Murray",
-      "guest_name": "Dan Rasmussen 与 Lisa Murray",
-      "guest_background": "Dan Rasmussen是Verdad Advisers创始人，其姐姐Lisa Murray现任Ewing Marion Kauffman Foundation首席投资官。",
-      "summary_points": [
-        "深入探讨了机构出资人（LP）与基金管理人（GP）之间的复杂关系，分析了出资人如何真正了解并评估基金经理。",
-        "Dan Rasmussen提出将募资视为“精准匹配”而非“说服对方”的理念，重新审视了募资过程中的核心逻辑。",
-        "围绕滚动锁定期（rolling locks）等条款的争论展开讨论，并探讨了主动投资与被动投资的策略博弈。",
-        "结合Dan对私募股权的长斯批判与Lisa对管理人选择的实践视角，全面剖析了私募股权投资的现状与未来。"
-      ],
-      "tags": [
-        "LP与GP关系",
-        "私募股权",
-        "投资管理"
-      ],
-      "link": "https://tedseides.libsyn.com/both-sides-of-the-lp-gp-relationship-dan-rasmussen-lisa-murray-ep532"
-    },
-    {
-      "id": "odd-lots-1797238800",
-      "source_id": "odd-lots",
-      "source_name": "Odd Lots",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "Lina Khan on the Right Way to Regulate AI",
-      "title_zh": "莉娜·汗谈人工智能的正确监管之道与城市经济发展",
-      "guest_name": "莉娜·汗 (Lina Khan)",
-      "guest_background": "曾任美国联邦贸易委员会（FTC）主席，现任纽约市经济发展局主席，长期专注于科技反垄断与经济政策研究。",
-      "summary_points": [
-        "莉娜·汗探讨了当前人工智能领域的正确监管方式，剖析了AI作为美国经济主导力量所带来的机遇与潜在风险。",
-        "回顾了她在FTC任职期间的工作成果及反垄断理念在当前环境下的验证，并分享了她如何引导纽约市的经济发展优先事项。",
-        "深入讨论了AI泡沫破裂对更广泛的宏观经济而言究竟会带来负面冲击还是积极的矫正作用。"
-      ],
-      "tags": [
-        "人工智能监管",
-        "科技反垄断",
-        "宏观经济"
-      ],
-      "link": "https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai"
     }
   ]
 }
