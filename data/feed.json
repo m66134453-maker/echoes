@@ -1,6 +1,148 @@
 {
-  "updated_at": "2026-12-30 19:47",
+  "updated_at": "2026-12-31 11:39",
   "items": [
+    {
+      "id": "richer-wiser-happier-1798678800",
+      "source_id": "richer-wiser-happier",
+      "source_name": "Richer, Wiser, Happier",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "TIP873: Axon Enterprise (AXON): 50% Drawdown on a Monopoly! w/ Daniel Mahncke & Shawn O’Malley",
+      "title_zh": "Axon Enterprise深度剖析：垄断巨头股价暴跌50%的投资机会与风险",
+      "guest_name": "Daniel Mahncke 与 Shawn O’Malley",
+      "guest_background": "长期关注科技与成长股的专业投资研究员与播客主讲人。",
+      "summary_points": [
+        "Axon从早期的泰瑟枪单品起步，成功构建了集武器、执法记录仪和证据管理软件于一体的强大生态护城河，实现了全美警察部门的深度绑定与业务垄断。",
+        "公司营收连续四年实现超30%的高速增长，合同订单规模庞大，且商业模式成功向高黏性的订阅服务转型，欧洲市场及无人机制造商Skydio的战略投资打开了全新增长空间。",
+        "尽管业务增长迅猛且拥有垄断地位，但高额的员工股票薪酬导致营业利润率极低，股东很难真正分享到公司成功的红利。",
+        "经过估值测算，虽然Axon具备强大的商业壁垒，但当前的内在价值与价格要求仍存在不确定性，因此研究团队选择将其列入观察名单而非直接买入。"
+      ],
+      "tags": [
+        "美股投资",
+        "商业模式",
+        "企业估值"
+      ],
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8748269319.mp3"
+    },
+    {
+      "id": "latent-space-1798670731",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "title_zh": "AI 代理如何重塑美国医疗体系：访 Commure 联合创始人兼 CTO Dhruv Parthasarathy",
+      "guest_name": "Dhruv Parthasarathy",
+      "guest_background": "Commure 联合创始人兼 CTO，曾共同创立家用血细胞计数设备与医疗计费公司 Athelas（于 2023 年与 Commure 合并）。",
+      "summary_points": [
+        "Commure 的 AI 代理目前已承担了 70% 的保险申诉编写与发送工作，甚至开始直接与保险公司的 AI 代理进行通话交互。",
+        "美国医疗计费极其繁琐，保险公司常故意少付或无故拒赔 15% 到 20% 的索赔，这导致独立诊所经营困难并加速向大型医院系统合并。",
+        "优化首轮索赔的准确率比自动化后续追索电话具有更高的商业价值，未来小型诊所可以通过优秀的软件工具大幅降低行政管理成本。",
+        "随着技术演进，AI 使得糟糕的工程决策代价更高，而前沿部署工程（Forward Deployed Engineering）在医疗等复杂场景中将长期存在。"
+      ],
+      "tags": [
+        "AI代理",
+        "医疗科技",
+        "医疗计费"
+      ],
+      "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+    },
+    {
+      "id": "all-in-1798661100",
+      "source_id": "all-in",
+      "source_name": "All-In Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+      "title_zh": "All-In播客2026年度最佳评选与对美国轰炸古巴事件的反应",
+      "guest_name": "All-In Podcast 主持人团队",
+      "guest_background": "由硅谷四位知名投资人 Chamath Palihapitiya、Jason Calacanis、David Sacks 和 David Friedberg 共同主持的科技与商业播客。",
+      "summary_points": [
+        "节目开篇讨论了近期发生的美国轰炸古巴事件，四位主持人对此发表了各自的立场与尖锐观点。",
+        "深入回顾与评选了2026年度商业与政治领域的最大赢家、最大输家以及最大意外事件。",
+        "盘点并颁发了年度重大突破、最佳CEO、最佳新科技、最佳黑马、最佳翻盘以及最佳迷因等多个奖项。",
+        "从宏观政治、商业趋势与前沿科技等多个维度，对过去一年进行了深度总结与辛辣点评。"
+      ],
+      "tags": [
+        "科技投资",
+        "年度盘点",
+        "地缘政治"
+      ],
+      "link": "https://allinchamathjason.libsyn.com/all-ins-2026-bestie-awards-and-reactions-to-the-us-bombing-cuba"
+    },
+    {
+      "id": "capital-allocators-1798621200",
+      "source_id": "capital-allocators",
+      "source_name": "Capital Allocators",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "Top 5 of 2026: #1: Bobby Jain",
+      "title_zh": "2026年度最佳播客第五期回顾：专访Jain Global创始人Bobby Jain",
+      "guest_name": "Bobby Jain",
+      "guest_background": "Jain Global的创始人兼CEO，曾将其基金业务并入行业巨头Millennium。",
+      "summary_points": [
+        "探讨了Bobby Jain旗下多经理人对冲基金（Pod Shop）的架构设计与运作逻辑。",
+        "深入分析了对冲基金行业中至关重要的风险管理策略及其执行标准。",
+        "剖析了当前顶尖资产管理机构之间对于稀缺投资人才的白热化竞争格局。"
+      ],
+      "tags": [
+        "对冲基金",
+        "风险管理",
+        "资产管理"
+      ],
+      "link": "https://capitalallocators.com"
+    },
+    {
+      "id": "bloomberg-surveillance-1798650000",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "Bloomberg Surveillance TV: December 30th, 2026",
+      "title_zh": "彭博监控：2026年12月30日市场展望与政策前瞻",
+      "guest_name": "Sarah Kunst, Jeannette Lowe, Isabelle Freidheim",
+      "guest_background": "汇聚了Cleo Capital董事总经理Sarah Kunst、Strategas Securities政策研究董事总经理Jeannette Lowe以及Athena Capital创始人兼CEO Isabelle Freidheim等多位行业领袖。",
+      "summary_points": [
+        "探讨了年末宏观市场的最新动态，重点关注政策走向对投资布局的深远影响。",
+        "风险投资与私募股权领袖分享了对初创企业融资环境及科技创新趋势的最新观察。",
+        "政策研究专家剖析了即将到来的监管政策变化及其对资本市场的潜在冲击。"
+      ],
+      "tags": [
+        "宏观经济",
+        "风险投资",
+        "政策研究"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-30th-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1798643641",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-30",
+      "title_en": "Markets, Minutes, and AI Hack Concerns",
+      "title_zh": "彭博观察：市场动向、美联储纪要与人工智能黑客事件担忧",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance 节目常驻主持人，长期追踪全球宏观经济、金融市场与投资趋势。",
+      "summary_points": [
+        "探讨了谷歌AI系统遭遇重大黑客攻击事件对市场及相关科技巨头变现策略产生的潜在影响。",
+        "分析了美联储会议纪要的预期走势，以及交易员如何对2027年初的利率加息预期进行定价。",
+        "展望了2027年广告经济的发展趋势，并评估了网络安全事件对谷歌AI概览商业化的冲击。",
+        "聚焦中小企业市场情绪、K型经济走势以及当前消费者的实际支出表现。"
+      ],
+      "tags": [
+        "宏观经济",
+        "人工智能",
+        "美联储政策"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-minutes-and-ai-hack-concerns"
+    },
     {
       "id": "a16z-show-1798628400",
       "source_id": "a16z-show",
@@ -2667,149 +2809,6 @@
         "宏观经济"
       ],
       "link": "https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai"
-    },
-    {
-      "id": "a16z-show-1797159600",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-13",
-      "title_en": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
-      "title_zh": "计算的五个世界：Tim Roughgarden 谈 P 与 NP 问题及 AI 时代的密码学",
-      "guest_name": "Tim Roughgarden",
-      "guest_background": "a16z Frontier 研究负责人，普林斯顿大学计算机科学教授兼高等研究院数学学院教授。",
-      "summary_points": [
-        "探讨了人工智能是否会破解互联网加密这一热点担忧，打破了非黑即白的零和博弈悲观论调。",
-        "借助计算机科学家 Russell Impagliazzo 提出的“五个世界”理论框架，系统分析了计算复杂性理论在 AI 和密码学中的现实应用。",
-        "深入浅出地解释了 P 对 NP 这一千禧年难题，并评估了我们在算法与密码学进展之间实现双赢的机遇与局限性。",
-        "结合理论与实践，为理解当前 AI 与量子计算大背景下的技术演进提供了一个清晰且理性的思维模型。"
-      ],
-      "tags": [
-        "人工智能",
-        "密码学",
-        "计算机理论"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU"
-    },
-    {
-      "id": "richer-wiser-happier-1797123600",
-      "source_id": "richer-wiser-happier",
-      "source_name": "Richer, Wiser, Happier",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-13",
-      "title_en": "RWH075: What I Learned In 2026 w/ William Green",
-      "title_zh": "回顾与前瞻：威廉·格林分享2026年从巴菲特及顶尖投资人身上学到的核心投资与人生智慧",
-      "guest_name": "William Green",
-      "guest_background": "知名畅销书作家，长期深度研究沃伦·巴菲特及全球顶尖投资者的投资哲学与生活智慧。",
-      "summary_points": [
-        "探讨了巴菲特与芒格如何通过长期坚定持有伟大企业的赢家股份，在资本市场获得巨大成功。",
-        "结合伯克希尔董事克里斯·戴维斯的亲历见闻，揭示了公司独特的资本主义文化与董事会内幕。",
-        "总结了传奇风投家迈克尔·莫里茨对盖茨和马斯克等卓越创始人的洞察，探讨了极致专注的双面性。",
-        "剖析了顶尖投资者在经历金融灾难或职业挑战后如何通过重塑自我与改变行为习惯来实现成功转型。"
-      ],
-      "tags": [
-        "价值投资",
-        "巴菲特",
-        "商业智慧"
-      ],
-      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC7262329181.mp3"
-    },
-    {
-      "id": "exponential-view-1797150659",
-      "source_id": "exponential-view",
-      "source_name": "Exponential View",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-13",
-      "title_en": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
-      "title_zh": "人工智能的六种未来、太空计算成本以及2028年超人类AI的可能性",
-      "guest_name": "Azeem Azhar",
-      "guest_background": "Exponential View创始人，科技趋势专家及畅销书作家，长期关注并研究人工智能对经济与社会的深远影响。",
-      "summary_points": [
-        "人工智能的负面冲击往往以机器的速度迅速到来，而收益的显现则受限于机构变革的缓慢步伐，两者之间存在显著的时间差。",
-        "在最悲观的情景下，普通家庭可能需要等待长达29年才能看到AI带来的净收益，即使采取积极的政策干预也需要15年。",
-        "基于Anthropic内部数据与经济学家的建模，超人类AI最早可能在2028年底到来，但这高度取决于AI自身参与研发的反馈强度。",
-        "随着算力成本和资本投入的增加，未来几年内AI将具备完成人类一年半工作量的高级任务能力，资本或将成为唯一的自然刹车。"
-      ],
-      "tags": [
-        "人工智能",
-        "未来趋势",
-        "科技投资"
-      ],
-      "link": "https://www.exponentialview.co/p/ev-614"
-    },
-    {
-      "id": "wealthtrack-1797091306",
-      "source_id": "wealthtrack",
-      "source_name": "WEALTHTRACK",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-12",
-      "title_en": "Understanding Warren Buffett’s Unique Investment and Management Approach",
-      "title_zh": "理解沃伦·巴菲特的独特投资与管理方法",
-      "guest_name": "劳伦斯·坎宁安",
-      "guest_background": "沃伦·巴菲特研究专家、合作者，获得了巴菲特的授权出版《巴菲特致股东的信》第九版也是最终版。",
-      "summary_points": [
-        "劳伦斯·坎宁安获得沃伦·巴菲特授权，即将出版《巴菲特致股东的信》第九版也是最终版，为公众呈现完整的投资智慧。",
-        "深入探讨了数十年来巴菲特年度股东信中所蕴含的核心投资理念，揭示了其长期战胜市场的底层逻辑。",
-        "总结并剖析了巴菲特在企业管理和资本配置方面的独特方法，为现代投资者和管理者提供了宝贵的实操经验。"
-      ],
-      "tags": [
-        "沃伦·巴菲特",
-        "价值投资",
-        "企业管理"
-      ],
-      "link": "https://wealthtrack.com/theclassicbuffetapproach2026/?utm_source=rss&utm_medium=rss&utm_campaign=theclassicbuffetapproach2026"
-    },
-    {
-      "id": "a16z-show-1797073200",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-12",
-      "title_en": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
-      "title_zh": "如果超级智能属于每一个人：Prime Intellect的开放式AI愿景",
-      "guest_name": "Vincent Weisser",
-      "guest_background": "Prime Intellect的联合创始人兼首席执行官，致力于构建开源的超级智能基础设施与智能体。",
-      "summary_points": [
-        "探讨了如何通过去中心化的基础设施和智能体，让超级智能服务于个人、公司和国家，而非由单一实体垄断。",
-        "预测未来的超级智能将从自我改进的智能体社会中涌现，而不是依赖单一的“神级模型”。",
-        "强调开放与多元化的技术路线能够显著加速科学发现，并确保人类在未来技术演进中的自主权和积极愿景。"
-      ],
-      "tags": [
-        "人工智能",
-        "超级智能",
-        "开源AI"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ"
-    },
-    {
-      "id": "all-in-1797040140",
-      "source_id": "all-in",
-      "source_name": "All-In Podcast",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-12",
-      "title_en": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-      "title_zh": "全员播客：Anthropic的华盛顿博弈、开源AI监管风暴与宏观经济风险",
-      "guest_name": "All-In Podcast 主持人团队",
-      "guest_background": "由科技投资界知名投资人（Chamath Palihapitiya、Jason Calacanis、David Sacks、David Friedberg）组成的常驻主讲团队。",
-      "summary_points": [
-        "深入探讨了开源大模型与闭源模型在算力消耗和市场使用率上的激烈竞争与发展趋势。",
-        "分析了Anthropic在华盛顿的政策影响力以及潜在的开源限制政策可能带来的巨大负面冲击。",
-        "剖析了英伟达推出的端到端合规与芯片追踪商业新模式，以及数据中心和国家安全领域的双标现象。",
-        "评估了当前的宏观经济形势，包括美联储再次加息引发的经济衰退风险以及AI领域的债务传染隐患。"
-      ],
-      "tags": [
-        "人工智能",
-        "开源模型",
-        "科技监管",
-        "宏观经济"
-      ],
-      "link": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk"
     }
   ]
 }
