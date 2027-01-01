@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-31 20:11",
+  "updated_at": "2027-01-01 11:44",
   "items": [
+    {
+      "id": "latent-space-1798753060",
+      "source_id": "latent-space",
+      "source_name": "Latent Space",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "title_zh": "创造运气与潜在空间：对话Gergely Orosz及2026年度回顾",
+      "guest_name": "Gergely Orosz",
+      "guest_background": "知名科技播客与时事通讯《The Pragmatic Engineer》的作者，专注于软件工程行业洞察。",
+      "summary_points": [
+        "探讨了软件开发中的“运气”概念，分析了从盲目运气到磁性运气的四种类型以及如何通过公开学习与持续交付来主动创造机遇。",
+        "回顾了AI工程领域的崛起过程，包括投入4万美元购入域名、举办黑客松以及定义AI工程师这一新兴职业角色的历程。",
+        "总结了Latent Space播客在过去几年的高速增长与年度高光内容，涵盖从大模型技术、代码评审变革到生物学GPU应用等核心话题。",
+        "展望了2027年的科技与AI发展趋势，强调了在构建内容与产品的过程中保持一线实操和前瞻性思考的重要性。"
+      ],
+      "tags": [
+        "软件工程",
+        "人工智能",
+        "年度回顾"
+      ],
+      "link": "https://latent.space/p/2026-recap/"
+    },
+    {
+      "id": "capital-group-1798722000",
+      "source_id": "capital-group",
+      "source_name": "Capital Group · 资本集团",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "2027 Outlook",
+      "title_zh": "资本集团2027年全球经济与市场展望",
+      "guest_name": "Martin Romo 与 Pramod Atluri",
+      "guest_background": "Martin Romo 为资本集团首席投资官，Pramod Atluri 为资本集团投资经理，两人共同探讨全球经济与市场趋势。",
+      "summary_points": [
+        "探讨了人工智能发展故事当前所处的阶段，分析了技术演进对全球经济与各行业带来的深远影响与实际落地进展。",
+        "深入剖析了当前市场极端集中化现象所带来的潜在风险，并评估了其对多元化投资组合的安全边际与韧性要求。",
+        "前瞻性地评估了未来通货膨胀率与利率的走势高度，为应对宏观经济的不确定性提供了投资组合调整策略。"
+      ],
+      "tags": [
+        "宏观经济",
+        "人工智能",
+        "投资展望"
+      ],
+      "link": "https://www.capitalgroup.com/global-disclosures.html"
+    },
+    {
+      "id": "lex-fridman-1798759878",
+      "source_id": "lex-fridman",
+      "source_name": "Lex Fridman Podcast",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "title_zh": "人工智能如何破解密码学与网络安全：专访传奇密码学专家布鲁斯·施奈尔",
+      "guest_name": "Bruce Schneier",
+      "guest_background": "传奇密码学专家、安全专家，著有《Applied Cryptography》与《A Hacker’s Mind》等经典著作，研究系统安全性超过30年。",
+      "summary_points": [
+        "探讨了人工智能技术对现代密码学、加密机制以及网络安全的巨大冲击与潜在破坏风险。",
+        "深入分析了国家安全局（NSA）的权力边界、秘密黑客工具、大规模监控以及对个人隐私的威胁。",
+        "对未来几年的加密技术趋势、密码管理、比特币以及硬件软件后门等安全议题进行了深刻预测。"
+      ],
+      "tags": [
+        "密码学",
+        "网络安全",
+        "人工智能"
+      ],
+      "link": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier"
+    },
+    {
+      "id": "bloomberg-surveillance-1798736400",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "Bloomberg Surveillance TV: December 31st, 2026",
+      "title_zh": "2026年12月31日彭博监视节目：市场展望、航空动态与科技投资前沿",
+      "guest_name": "Cameron Dawson, Sean Cudahy, Dan Ives",
+      "guest_background": "汇集了来自NewEdge Wealth的首席投资官Cameron Dawson、The Points Guy资深航空记者Sean Cudahy，以及Yorkville Ives & Co.高级董事总经理Dan Ives。",
+      "summary_points": [
+        "NewEdge Wealth首席投资官Cameron Dawson深入分析了宏观经济走势及年末资产配置策略。",
+        "航空领域资深记者Sean Cudahy分享了民航业的最新动态、供应链挑战与行业发展趋势。",
+        "科技投资专家Dan Ives探讨了科技板块的核心投资机会、市场估值及未来创新驱动力。"
+      ],
+      "tags": [
+        "宏观经济",
+        "科技投资",
+        "航空市场"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-31st-2026"
+    },
+    {
+      "id": "bloomberg-surveillance-1798726268",
+      "source_id": "bloomberg-surveillance",
+      "source_name": "Bloomberg Surveillance",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2026-12-31",
+      "title_en": "Markets Wrap 2026",
+      "title_zh": "2026年市场复盘与新年前瞻：波动性、能源价格与资产配置",
+      "guest_name": "Tom Keene & Paul Sweeney",
+      "guest_background": "Bloomberg Surveillance栏目资深主持人，长期追踪全球宏观经济、金融市场与投资动态。",
+      "summary_points": [
+        "NewEdge Wealth首席投资官Cam Dawson回顾了2026年充满波动的市场行情，并对新一年的投资预期进行了前瞻性分析。",
+        "Tortoise Capital Advisors投资组合经理Rob Thummel分析了由于伊朗潜在地缘冲突引发的能源价格上涨及其市场影响。",
+        "Yacktman Asset Management合伙人Molly Pieroni探讨了在日益加剧的市场波动中如何进行有效的个股挑选。",
+        "Hoya Capital Real Estate首席投资官David Auerbach分享了美国房地产市场指南及房产指数的调仓策略。"
+      ],
+      "tags": [
+        "宏观经济",
+        "资产配置",
+        "市场展望"
+      ],
+      "link": "https://omny.fm/shows/bloomberg-surveillance/markets-wrap-2026"
+    },
     {
       "id": "a16z-show-1798714800",
       "source_id": "a16z-show",
@@ -2693,123 +2810,6 @@
         "基础设施"
       ],
       "link": "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J"
-    },
-    {
-      "id": "invest-like-the-best-1797339600",
-      "source_id": "invest-like-the-best",
-      "source_name": "Invest Like the Best",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-15",
-      "title_en": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
-      "title_zh": "对话Todd Combs：向巴菲特学习、投资Anthropic与重塑美国工业",
-      "guest_name": "Todd Combs",
-      "guest_background": "曾与沃伦·巴菲特在伯克希尔·哈撒韦公司共事15年，现任摩根大通战略投资集团负责人。",
-      "summary_points": [
-        "深入解析巴菲特的名言“价格就是我的尽调”，探讨如何通过精简的日常练习来高效寻找投资标的并判断商业模式的持久性。",
-        "分享了对AI巨头Anthropic的投资逻辑，解释了为什么它在更高估值时反而被认为是一个更好的投资机会。",
-        "回忆了与沃伦·巴菲特和查理·芒格共事多年的核心感悟，并讲述了埃隆·马斯克与查理·芒格关于比亚迪投资的精彩交锋故事。"
-      ],
-      "tags": [
-        "价值投资",
-        "人工智能",
-        "巴菲特"
-      ],
-      "link": "https://colossus.com/episode/the-price-of-certainty/"
-    },
-    {
-      "id": "goldman-exchanges-1797310800",
-      "source_id": "goldman-exchanges",
-      "source_name": "Goldman Sachs Exchanges",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-15",
-      "title_en": "Finding Balance and Opportunity in a More Demanding Market",
-      "title_zh": "在高要求市场中寻找平衡与机遇",
-      "guest_name": "Christian Mueller-Glissmann 与 Alexandra Wilson-Elizondo",
-      "guest_background": "Christian Mueller-Glissmann 来自高盛研究部，Alexandra Wilson-Elizondo 来自高盛资产管理公司。",
-      "summary_points": [
-        "在2027年更具挑战性的市场环境中，经济扩张有望持续并带来投资机遇，政府债券在经历多年低回报后凭借约3%的实际收益率重新具备良好的缓冲作用。",
-        "尽管企业盈利增长正在见顶且增速放缓，但由于估值有所下降，股票资产对投资者而言依然具有吸引力。",
-        "在人工智能领域投资应当遵循稀缺性原则，重点关注熟练劳动力、光纤以及连接设备等稀缺资源提供商，同时警惕加速颠覆带来的市场波动。",
-        "投资者需要动态调整投资组合策略，在债券与股票之间寻找平衡，以应对宏观经济与市场环境的变化。"
-      ],
-      "tags": [
-        "投资策略",
-        "宏观经济",
-        "人工智能"
-      ],
-      "link": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD5188834367.mp3"
-    },
-    {
-      "id": "capital-allocators-1797238800",
-      "source_id": "capital-allocators",
-      "source_name": "Capital Allocators",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "Inside LP-GP Relationships from Siblings – Dan Rasmussen and Lisa Murray (EP.532)",
-      "title_zh": "从兄妹关系看有限合伙人与普通合伙人的深度合作：对话丹·拉斯穆森与丽莎·默里",
-      "guest_name": "Dan Rasmussen 与 Lisa Murray",
-      "guest_background": "Dan Rasmussen 是 Verdad Advisers 的创始人，Lisa Murray 是尤因·马里昂·考夫曼基金会（Ewing Marion Kauffman Foundation）的首席投资官（CIO），两人为兄妹关系。",
-      "summary_points": [
-        "探讨了有限合伙人（LP）与普通合伙人（GP）之间独特的合作关系，通过兄妹视角剖析双方在资本运作中的博弈与信任。",
-        "深入审视了传统的投资智慧，评估常规资产配置策略在当今市场环境下的实际有效性与潜在局限性。",
-        "分享了两位嘉宾在各自投资职业生涯中积累的宝贵经验，以及他们作为亲属在专业领域相互学习的感悟。"
-      ],
-      "tags": [
-        "LP-GP关系",
-        "私募股权",
-        "投资管理"
-      ],
-      "link": "https://tedseides.libsyn.com/both-sides-of-the-lp-gp-relationship-dan-rasmussen-lisa-murray-ep532"
-    },
-    {
-      "id": "a16z-show-1797246000",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
-      "title_zh": "AI时代的全新游戏规则：Reid Hoffman谈技术变革与创业新范式",
-      "guest_name": "Reid Hoffman",
-      "guest_background": "LinkedIn联合创始人、著名风险投资人及科技思想家。",
-      "summary_points": [
-        "AI大幅降低了编程、实验和公司构建的成本，但这种技术变革在各行业的普及速度将是不均衡的。",
-        "AI原生企业需要彻底重塑整个业务流程，而不是仅仅将新工具生硬地套用在旧模式之上。",
-        "面对AI转型，年轻人应当保持积极的主动性与掌控力，选择逃避科技变革将是一个严重的错误。",
-        "讨论了消费者AI应用、高校教育转型、中国市场竞争以及公众信任等宏观议题。"
-      ],
-      "tags": [
-        "人工智能",
-        "风险投资",
-        "创业创新"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn"
-    },
-    {
-      "id": "knowledge-project-1797249600",
-      "source_id": "knowledge-project",
-      "source_name": "The Knowledge Project",
-      "category": "voices",
-      "type": "podcast",
-      "published_at": "2026-12-14",
-      "title_en": "1063: XBOX Gatekeeping Nothing",
-      "title_zh": "后量子密码学恐慌、Xbox开放独立开发者工具及本周Web开发前沿动态",
-      "guest_name": "Scott, Wes, and CJ",
-      "guest_background": "Syntax.fm 播客常驻主讲人与全栈开发专家团队。",
-      "summary_points": [
-        "深入探讨Anthropic与各大科技巨头引发的后量子密码学恐慌，分析HTTPS、OpenSSH及主流加密协议向抗量子过渡的最新进展与时间表。",
-        "聚焦Xbox CLI工具链的重大更新，独立开发者现在可以直接将作品发布到零售版Xbox主机上，降低了主机游戏开发门槛。",
-        "盘点近期热门技术开源项目，包括终端多路复用器Rex、Laravel的Rust与Go移植版本，以及基于SvelteKit 3重建的全新Syntax.fm网站。"
-      ],
-      "tags": [
-        "Web开发",
-        "后量子密码学",
-        "独立游戏开发"
-      ],
-      "link": "https://syntax.fm/1063"
     }
   ]
 }
