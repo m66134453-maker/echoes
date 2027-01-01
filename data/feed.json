@@ -1,6 +1,29 @@
 {
-  "updated_at": "2027-01-01 11:44",
+  "updated_at": "2027-01-01 20:41",
   "items": [
+    {
+      "id": "odd-lots-1798794000",
+      "source_id": "odd-lots",
+      "source_name": "Odd Lots",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2027-01-01",
+      "title_en": "The Odd Lots 2026 AMA Episode",
+      "title_zh": "Odd Lots 2026年度听众问答特别节目",
+      "guest_name": "Odd Lots 主持人团队",
+      "guest_background": "彭博社旗下知名财经播客 Odd Lots 的主持人团队，长期聚焦宏观经济、市场热点与深度商业调查。",
+      "summary_points": [
+        "节目迎来了新年的第一期传统问答环节，主持人团队集中解答了听众提交的各类关于财经与科技的提问，甚至首次收到了听众发来的视频提问。",
+        "深入探讨了当前市场中被过度炒作的热门话题，并展望了未来一年内栏目计划重点探索的全新经济与金融主题。",
+        "严肃讨论了人工智能发展带来的潜在世界末日场景及相关风险，回应了公众对前沿科技失控的现实焦虑。"
+      ],
+      "tags": [
+        "AMA问答",
+        "宏观经济",
+        "人工智能风险"
+      ],
+      "link": "https://omny.fm/shows/odd-lots/the-odd-lots-2026-ama-episode"
+    },
     {
       "id": "latent-space-1798753060",
       "source_id": "latent-space",
@@ -2786,30 +2809,6 @@
         "全球贸易"
       ],
       "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-15th-2026"
-    },
-    {
-      "id": "a16z-show-1797332400",
-      "source_id": "a16z-show",
-      "source_name": "The a16z Show",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-15",
-      "title_en": "AI Needs a New Capital Playbook | Alan Waxman",
-      "title_zh": "AI基础设施需要全新的资本逻辑：访Sixth Street创始人Alan Waxman",
-      "guest_name": "Alan Waxman",
-      "guest_background": "Sixth Street 联合创始人兼首席执行官，拥有丰富的私募股权与资本运作经验。",
-      "summary_points": [
-        "AI产业极高的资本密集度正在打破硅谷以往边际成本接近零的商业逻辑，迫使科技界重新审视资本运作方式。",
-        "电力、数据中心建设及芯片融资的瓶颈导致AI基础设施建设出现消化不良，目前估计约有200亿美元的芯片闲置在仓库中。",
-        "相较于基础设施信贷，当前应用层的部分领域更具投资吸引力，科技公司需要向私募资本学习如何进行风险管理。",
-        "优秀的投资机构应当是长青的实体企业而非单纯的资金集合，文化、激励机制和跨学科专业性是持久的竞争优势。"
-      ],
-      "tags": [
-        "人工智能",
-        "资本投资",
-        "基础设施"
-      ],
-      "link": "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J"
     }
   ]
 }
