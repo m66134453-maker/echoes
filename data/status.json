@@ -14,8 +14,8 @@
     "name": "Latent Space",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 10 篇/期",
-    "indexed_count": 10,
+    "message": "已接入 · 已索引 9 篇/期",
+    "indexed_count": 9,
     "site_url": "https://www.latent.space/",
     "description": "从模型能力到真实产品，关注构建、部署与使用中的问题。"
   },
@@ -24,8 +24,8 @@
     "name": "The Pragmatic Engineer",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 6 篇/期",
-    "indexed_count": 6,
+    "message": "已接入 · 已索引 5 篇/期",
+    "indexed_count": 5,
     "site_url": "https://newsletter.pragmaticengineer.com/",
     "description": "从公司故事走向工程现场，理解团队如何把产品做出来。"
   },
@@ -64,8 +64,8 @@
     "name": "20VC",
     "category": "tech",
     "status": "ok",
-    "message": "已接入 · 已索引 4 篇/期",
-    "indexed_count": 4,
+    "message": "已接入 · 已索引 5 篇/期",
+    "indexed_count": 5,
     "site_url": "https://www.thetwentyminutevc.com/",
     "description": "全球一线风险投资人与科技创始人的实战访谈。"
   },
@@ -474,8 +474,8 @@
     "name": "Bloomberg Surveillance",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 25 篇/期",
-    "indexed_count": 25,
+    "message": "已接入 · 已索引 24 篇/期",
+    "indexed_count": 24,
     "site_url": "https://omny.fm/shows/bloomberg-surveillance",
     "description": "彭博宏观、市场与访谈节目精选，涵盖经济数据、利率与机构观点。"
   }

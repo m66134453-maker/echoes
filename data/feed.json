@@ -1,6 +1,30 @@
 {
-  "updated_at": "2027-01-02 11:21",
+  "updated_at": "2027-01-02 19:22",
   "items": [
+    {
+      "id": "20vc-1798873620",
+      "source_id": "20vc",
+      "source_name": "20VC",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2027-01-02",
+      "title_en": "20VC: Sales Playbook Scaling Databricks to $7BN in ARR | Do You Have to Have FDEs To Sell To Enterprise | How Has What Enterprise Buyers Changed | Signing Databricks First $1BN Deal: Lessons Learned with Ron Gabrisko",
+      "title_zh": "Databricks CRO Ron Gabrisko：如何将销售团队规模化并实现年收入突破70亿美元",
+      "guest_name": "Ron Gabrisko",
+      "guest_background": "Databricks首席营收官（CRO），曾带领公司将年经常性收入（ARR）从零扩展至超过70亿美元，管理着6000人的全球现场组织。",
+      "summary_points": [
+        "探讨了企业软件从座位定价向消耗量定价转型过程中的销售策略，以及如何应对企业买家及CEO、CFO关注点的转变。",
+        "深入解析了FDE（前置部署工程师）在赢得大型企业订单中的战术作用，以及销售人员与技术团队的高效协同方式。",
+        "分享了从早期1.8万美元小单到10亿美元巨型大单的销售薪酬结构设计，以及如何打造百万美元级别的顶尖销售代表。",
+        "分析了AI时代销售团队结构与生产力的变革，包括SDR（销售开发代表）角色的演变及顶级销售人才的筛选标准。"
+      ],
+      "tags": [
+        "企业级销售",
+        "Databricks",
+        "B2B SaaS"
+      ],
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-sales-playbook-scaling-databricks-to-7bn-in-arr-do-you-have-to-have-fdes-to-sell-to-enterprise-how-has-what-enterprise-buyers-changed-signing-databricks-first-1bn-deal-lessons-learned-with-ron-gabrisko"
+    },
     {
       "id": "a16z-show-1798844649",
       "source_id": "a16z-show",
@@ -2785,29 +2809,6 @@
         "长期主义"
       ],
       "link": "https://podcast.show/short_briefings/episode/156328124/"
-    },
-    {
-      "id": "bloomberg-surveillance-1797342678",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-15",
-      "title_en": "Equities and G20",
-      "title_zh": "彭博监视：解析全球股市走势与G20峰会地缘政治格局",
-      "guest_name": "Tom Keene & Paul Sweeney",
-      "guest_background": "Bloomberg Surveillance栏目资深主持人，长期追踪全球宏观经济与金融市场动态。",
-      "summary_points": [
-        "Evercore ISI首席股票与量化策略师Julian Emanuel探讨了当前市场的波动特征并预测了标普年终走势。",
-        "RBC首席经济学家Frances Donald分析了最新经济数据及其对美国和全球经济增长隐忧的指示意义。",
-        "斯坦福大学教授Elizabeth Economy与伦敦商学院院长Sergei Guriev分别就G20峰会及大国博弈发表了专业见解。"
-      ],
-      "tags": [
-        "全球股市",
-        "宏观经济",
-        "G20峰会"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/equities-and-g20"
     }
   ]
 }
