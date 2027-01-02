@@ -124,8 +124,8 @@
     "name": "Business Breakdowns",
     "category": "investing",
     "status": "ok",
-    "message": "已接入 · 已索引 2 篇/期",
-    "indexed_count": 2,
+    "message": "已接入 · 已索引 3 篇/期",
+    "indexed_count": 3,
     "site_url": "https://www.colossus.com/series/business-breakdowns/",
     "description": "拆开一家公司的收入、成本、行业结构和竞争优势。"
   },
@@ -153,9 +153,9 @@
     "id": "nbim-in-good-company",
     "name": "NBIM · In Good Company",
     "category": "investing",
-    "status": "error",
-    "message": "已配置 · 本次连接失败",
-    "indexed_count": 0,
+    "status": "ok",
+    "message": "已接入 · 已索引 6 篇/期",
+    "indexed_count": 6,
     "site_url": "https://www.nbim.no/en/in-good-company/",
     "description": "Nicolai Tangen 主持，完整版与 Highlights 自动去重。"
   },

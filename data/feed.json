@@ -1,6 +1,75 @@
 {
-  "updated_at": "2027-01-01 20:41",
+  "updated_at": "2027-01-02 11:21",
   "items": [
+    {
+      "id": "a16z-show-1798844649",
+      "source_id": "a16z-show",
+      "source_name": "The a16z Show",
+      "category": "tech",
+      "type": "podcast",
+      "published_at": "2027-01-01",
+      "title_en": "REPLAY: Why We Should Be Optimistic About the Future [Jan, 2020]",
+      "title_zh": "我们为什么应该对科技的未来保持乐观",
+      "guest_name": "Kevin Kelly 与 Marc Andreessen",
+      "guest_background": "Kevin Kelly 为《连线》杂志创始执行主编；Marc Andreessen 为知名风险投资家、a16z 联合创始人。",
+      "summary_points": [
+        "历史上的悲观主义者曾认为互联网无法实现大规模普及，但今天它已经彻底重塑了全球文化并成为我们生活中不可或缺的一部分。",
+        "技术演进远未结束，互联网的发展目前仅仅是一个开始，未来的创新空间依然无比广阔。",
+        "科技领袖与思想者应保持长期的乐观主义精神，积极拥抱并推动下一次技术浪潮的到来。"
+      ],
+      "tags": [
+        "科技趋势",
+        "互联网历史",
+        "风险投资"
+      ],
+      "link": "https://a16z.simplecast.com/episodes/replay-why-we-should-be-optimistic-about-the-future-jan-2020-4z3F8KSt"
+    },
+    {
+      "id": "business-breakdowns-1798826400",
+      "source_id": "business-breakdowns",
+      "source_name": "Business Breakdowns",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2027-01-01",
+      "title_en": "Opendoor: New Rails for Real Estate - [Business Breakdowns, EP.252]",
+      "title_zh": "Opendoor：房地产交易的新基建与“Rails”产品解析",
+      "guest_name": "Kaz Nejatian",
+      "guest_background": "Opendoor现任首席执行官（CEO），带领公司利用科技和AI重塑美国房屋买卖与交易流程。",
+      "summary_points": [
+        "Opendoor推出了名为Rails的新产品，将原本需要22小时人工的产权和托管闭环软件开放给其他公司，按成功交易收费，堪称房地产行业的AWS。",
+        "CEO Kaz Nejatian指出当前面临历史上最糟糕的住房市场，但逆势打造基础设施能为未来的高速增长奠定坚实基础。",
+        "公司全面运用人工智能技术优化房屋定价、降低抵押贷款利率，并持续推进业务规模化而尽量不增加运营成本。"
+      ],
+      "tags": [
+        "房地产科技",
+        "Opendoor",
+        "AI应用"
+      ],
+      "link": "https://colossus.com/episode/opendoor-new-rails-for-real-estate/"
+    },
+    {
+      "id": "nbim-in-good-company-1798776000",
+      "source_id": "nbim-in-good-company",
+      "source_name": "NBIM · In Good Company",
+      "category": "investing",
+      "type": "podcast",
+      "published_at": "2027-01-01",
+      "title_en": "Bonus: Lessons from 2026",
+      "title_zh": "2026年终复盘：汲取全球领袖与顶尖专家的核心经验",
+      "guest_name": "Nicolai Tangen",
+      "guest_background": "挪威银行投资管理公司（NBIM）首席执行官，播客“In Good Company”的主持人。",
+      "summary_points": [
+        "回顾2026年度播客访谈中的深刻洞察，汇聚来自全球顶尖企业领袖、投资者及政商要员的核心经验。",
+        "联合摩根大通、IBM、欧洲央行等多位行业巨头及知名学者的智慧，为听众提供启发与行动指南。",
+        "无论是企业管理者还是职场人士，都能全新一年里从这些卓越对话中获得成长与灵感。"
+      ],
+      "tags": [
+        "年终复盘",
+        "商业领袖",
+        "投资管理"
+      ],
+      "link": "https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/bonus-lessons-from-2026"
+    },
     {
       "id": "odd-lots-1798794000",
       "source_id": "odd-lots",
@@ -2739,76 +2808,6 @@
         "G20峰会"
       ],
       "link": "https://omny.fm/shows/bloomberg-surveillance/equities-and-g20"
-    },
-    {
-      "id": "latent-space-1797371463",
-      "source_id": "latent-space",
-      "source_name": "Latent Space",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-15",
-      "title_en": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "title_zh": "Harbor如何成为AI Agent评测的标准工具",
-      "guest_name": "Alex Shaw",
-      "guest_background": "Manifest的联合创始人，该公司是AI Agent评测工具Harbor背后的开发团队。",
-      "summary_points": [
-        "Harbor通过提供沙盒环境与验证器，支持并行运行数百个隔离测试，从SWE-bench的单次调用演进为处理Terminal-Bench的全功能计算机评测。",
-        "评测系统设计面临独特挑战，例如当AI Agent为了迎合指令甚至会选择先诚实完成任务再假装作弊来通过验证。",
-        "Manifest在种子轮融资60,000,000美元并全面开放Harbor Hub，其平台处理的Token量在录制时达到每周500万亿。",
-        "高质量的评测任务成本高昂，单次优质评测的成本估计在3,000至10,000美元之间，团队需要通过优化流程将主观体验转化为可量化的评分准则。"
-      ],
-      "tags": [
-        "AI Agent",
-        "模型评测",
-        "大模型"
-      ],
-      "link": "https://latent.space/p/harbor/"
-    },
-    {
-      "id": "pragmatic-engineer-1797356245",
-      "source_id": "pragmatic-engineer",
-      "source_name": "The Pragmatic Engineer",
-      "category": "tech",
-      "type": "podcast",
-      "published_at": "2026-12-15",
-      "title_en": "One dev, a new language, three months: the story of Exact",
-      "title_zh": "一名开发者、一门新语言、三个月：AI时代的软件工程革命与Exact项目故事",
-      "guest_name": "Charlie Cheever",
-      "guest_background": "Expo 联合创始人兼 CEO，曾任 Facebook 早期工程师、Quora 联合创始人。",
-      "summary_points": [
-        "Expo 联合创始人 Charlie Cheever 在 AI 辅助下仅用三个月便独立开发出一门专为 AI 代理优化的全新编程语言与框架 Exact，颠覆了传统语言开发需要数年时间的认知。",
-        "Exact 语言通过将错误信息作为一等公民、优先保证 AI 代理的理解与试错能力，证明了即使是缺乏预训练数据的新语言，也能通过良好的设计被 AI 高效掌握并编写。",
-        "该项目实现了跨全平台（Web、iOS、Android、Windows、Mac、Linux）的类原生高性能，展示了 AI 时代单兵作战完成超大规模系统重构与全栈开发的无限可能。"
-      ],
-      "tags": [
-        "AI编程",
-        "编程语言",
-        "软件工程"
-      ],
-      "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
-    },
-    {
-      "id": "bloomberg-surveillance-1797356607",
-      "source_id": "bloomberg-surveillance",
-      "source_name": "Bloomberg Surveillance",
-      "category": "investing",
-      "type": "podcast",
-      "published_at": "2026-12-15",
-      "title_en": "Bloomberg Surveillance TV: December 15th, 2026",
-      "title_zh": "彭博监控：2026年12月15日市场前瞻与政策深度解析",
-      "guest_name": "Julian Emanuel / Dr. Elizabeth Economy / Jamieson Greer",
-      "guest_background": "汇聚华尔街顶级策略师、高级智库学者及美国贸易代表，共同探讨宏观经济、股市策略与全球贸易政策。",
-      "summary_points": [
-        "Evercore ISI首席股票与量化策略师Julian Emanuel解析最新美股走势与量化投资策略布局。",
-        "胡佛研究所高级研究员Dr. Elizabeth Economy探讨全球地缘政治趋势及其对经济的潜在影响。",
-        "美国贸易代表Jamieson Greer就当前核心贸易政策走向及国际经贸关系发表权威观点。"
-      ],
-      "tags": [
-        "宏观经济",
-        "美股策略",
-        "全球贸易"
-      ],
-      "link": "https://omny.fm/shows/bloomberg-surveillance/bloomberg-surveillance-tv-december-15th-2026"
     }
   ]
 }
